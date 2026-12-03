@@ -312,3 +312,19 @@ form input[type="search"]:focus {
     70% { box-shadow: 0 0 0 6px rgba(220, 53, 69, 0); }
     100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
 }
+
+:root {
+  --swaper-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-font-sans-serif: var(--swaper-font);
+  --bs-body-font-family: var(--swaper-font);
+}
+
+html, body,
+.navbar, .sidebar, .card, .card-header, .card-title, .card-body,
+h1, h2, h3, h4, h5, h6,
+p, span, div, label, input, select, button, table, th, td,
+.highcharts-root, .highcharts-title, .highcharts-subtitle,
+.highcharts-axis-title, .highcharts-axis-labels, .highcharts-legend-item text,
+.highcharts-tooltip {
+  font-family: var(--swaper-font) !important;
+}

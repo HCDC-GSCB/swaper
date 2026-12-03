@@ -134,10 +134,13 @@ d3 = require("d3")
 import { aq, op } from '@uwdata/arquero'
 import {html} from "htl"
 
-Highcharts = window.Highcharts
-
 Highcharts?.setOptions({
-    lang: { numericSymbols: null }
+  lang: { numericSymbols: null },
+  chart: {
+    style: {
+      fontFamily: 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+    }
+  }
 });
 ```
 
@@ -227,7 +230,7 @@ createHighchart = function(id, options) {
   const defaultOptions = {
     chart: { 
       type: 'column', 
-      style: { fontFamily: 'Arial, sans-serif' },
+      style: { fontFamily: 'inherit' },
       backgroundColor: 'transparent', 
       height: 450 
     },
@@ -399,7 +402,7 @@ chat_widget = {
   // 2. Tạo Cửa sổ Chat (Luôn nổi ở góc phải dưới cùng màn hình)
   const chatWin = document.createElement('div');
   chatWin.id = 'swaper-chat-window';
-  chatWin.style.cssText = `display: none; position: fixed; bottom: 25px; right: 25px; width: 360px; z-index: 999999; background: white; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); border: 1px solid #e0e0e0; flex-direction: column; overflow: hidden; font-family: Arial, sans-serif;`;
+  chatWin.style.cssText = `display: none; position: fixed; bottom: 25px; right: 25px; width: 360px; z-index: 999999; background: white; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); border: 1px solid #e0e0e0; flex-direction: column; overflow: hidden; font-family: inherit;`;
 
   chatWin.innerHTML = `
     <div style="background: #005d88; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center;">
@@ -564,7 +567,7 @@ document.addEventListener("DOMContentLoaded", function() {
         if(wrapDiaBan) wrapDiaBan.style.display = 'none';
         if(wrapBenh) wrapBenh.style.display = '';
       } 
-      else if (tabName.includes('Ngưỡng dịch')) {
+      else if (tabName.includes('Ngưỡng cảnh báo')) {
         if(wrapNam) wrapNam.style.display = 'none';
         if(wrapDiaBan) wrapDiaBan.style.display = '';
         if(wrapBenh) wrapBenh.style.display = '';
@@ -797,106 +800,316 @@ createHighchart("chart-level",{
 })
 ```
 
-# Ngưỡng dịch 
+# Ngưỡng cảnh báo
+
+## Row 1 {height=105px}
+
+```{ojs}
+//| echo: false
+//| padding: 6px
+
+viewof thr_config = {
+  let state = {
+    mode: "law",
+    algos: ["Farrington"]
+  };
+
+  const devAlgos = [
+    { key: "Farrington", label: "Farrington", color: "#c81e1e" },
+    { key: "CUSUM",      label: "CUSUM",      color: "#d97706" },
+    { key: "Bayesian",   label: "Bayesian",   color: "#6d28d9" },
+    { key: "RKI",        label: "RKI",        color: "#0f766e" }
+  ];
+
+  const wrapper = html`
+    <div class="epi-toolbar">
+      <style>
+        .epi-toolbar {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 20px;
+          padding: 4px 10px;
+          font-family: inherit;
+          color: #1e293b;
+        }
+        .epi-group {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+        }
+        .epi-label {
+          font-size: 0.7rem;
+          font-weight: 700;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: #64748b;
+          line-height: 1;
+        }
+        .epi-divider {
+          width: 1px;
+          height: 40px;
+          background: #d8dee6;
+        }
+        .epi-segment {
+          display: inline-flex;
+          border: 1px solid #cbd5e1;
+          border-radius: 4px;
+          overflow: hidden;
+          background: #ffffff;
+        }
+        .epi-seg-btn {
+          border: none;
+          border-right: 1px solid #cbd5e1;
+          background: #ffffff;
+          color: #334155;
+          padding: 6px 14px;
+          font-size: 0.85rem;
+          font-weight: 600;
+          cursor: pointer;
+          transition: background-color 0.15s ease, color 0.15s ease;
+          font-family: inherit;
+        }
+        .epi-seg-btn:last-child { border-right: none; }
+        .epi-seg-btn:hover { background: #f1f5f9; color: #0f172a; }
+        .epi-seg-btn.active {
+          background: #005a87;
+          color: #ffffff;
+        }
+        .epi-controls-inline {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+          min-height: 31px;
+        }
+        .epi-check {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          font-size: 0.85rem;
+          font-weight: 500;
+          color: #1e293b;
+          cursor: pointer;
+          user-select: none;
+        }
+        .epi-check input[type="checkbox"] {
+          width: 15px;
+          height: 15px;
+          margin: 0;
+          cursor: pointer;
+          accent-color: #005a87;
+        }
+        .epi-swatch-solid {
+          display: inline-block;
+          width: 16px;
+          height: 3px;
+          border-radius: 1px;
+        }
+        .epi-swatch-dashed {
+          display: inline-block;
+          width: 16px;
+          height: 0;
+          border-top: 2px dashed #111827;
+        }
+        .epi-legend-item {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          font-size: 0.85rem;
+          font-weight: 600;
+          color: #1e293b;
+        }
+        .epi-meta-note {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          font-size: 0.82rem;
+          color: #475569;
+          padding-left: 14px;
+          border-left: 1px solid #e2e8f0;
+        }
+      </style>
+
+      <div class="epi-group">
+        <span class="epi-label">Phân loại ngưỡng dịch</span>
+        <div class="epi-segment" role="group" aria-label="Chọn bộ ngưỡng">
+          <button type="button" id="thr-btn-law" class="epi-seg-btn active">Theo Luật Phòng bệnh</button>
+          <button type="button" id="thr-btn-dev" class="epi-seg-btn">Đang phát triển</button>
+        </div>
+      </div>
+
+      <div class="epi-divider"></div>
+
+      <div id="thr-law-info" class="epi-group">
+        <span class="epi-label">Ngưỡng áp dụng</span>
+        <div class="epi-controls-inline">
+          <span class="epi-legend-item"><span class="epi-swatch-solid" style="background:#d97706;"></span>Mean + 1SD</span>
+          <span class="epi-legend-item"><span class="epi-swatch-solid" style="background:#c81e1e;"></span>Mean + 2SD</span>
+          <span class="epi-meta-note">Hiển thị cố định theo quy định hiện hành</span>
+        </div>
+      </div>
+
+      <div id="thr-dev-checks" class="epi-group" style="display: none;">
+        <span class="epi-label">Thuật toán cảnh báo sớm</span>
+        <div class="epi-controls-inline">
+          ${devAlgos.map(a => html`
+            <label class="epi-check">
+              <input type="checkbox" value="${a.key}" ${state.algos.includes(a.key) ? "checked" : ""}>
+              <span class="epi-swatch-solid" style="background:${a.color};"></span>
+              <span>${a.label}</span>
+            </label>
+          `)}
+          <span class="epi-meta-note">
+            <span class="epi-swatch-dashed"></span>
+            <span>Ngưỡng mùa (luôn hiển thị)</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const btnLaw = wrapper.querySelector('#thr-btn-law');
+  const btnDev = wrapper.querySelector('#thr-btn-dev');
+  const lawInfo = wrapper.querySelector('#thr-law-info');
+  const devChecks = wrapper.querySelector('#thr-dev-checks');
+  const checkboxes = wrapper.querySelectorAll('#thr-dev-checks input[type="checkbox"]');
+
+  const emit = () => {
+    wrapper.value = { mode: state.mode, algos: [...state.algos] };
+    wrapper.dispatchEvent(new CustomEvent("input", { bubbles: true }));
+  };
+
+  btnLaw.onclick = () => {
+    state.mode = "law";
+    btnLaw.classList.add('active');
+    btnDev.classList.remove('active');
+    lawInfo.style.display = 'flex';
+    devChecks.style.display = 'none';
+    emit();
+  };
+
+  btnDev.onclick = () => {
+    state.mode = "dev";
+    btnDev.classList.add('active');
+    btnLaw.classList.remove('active');
+    lawInfo.style.display = 'none';
+    devChecks.style.display = 'flex';
+    emit();
+  };
+
+  checkboxes.forEach(cb => {
+    cb.onchange = () => {
+      state.algos = Array.from(checkboxes).filter(c => c.checked).map(c => c.value);
+      emit();
+    };
+  });
+
+  wrapper.value = { mode: state.mode, algos: [...state.algos] };
+  return wrapper;
+}
+```
+
+## Row 2 {height=550px}
 
 ```{ojs}
 //| output: false
 
-chart_thr = data_threshold.filter(d => {
-    const ward_col = d["NoiOHienTai_SauKhiSapNhap_WardId"] || d["WardId"]; 
-    const ward_ok = (selected_ward === "Toàn Thành phố") || (ward_col === selected_ward);
-    const disease_ok = d.Disease === selected_disease;
-    // KHÓA CHẾT VÀO NĂM MỚI NHẤT, KHÔNG CHO NHẢY THEO SIDEBAR
-    const year_ok = d.Year === sys_max_yr; 
-    return ward_ok && disease_ok && year_ok;
-})
+thr_getNum = (val) => {
+  if (val === null || val === undefined) return null;
+  let s = String(val).trim();
+  if (s === "" || s.toLowerCase() === "na" || s.toLowerCase() === "null") return null;
+  let num = Number(s.replace(',', '.'));
+  return isNaN(num) ? null : num;
+};
 
-// =========================================================================
-// TÍNH TOÁN DỮ LIỆU RANKING (Đưa lên đây để Row 1 xài được)
-// =========================================================================
-ranking_data = {
+thr_algo_meta = {
+  return {
+    Mean_1SD:   { label: "Mean + 1SD", col: "Mean_1SD",   color: "#d97706", badgeBg: "#fffbeb", badgeColor: "#92400e", badgeBorder: "#f59e0b" },
+    Mean_2SD:   { label: "Mean + 2SD", col: "CDC",        color: "#c81e1e", badgeBg: "#fef2f2", badgeColor: "#991b1b", badgeBorder: "#f87171" },
+    Farrington: { label: "Farrington", col: "Farrington", color: "#c81e1e", badgeBg: "#fef2f2", badgeColor: "#991b1b", badgeBorder: "#f87171" },
+    CUSUM:      { label: "CUSUM",      col: "Cusum",      color: "#d97706", badgeBg: "#fff7ed", badgeColor: "#9a3412", badgeBorder: "#fb923c" },
+    Bayesian:   { label: "Bayesian",   col: "Bayesian",   color: "#6d28d9", badgeBg: "#f5f3ff", badgeColor: "#5b21b6", badgeBorder: "#a78bfa" },
+    RKI:        { label: "RKI",        col: "RKI",        color: "#0f766e", badgeBg: "#f0fdfa", badgeColor: "#115e59", badgeBorder: "#5eead4" }
+  };
+}
+
+chart_thr = (data_threshold || []).filter(d => {
+  const ward_col = d["NoiOHienTai_SauKhiSapNhap_WardId"] || d["WardId"];
+  const ward_ok = (selected_ward === "Toàn Thành phố") || (ward_col === selected_ward);
+  const disease_ok = d.Disease === selected_disease;
+  const year_ok = Number(d.Year) === Number(sys_max_yr);
+  return ward_ok && disease_ok && year_ok;
+});
+
+thr_ward_table_data = {
   if (!data_threshold || data_threshold.length === 0) return [];
 
-  const base_data = data_threshold.filter(d => 
-    d.Year === sys_max_yr && 
+  const active_keys = thr_config.mode === "law"
+    ? ["Mean_1SD", "Mean_2SD"]
+    : thr_config.algos;
+
+  const base_data = data_threshold.filter(d =>
+    Number(d.Year) === Number(sys_max_yr) &&
     d.Disease === selected_disease &&
     d.NoiOHienTai_SauKhiSapNhap_WardId !== "Toàn Thành phố"
   );
 
-  // HÀM ÉP KIỂU SỐ AN TOÀN CHỐNG LỖI DẤU PHẨY
-  const getNum = (val) => {
-    if (val === null || val === undefined || val === "") return null;
-    let num = Number(String(val).replace(',', '.'));
-    return isNaN(num) ? null : num;
-  };
-
   let processed_wards = [...new Set(base_data.map(d => d.NoiOHienTai_SauKhiSapNhap_WardId))].map(w_name => {
-    const curr_row = base_data.find(d => d.NoiOHienTai_SauKhiSapNhap_WardId === w_name && d.Week === sys_max_wk);
-    
-    // LẤY SỐ CA TỪ DỮ LIỆU GỐC ĐỂ ĐỒNG BỘ TUYỆT ĐỐI VỚI BIỂU ĐỒ
-    const ward_actual_cases = current_data.filter(d => 
-        d.Year === sys_max_yr && 
-        d.Week === sys_max_wk && 
-        (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name)
+    const curr_row = base_data.find(d => d.NoiOHienTai_SauKhiSapNhap_WardId === w_name && Number(d.Week) === Number(sys_max_wk));
+
+    const ward_actual_cases = current_data.filter(d =>
+      Number(d.Year) === Number(sys_max_yr) &&
+      Number(d.Week) === Number(sys_max_wk) &&
+      (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name)
     );
     const cases_curr = d3.sum(ward_actual_cases, d => d.SoCa) || 0;
-    
+
     const pop = curr_row ? (curr_row.danso || 0) : 0;
     const kv = curr_row ? (curr_row.KV || "Khác") : "Khác";
-
-    // LOGIC CẢNH BÁO MỚI CỦA MÀY ĐÂY
-    let score = 0;
-    let is_over_sea = false;
-    let is_far = false;
-    let is_cus = false;
-    let is_cdc = false;
-
-    if (curr_row) {
-      let s = getNum(curr_row.Seasonal) ?? 0; // Nếu không có ngưỡng mùa coi như 0
-      let f = getNum(curr_row.Farrington);
-      let m = getNum(curr_row.CDC);
-      let cu = getNum(curr_row.Cusum);
-
-      is_over_sea = cases_curr >= s;
-      is_far = f !== null && cases_curr > f;
-      is_cdc = m !== null && cases_curr > m;
-      is_cus = cu !== null && cases_curr > cu;
-
-      if (is_over_sea) {
-        if (is_far && is_cdc) score = 3;         // Vượt cả 2 -> Báo động
-        else if (is_far || is_cdc) score = 2;    // Vượt 1 trong 2 -> Cảnh báo
-        else if (is_cus) score = 1;              // Vượt Cusum -> Lưu ý
-      }
-    }
-
     const rate = pop > 0 ? (cases_curr / pop * 100000).toFixed(1) : "-";
 
-    // Tính chính xác số ca tuần trước
-    const prev_actual_cases = current_data.filter(d => 
-        d.Year === sys_max_yr && d.Week === sys_max_wk - 1 && 
-        (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name)
+    const exceeded_keys = [];
+    if (curr_row) {
+      active_keys.forEach(k => {
+        const meta = thr_algo_meta[k];
+        if (!meta) return;
+        const lim = thr_getNum(curr_row[meta.col]);
+        if (lim !== null && cases_curr > lim) {
+          exceeded_keys.push(k);
+        }
+      });
+    }
+
+    const prev_actual_cases = current_data.filter(d =>
+      Number(d.Year) === Number(sys_max_yr) && Number(d.Week) === Number(sys_max_wk) - 1 &&
+      (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name)
     );
     const cases_prev = d3.sum(prev_actual_cases, d => d.SoCa) || 0;
-    let diff_prev = cases_prev > 0 ? ((cases_curr - cases_prev)/cases_prev*100) : (cases_curr > 0 ? 100 : 0);
+    let diff_prev = cases_prev > 0 ? ((cases_curr - cases_prev) / cases_prev * 100) : (cases_curr > 0 ? 100 : 0);
 
-    // Tính chính xác trung bình 4 tuần trước
     let arr_4w = [];
-    for(let w = sys_max_wk - 4; w < sys_max_wk; w++) {
-        let rows = current_data.filter(d => d.Year === sys_max_yr && d.Week === w && (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name));
-        arr_4w.push(d3.sum(rows, d => d.SoCa) || 0);
+    for (let w = Number(sys_max_wk) - 4; w < Number(sys_max_wk); w++) {
+      let rows = current_data.filter(d =>
+        Number(d.Year) === Number(sys_max_yr) && Number(d.Week) === w &&
+        (d.NoiOHienTai_SauKhiSapNhap_WardId === w_name || d.WardId === w_name)
+      );
+      arr_4w.push(d3.sum(rows, d => d.SoCa) || 0);
     }
     const avg_4w = d3.mean(arr_4w) || 0;
-    let diff_4w = avg_4w > 0 ? ((cases_curr - avg_4w)/avg_4w*100) : (cases_curr > 0 ? 100 : 0);
+    let diff_4w = avg_4w > 0 ? ((cases_curr - avg_4w) / avg_4w * 100) : (cases_curr > 0 ? 100 : 0);
 
     return {
-      name: w_name, KV: kv, cases: cases_curr, rate: rate,
+      name: w_name,
+      KV: kv,
+      cases: cases_curr,
+      rate: rate,
       diff_prev_str: (diff_prev > 0 && cases_prev > 0 ? "+" : "") + diff_prev.toFixed(1) + "%",
       diff_4w_str: (diff_4w > 0 && avg_4w > 0 ? "+" : "") + diff_4w.toFixed(1) + "%",
-      sea_flag: is_over_sea, far_flag: is_far, cus_flag: is_cus, cdc_flag: is_cdc, score: score
+      exceeded_keys: exceeded_keys,
+      exceed_count: exceeded_keys.length
     };
   });
-
-  const kv_priority = d3.rollup(processed_wards, v => d3.sum(v, d => d.score), d => d.KV);
 
   let display_data = [];
   if (selected_ward === "Toàn Thành phố") {
@@ -907,10 +1120,7 @@ ranking_data = {
   }
 
   display_data.sort((a, b) => {
-    const scoreA = kv_priority.get(a.KV) || 0;
-    const scoreB = kv_priority.get(b.KV) || 0;
-    if (scoreB !== scoreA) return scoreB - scoreA;
-    if (b.score !== a.score) return b.score - a.score;
+    if (b.exceed_count !== a.exceed_count) return b.exceed_count - a.exceed_count;
     return b.cases - a.cases;
   });
 
@@ -918,311 +1128,148 @@ ranking_data = {
 }
 ```
 
-## Row 1 {height=250px}
-
-```{ojs}
-//| title: "Mức độ cảnh báo"
-{
-  // 1. CHUẨN BỊ DỮ LIỆU
-  let red_alert = ranking_data.filter(d => d.score === 3);
-  let orange_alert = ranking_data.filter(d => d.score === 2);
-  let yellow_alert = ranking_data.filter(d => d.score === 1);
-  let safe_wards = ranking_data.filter(d => d.score === 0);
-
-  let is_all = selected_ward === "Toàn Thành phố";
-  let current_ward_score = is_all ? null : (ranking_data.find(d => d.name === selected_ward)?.score || 0);
-
-  // 2. HÀM ĐỊNH DẠNG CSS CHO THẺ
-  const getStyle = (target_score, base_bg, border_color) => {
-    let style = `flex: 1; background: ${base_bg}; border-left: 4px solid ${border_color}; padding: 15px; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); transition: all 0.3s ease;`;
-    if (!is_all && current_ward_score !== target_score) {
-      style += ` opacity: 0.35; filter: grayscale(0.8);`;
-    }
-    return style;
-  };
-
-  const getCountHtml = (count, color) => {
-    if (!is_all) return `<div style="height: 28px;"></div>`;
-    return `<div style="font-size: 1.8rem; font-weight: 800; color: ${color}; margin-top: 8px;">${count} <span style="font-size: 0.85rem; font-weight: normal;">phường/xã</span></div>`;
-  };
-
-  // 3. TẠO HTML GIAO DIỆN CHÍNH
-  const wrapper = html`
-    <div style="display: flex; gap: 15px; width: 100%; padding: 5px;">
-      <style>
-        .alert-card.clickable { cursor: pointer; }
-        .alert-card.clickable:hover { transform: translateY(-4px); box-shadow: 0 8px 15px rgba(0,0,0,0.12) !important; filter: brightness(0.98); }
-        .clean-table tbody tr { transition: background-color 0.2s ease; }
-        .clean-table tbody tr:hover { background-color: #f4f9ff !important; }
-        .info-card-container { transition: all 0.3s ease; border-radius: 8px; border: 1px solid transparent; }
-        .info-card-container:hover { box-shadow: 0 0 15px rgba(0, 93, 136, 0.15); border-color: rgba(0, 93, 136, 0.2); background-color: #fdfefe; }
-      </style>
-
-      <div id="btn-alert-3" class="alert-card ${is_all ? 'clickable' : ''}" style="${getStyle(3, '#fff0f0', '#dc3545')}">
-        <div style="font-size: 0.95rem; color: #dc3545; font-weight: 700;">🔴 BÁO ĐỘNG</div>
-        <div style="font-size: 0.75rem; color: #666; margin-top: 2px;">(Trên ngưỡng mùa & Trên ngưỡng Farrington & Mean+2SD)</div>
-        ${getCountHtml(red_alert.length, '#dc3545')}
-      </div>
-
-      <div id="btn-alert-2" class="alert-card ${is_all ? 'clickable' : ''}" style="${getStyle(2, '#fff5e6', '#fd7e14')}">
-        <div style="font-size: 0.95rem; color: #d35400; font-weight: 700;">🟠 CẢNH BÁO</div>
-        <div style="font-size: 0.75rem; color: #666; margin-top: 2px;">(Trên ngưỡng mùa & Trên ngưỡng Farrington | Mean+2SD)</div>
-        ${getCountHtml(orange_alert.length, '#d35400')}
-      </div>
-
-      <div id="btn-alert-1" class="alert-card ${is_all ? 'clickable' : ''}" style="${getStyle(1, '#fffbf0', '#ffc107')}">
-        <div style="font-size: 0.95rem; color: #b8860b; font-weight: 700;">🟡 LƯU Ý</div>
-        <div style="font-size: 0.75rem; color: #666; margin-top: 2px;">(Trên ngưỡng mùa & Trên ngưỡng CUSUM)</div>
-        ${getCountHtml(yellow_alert.length, '#b8860b')}
-      </div>
-
-      <div id="btn-alert-0" class="alert-card ${is_all ? 'clickable' : ''}" style="${getStyle(0, '#f0fdf4', '#28a745')}">
-        <div style="font-size: 0.95rem; color: #28a745; font-weight: 700;">🟢 BÌNH THƯỜNG</div>
-        <div style="font-size: 0.75rem; color: #666; margin-top: 2px;">(Dưới ngưỡng mùa)</div>
-        ${getCountHtml(safe_wards.length, '#28a745')}
-      </div>
-    </div>
-  `;
-
-  // 4. HÀM TẠO GLOBAL MODAL (Bung full màn hình, chống lỗi cắt của Quarto)
-  const showOverlayModal = (title, color, data_list) => {
-    if (!is_all) return; // Chỉ cho bấm khi ở "Toàn Thành phố"
-
-    // Xóa Modal cũ nếu đang tồn tại
-    const oldModal = document.getElementById('global-alert-modal');
-    if (oldModal) oldModal.remove();
-
-    // Xếp hạng Top-down
-    const sorted_data = [...data_list].sort((a, b) => b.cases - a.cases);
-    const maxCases = sorted_data.length > 0 ? Math.max(...sorted_data.map(d => d.cases)) : 1;
-
-    // Build nội dung thanh ngang (Đã mở rộng width tên phường lên 280px)
-    let listHtml = sorted_data.length === 0 
-      ? `<div style="text-align: center; color: #999; padding: 30px 0; font-style: italic;">Không có phường/xã nào ở mức này.</div>` 
-      : sorted_data.map(d => `
-          <div style="display: flex; align-items: center; margin-bottom: 12px; font-size: 0.95rem;">
-            <div style="width: 280px; font-weight: 600; color: #444; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${d.name}">
-              ${d.name} <span style="font-size: 0.8em; color: #999; font-weight: normal;">(${d.KV})</span>
-            </div>
-            <div style="flex-grow: 1; margin: 0 15px; background: #f1f3f5; border-radius: 4px; height: 16px; overflow: hidden;">
-              <div style="width: ${(d.cases / maxCases) * 100}%; background-color: ${color}; height: 100%; border-radius: 4px;"></div>
-            </div>
-            <div style="width: 40px; text-align: right; font-weight: bold; color: ${color}; font-size: 1.05rem;">${d.cases}</div>
-          </div>
-        `).join('');
-
-    // Tạo cái khung đen mờ bao phủ 100% màn hình
-    const modalOverlay = document.createElement('div');
-    modalOverlay.id = 'global-alert-modal';
-    modalOverlay.style.cssText = `
-      position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
-      background: rgba(0,0,0,0.5); z-index: 999999;
-      display: flex; align-items: center; justify-content: center;
-      backdrop-filter: blur(3px);
-    `;
-
-    // Nhét Bảng vô giữa (Tăng width lên 750px)
-    modalOverlay.innerHTML = `
-      <div style="background-color: white; padding: 25px; border-radius: 12px; width: 750px; max-width: 90%; max-height: 85vh; box-shadow: 0 10px 25px rgba(0,0,0,0.2); position: relative; font-family: Arial, sans-serif; display: flex; flex-direction: column;">
-        
-        <button id="close-modal-btn" style="position: absolute; right: 15px; top: 15px; font-size: 28px; cursor: pointer; color: #aaa; border: none; background: none; line-height: 1;">&times;</button>
-        
-        <h4 style="margin-top: 0; color: ${color}; border-bottom: 2px solid #f1f3f5; padding-bottom: 12px; margin-bottom: 15px; font-weight: 800;">
-          Danh sách Phường/Xã: ${title} <span style="font-size: 0.9rem; color: #666; font-weight: normal;">(Tuần ${sys_max_wk})</span>
-        </h4>
-        
-        <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #adb5bd; margin-bottom: 10px; font-weight: bold; text-transform: uppercase; padding-bottom: 5px; border-bottom: 1px dashed #eee;">
-          <div style="width: 280px;">Phường/Xã</div>
-          <div style="flex-grow: 1;"></div> <div style="width: 40px; text-align: right;">Số ca</div>
-        </div>
-        
-        <div style="overflow-y: auto; padding-right: 5px; flex-grow: 1;">
-          ${listHtml}
-        </div>
-      </div>
-    `;
-
-    // 5. Gắn sự kiện Đóng (Close)
-    modalOverlay.onclick = (e) => {
-      // Click nền mờ bên ngoài thì tắt
-      if (e.target === modalOverlay) {
-        modalOverlay.remove();
-        document.body.style.overflow = "auto";
-      }
-    };
-    modalOverlay.querySelector('#close-modal-btn').onclick = () => {
-      // Bấm nút X thì tắt
-      modalOverlay.remove();
-      document.body.style.overflow = "auto"; 
-    };
-
-    // 6. Ném nguyên cục Modal lên thẻ BODY cao nhất của trình duyệt
-    document.body.appendChild(modalOverlay);
-    document.body.style.overflow = "hidden"; // Khóa cuộn trang nền
-  };
-
-  // 7. GÁN SỰ KIỆN CLICK CHO 4 CÁI THẺ 
-  const btn3 = wrapper.querySelector('#btn-alert-3');
-  const btn2 = wrapper.querySelector('#btn-alert-2');
-  const btn1 = wrapper.querySelector('#btn-alert-1');
-  const btn0 = wrapper.querySelector('#btn-alert-0');
-
-  if(btn3) btn3.onclick = () => showOverlayModal('BÁO ĐỘNG', '#dc3545', red_alert);
-  if(btn2) btn2.onclick = () => showOverlayModal('CẢNH BÁO', '#fd7e14', orange_alert);
-  if(btn1) btn1.onclick = () => showOverlayModal('LƯU Ý', '#ffc107', yellow_alert);
-  if(btn0) btn0.onclick = () => showOverlayModal('BÌNH THƯỜNG', '#28a745', safe_wards);
-
-  return wrapper;
-}
-```
-
-## Row 2 {height=550px}
-
 ### Column 1 {width=75%}
 
 ```{ojs}
 //| title: "Giám sát cảnh báo sớm theo ngưỡng dịch"
 
 {
-  // --- A. CẤU HÌNH MÀU SẮC ---
-  const col_cdc = '#2ca02c'; // Xanh lá
-  const col_far = '#d62728'; // Đỏ
-  const col_cus = '#ff7f0e'; // Cam
-  const col_sea = '#000000'; // Đen
-
   const ref_map = {
     "Sốt xuất huyết": "2016, 2017, 2020, 2023, 2024",
     "Tay chân miệng": "2017, 2019, 2020, 2022, 2024"
   };
   const history_str = ref_map[selected_disease] || "";
+  const mode_label = thr_config.mode === "law" ? "Ngưỡng theo Luật Phòng bệnh" : "Ngưỡng đang phát triển";
 
-  // --- B. TÌM TUẦN MỚI NHẤT CÓ DỮ LIỆU NGƯỠNG ---
-  const available_weeks = chart_thr.map(d => Number(d.Week));
-  const max_thr_wk = available_weeks.length > 0 ? Math.max(...available_weeks) : 52;
-
-  // --- C. HÀM ĐỌC DỮ LIỆU THÔNG MINH ---
-  const getSmartVal = (dataList, wk, algoName) => {
-    if (wk > max_thr_wk) return null;
-    const rows = dataList.filter(d => Number(d.Week) === wk);
-    if (!rows.length) return null;
-    const row = rows[0];
-    if (row[algoName] !== undefined) return row[algoName];
-    if (row[algoName.toLowerCase()] !== undefined) return row[algoName.toLowerCase()];
-    const matchRow = rows.find(r => r.Type === algoName);
-    if (matchRow) return matchRow.Threshold;
-    return null;
+  const getThrVal = (wk, colName) => {
+    if (wk > sys_max_wk) return null;
+    const row = chart_thr.find(d => Number(d.Week) === wk);
+    if (!row) return null;
+    return thr_getNum(row[colName]);
   };
 
-  // --- D. CHUẨN BỊ DATA VẼ ---
   const weeks = Array.from({length: 52}, (_, i) => i + 1);
   const chart_cases = current_data.filter(d => {
-    const ward_col = d["NoiOHienTai_SauKhiSapNhap_WardId"] || d["WardId"]; 
+    const ward_col = d["NoiOHienTai_SauKhiSapNhap_WardId"] || d["WardId"];
     const ward_match = (selected_ward === "Toàn Thành phố") || (ward_col === selected_ward);
-    return ward_match && d.Year === sys_max_yr; 
+    return ward_match && Number(d.Year) === Number(sys_max_yr);
   });
 
   const series_cases = weeks.map(wk => {
-    if (wk > max_thr_wk) return null; 
+    if (wk > sys_max_wk) return null;
     const cases_in_week = chart_cases.filter(d => Number(d.Week) === wk);
     return d3.sum(cases_in_week, d => d.SoCa);
   });
 
-  const line_far = weeks.map(wk => getSmartVal(chart_thr, wk, 'Farrington'));
-  const line_cus = weeks.map(wk => getSmartVal(chart_thr, wk, 'Cusum')); 
-  const line_cdc = weeks.map(wk => getSmartVal(chart_thr, wk, 'CDC'));
-  const line_sea = weeks.map(wk => getSmartVal(chart_thr, wk, 'Seasonal'));
+  const chart_series = [
+    {
+      name: 'Số ca mắc',
+      type: 'column',
+      data: series_cases,
+      color: plot_color,
+      zIndex: 1
+    }
+  ];
 
-  // --- E. TÍNH TOÁN VỊ TRÍ CẢNH BÁO ---
-  const getPosPoint = (wk_idx, threshold_val, positionType) => {
-      const actual = series_cases[wk_idx];
-      if (actual === null || threshold_val === null) return null;
-      if (actual <= threshold_val) return null;
+  const active_keys = thr_config.mode === "law"
+    ? ["Mean_1SD", "Mean_2SD"]
+    : thr_config.algos;
 
-      let y_pos;
-      if (positionType === 1) y_pos = 1; // CUSUM: Đáy
-      else if (positionType === 2) y_pos = actual / 2; // Farrington: Giữa
-      else if (positionType === 3) y_pos = actual; // CDC: Đỉnh
-
-      return {
-          y: y_pos,
-          actualValue: actual,
-          thresholdValue: threshold_val
-      };
+  // Ngưỡng mùa: chỉ hiển thị ở chế độ Ngưỡng đang phát triển
+  if (thr_config.mode === "dev") {
+    const line_sea = weeks.map(wk => getThrVal(wk, 'Seasonal'));
+    chart_series.push({
+      name: 'Ngưỡng mùa (Seasonal)',
+      type: 'spline',
+      data: line_sea,
+      color: '#111827',
+      lineWidth: 1.8,
+      dashStyle: 'ShortDash',
+      zIndex: 3
+    });
   }
 
-  const warn_cus_data = weeks.map((wk, i) => getPosPoint(i, line_cus[i], 1)); 
-  const warn_far_data = weeks.map((wk, i) => getPosPoint(i, line_far[i], 2));
-  const warn_cdc_data = weeks.map((wk, i) => getPosPoint(i, line_cdc[i], 3)); 
+  const n_active = active_keys.length;
+  active_keys.forEach((key, idx) => {
+    const meta = thr_algo_meta[key];
+    if (!meta) return;
 
-  // --- F. VẼ HIGHCHARTS ---
+    const line_data = weeks.map(wk => getThrVal(wk, meta.col));
+    const line_id = `thr_line_${key}`;
+
+    chart_series.push({
+      name: meta.label,
+      id: line_id,
+      type: 'spline',
+      data: line_data,
+      color: meta.color,
+      lineWidth: 2,
+      dashStyle: 'Solid',
+      zIndex: 5 + idx
+    });
+
+    const ratio = n_active === 1 ? 1.0 : ((idx + 1) / n_active);
+    const warn_data = weeks.map((wk, i) => {
+      const actual = series_cases[i];
+      const lim = line_data[i];
+      if (actual === null || lim === null || actual <= lim) return null;
+      return {
+        y: Math.max(0.5, actual * ratio),
+        actualValue: actual,
+        thresholdValue: lim
+      };
+    });
+
+    chart_series.push({
+      name: `Vượt ${meta.label}`,
+      linkedTo: line_id,
+      type: 'scatter',
+      data: warn_data,
+      color: meta.color,
+      zIndex: 12 + idx
+    });
+  });
+
   return createHighchart("chart-threshold-final", {
-    chart: { type: 'column' },
+    chart: { type: 'column', style: { fontFamily: 'inherit' }, backgroundColor: 'transparent', height: 460 },
     title: { text: null },
-    subtitle: { 
-        text: `Historical years: ${history_str}`,
-        align: 'right',
-        style: { color: '#666', fontStyle: 'italic' }
+    subtitle: {
+      text: `${mode_label} | Năm tham chiếu: ${history_str}`,
+      align: 'right',
+      style: { color: '#475569', fontSize: '0.82rem' }
     },
-    xAxis: { 
-        categories: weeks, 
-        title: { text: 'Tuần', style: { fontWeight: 'bold', color: '#000' } } 
+    xAxis: {
+      categories: weeks.map(w => 'T' + w),
+      title: { text: 'Tuần', style: { fontWeight: 'bold', color: '#000000' } },
+      labels: { rotation: 0, step: 2 },
+      crosshair: true
     },
-    yAxis: { 
-        title: { text: 'Số ca', style: { fontWeight: 'bold', color: '#000' } }, 
-        min: 0 
+    yAxis: {
+      title: { text: 'Số ca', style: { fontWeight: 'bold', color: '#000000' } },
+      min: 0
     },
-    tooltip: { 
-        shared: true,
-        pointFormatter: function() {
-            if (this.series.type === 'scatter') {
-                return `<span style="color:${this.color}">\u25B2</span> <b>${this.series.name}</b><br/>(Ngưỡng: ${Highcharts.numberFormat(this.thresholdValue, 1)})<br/>`;
-            } else {
-                return `<span style="color:${this.color}">\u25CF</span> ${this.series.name}: <b>${Highcharts.numberFormat(this.y, 0)}</b><br/>`;
-            }
+    tooltip: {
+      shared: true,
+      useHTML: true,
+      pointFormatter: function () {
+        if (this.series.type === 'scatter') {
+          return `<span style="color:${this.color}">▲</span> <b>${this.series.name}</b> <span style="color:#64748b;">(Ngưỡng: ${Highcharts.numberFormat(this.thresholdValue, 1)})</span><br/>`;
+        } else if (this.series.name === 'Số ca mắc') {
+          return `<span style="color:${this.color}">●</span> ${this.series.name}: <b>${Highcharts.numberFormat(this.y, 0)}</b><br/>`;
+        } else {
+          return `<span style="color:${this.color}">●</span> ${this.series.name}: <b>${Highcharts.numberFormat(this.y, 1)}</b><br/>`;
         }
+      }
     },
     plotOptions: {
-        series: { marker: { enabled: false }, zIndex: 2 },
-        scatter: { 
-            marker: { symbol: 'triangle', radius: 6, enabled: true }, 
-            zIndex: 10,
-            tooltip: { headerFormat: '' } 
-        }
-    },
-    series: [
-      {
-        name: 'Số ca mắc', type: 'column', data: series_cases,
-        color: plot_color, zIndex: 1
-      },
-      {
-        name: 'Seasonal', type: 'spline', data: line_sea,
-        color: col_sea, lineWidth: 1.5, dashStyle: 'ShortDash', zIndex: 3
-      },
-      {
-        name: 'Farrington', id: 'far_line', type: 'spline', data: line_far,
-        color: col_far, lineWidth: 2, dashStyle: 'Solid', zIndex: 5
-      },
-      {
-        name: 'Mean+2SD', id: 'cdc_line', type: 'spline', data: line_cdc,
-        color: col_cdc, lineWidth: 2, dashStyle: 'Solid', zIndex: 6
-      },
-      {
-        name: 'Cusum', id: 'cus_line', type: 'spline', data: line_cus,
-        color: col_cus, lineWidth: 2, dashStyle: 'Solid', zIndex: 7
-      },
-      {
-        name: 'Vượt Farrington', linkedTo: 'far_line', type: 'scatter', data: warn_far_data,
-        color: col_far
-      },
-      {
-        name: 'Vượt Mean+2SD', linkedTo: 'cdc_line', type: 'scatter', data: warn_cdc_data,
-        color: col_cdc
-      },
-      {
-        name: 'Vượt CUSUM', linkedTo: 'cus_line', type: 'scatter', data: warn_cus_data,
-        color: col_cus, marker: { symbol: 'triangle' } 
+      series: { marker: { enabled: false }, zIndex: 2 },
+      scatter: {
+        marker: { symbol: 'triangle', radius: 6, enabled: true },
+        zIndex: 15,
+        tooltip: { headerFormat: '' }
       }
-    ]
+    },
+    series: chart_series
   });
 }
 ```
@@ -1230,121 +1277,112 @@ ranking_data = {
 ### Column 2 {width=25%}
 
 ```{ojs}
-//| title: "💡 THÔNG TIN CẢNH BÁO"
+//| title: "Thông tin ngưỡng dịch"
 html`
 <div class="card-body info-card-container" style="padding: 10px;">
-  ${(function(){
-    let ward_info = data_threshold.find(d => 
-      d.Week === sys_max_wk && d.Year === sys_max_yr && 
+  ${(function () {
+    let ward_info = (data_threshold || []).find(d =>
+      Number(d.Week) === Number(sys_max_wk) && Number(d.Year) === Number(sys_max_yr) &&
       d.Disease === selected_disease && d.NoiOHienTai_SauKhiSapNhap_WardId === selected_ward
     );
 
-    if (!ward_info) return `<div style="padding: 20px; color: #999; text-align: center;">Không có dữ liệu tuần này</div>`;
-
-    // 1. TÍNH SỐ CA TUẦN HIỆN TẠI
-    let current_cases = d3.sum(
-        current_data.filter(d => 
-            d.Year === sys_max_yr && d.Week === sys_max_wk && 
-            (selected_ward === "Toàn Thành phố" || (d.NoiOHienTai_SauKhiSapNhap_WardId || d.WardId) === selected_ward)
-        ), 
-        d => d.SoCa
-    ) || 0;
-
-    // 2. TÍNH SỐ CA TÍCH LŨY (TỪ TUẦN 1 ĐẾN TUẦN HIỆN TẠI)
-    let cumulative_cases = d3.sum(
-        current_data.filter(d => 
-            d.Year === sys_max_yr && d.Week <= sys_max_wk && 
-            (selected_ward === "Toàn Thành phố" || (d.NoiOHienTai_SauKhiSapNhap_WardId || d.WardId) === selected_ward)
-        ), 
-        d => d.SoCa
-    ) || 0;
-
-    const getNum = (val) => {
-      if (val === null || val === undefined || val === "") return null;
-      let num = Number(String(val).replace(',', '.'));
-      return isNaN(num) ? null : num;
-    };
-
-    let s = getNum(ward_info.Seasonal) ?? 0;
-    let f = getNum(ward_info.Farrington);
-    let m = getNum(ward_info.CDC);
-    let cu = getNum(ward_info.Cusum);
-
-    // LOGIC CẢNH BÁO
-    let score = 0;
-    let is_over_sea = current_cases >= s;
-    
-    if (is_over_sea) {
-      let is_over_far = f !== null && current_cases > f;
-      let is_over_cdc = m !== null && current_cases > m;
-      let is_over_cus = cu !== null && current_cases > cu;
-
-      if (is_over_far && is_over_cdc) score = 3;
-      else if (is_over_far || is_over_cdc) score = 2;
-      else if (is_over_cus) score = 1;
+    if (!ward_info) {
+      return `<div style="padding: 20px; color: #64748b; text-align: center;">Không có dữ liệu tuần này</div>`;
     }
 
-    let status_color = "#28a745";
-    let status_text = "Bình thường";
-    if (score === 3) { status_color = "#dc3545"; status_text = "Báo động"; }
-    else if (score === 2) { status_color = "#fd7e14"; status_text = "Cảnh báo"; }
-    else if (score === 1) { status_color = "#ffc107"; status_text = "Lưu ý"; }
+    let current_cases = d3.sum(
+      current_data.filter(d =>
+        Number(d.Year) === Number(sys_max_yr) && Number(d.Week) === Number(sys_max_wk) &&
+        (selected_ward === "Toàn Thành phố" || (d.NoiOHienTai_SauKhiSapNhap_WardId || d.WardId) === selected_ward)
+      ),
+      d => d.SoCa
+    ) || 0;
 
-    // HÀM TÍNH %
+    let cumulative_cases = d3.sum(
+      current_data.filter(d =>
+        Number(d.Year) === Number(sys_max_yr) && Number(d.Week) <= Number(sys_max_wk) &&
+        (selected_ward === "Toàn Thành phố" || (d.NoiOHienTai_SauKhiSapNhap_WardId || d.WardId) === selected_ward)
+      ),
+      d => d.SoCa
+    ) || 0;
+
     const getPercentDiff = (val, limit) => {
-      let numLimit = getNum(limit);
-      if (numLimit === null || numLimit < 1) {
-        return `<span style="color: #adb5bd; font-style: italic;">Không xác định</span>`;
+      let numLimit = thr_getNum(limit);
+      if (numLimit === null) {
+        return `<span style="color: #94a3b8; font-style: italic;">Chưa có dữ liệu</span>`;
       }
-      
+      const limTag = `<div style="font-size: 0.74rem; color: #64748b;">Ngưỡng: ${numLimit.toFixed(1)}</div>`;
+      if (numLimit < 1) {
+        return `<span style="color: #94a3b8; font-style: italic;">Không xác định</span>${limTag}`;
+      }
       let diff = ((val - numLimit) / numLimit) * 100;
       if (diff > 0) {
-        return `<span style="color: #dc3545; font-weight: bold;">▲ Tăng ${diff.toFixed(1)}%</span>`;
+        return `<span style="color: #c81e1e; font-weight: 700;">▲ +${diff.toFixed(1)}\%</span>${limTag}`;
       } else if (diff < 0) {
-        return `<span style="color: #28a745; font-weight: bold;">▼ Giảm ${Math.abs(diff).toFixed(1)}%</span>`;
+        return `<span style="color: #15803d; font-weight: 700;">▼ ${diff.toFixed(1)}\%</span>${limTag}`;
       } else {
-        return `<span style="color: #555555; font-weight: bold;">▬ Bằng ngưỡng</span>`;
+        return `<span style="color: #475569; font-weight: 700;">= 0.0%</span>${limTag}`;
       }
     };
 
+    const rows_to_show = [];
+    if (thr_config.mode === "law") {
+      rows_to_show.push({ label: "Mean + 1SD", color: "#d97706", dashed: false, val: ward_info.Mean_1SD });
+      rows_to_show.push({ label: "Mean + 2SD", color: "#c81e1e", dashed: false, val: ward_info.CDC });
+    } else {
+      rows_to_show.push({ label: "Ngưỡng mùa", color: "#111827", dashed: true, val: ward_info.Seasonal });
+      thr_config.algos.forEach(k => {
+        const meta = thr_algo_meta[k];
+        if (meta) {
+          rows_to_show.push({ label: meta.label, color: meta.color, dashed: false, val: ward_info[meta.col] });
+        }
+      });
+    }
+
+    const diffRowsHtml = rows_to_show.map(r => {
+      const swatch = r.dashed
+        ? `<span style="display:inline-block; width:12px; border-top:2px dashed ${r.color}; vertical-align:middle; margin-right:6px;"></span>`
+        : `<span style="display:inline-block; width:12px; height:2.5px; background:${r.color}; vertical-align:middle; margin-right:6px;"></span>`;
+      return `
+        <tr style="border-bottom: 1px solid #f1f5f9;">
+          <td style="padding: 8px 0; color: #1e293b; vertical-align: top;">${swatch}${r.label}</td>
+          <td style="text-align: right; padding: 8px 0; vertical-align: top;">${getPercentDiff(current_cases, r.val)}</td>
+        </tr>
+      `;
+    }).join('');
+
+    const devEmptyHint = (thr_config.mode === "dev" && thr_config.algos.length === 0)
+      ? `<tr><td colspan="2" style="padding: 10px 0; font-size: 0.8rem; color: #64748b; font-style: italic; text-align: center;">Chọn thuật toán ở thanh phía trên để xem chênh lệch.</td></tr>`
+      : '';
+
+    const modeBadge = thr_config.mode === "law"
+      ? `<span style="display:inline-block; background:#f1f5f9; color:#005a87; border:1px solid #cbd5e1; font-size:0.72rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; padding:2px 8px; border-radius:3px;">Luật Phòng bệnh</span>`
+      : `<span style="display:inline-block; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1; font-size:0.72rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; padding:2px 8px; border-radius:3px;">Ngưỡng đang phát triển</span>`;
+
     return `
-      <div style="text-align: center; margin-bottom: 15px; border-bottom: 1px dashed #ccc; padding-bottom: 15px;">
-        <h4 style="color: #005d88; font-weight: bold; font-size: 1.2rem; margin-bottom: 5px;">${selected_ward}</h4>
-        <span class="badge-pill" style="background-color: ${status_color}; color: white; padding: 4px 10px;">Trạng thái: ${status_text}</span>
+      <div style="text-align: center; margin-bottom: 12px; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px;">
+        <h4 style="color: #005a87; font-weight: 700; font-size: 1.1rem; margin: 0 0 6px 0;">${selected_ward}</h4>${modeBadge}
       </div>
 
-      <table style="width: 100%; font-size: 0.95rem;">
-        <tr style="border-bottom: 1px solid #eee;">
-          <td style="padding: 8px 0; color: #666;">Khu vực:</td>
-          <td style="text-align: right; font-weight: 600;">${selected_ward === "Toàn Thành phố" ? "Toàn Thành phố" : (ward_info.KV || "Khác")}</td>
+      <table style="width: 100%; font-size: 0.9rem; border-collapse: collapse;">
+        <tr style="border-bottom: 1px solid #e2e8f0;">
+          <td style="padding: 7px 0; color: #475569;">Khu vực</td>
+          <td style="text-align: right; font-weight: 600; color: #0f172a;">${selected_ward === "Toàn Thành phố" ? "Toàn Thành phố" : (ward_info.KV || "Khác")}</td>
         </tr>
-        <tr style="border-bottom: 1px solid #eee;">
-          <td style="padding: 8px 0; color: #666;">Ca mắc tuần ${sys_max_wk}:</td>
-          <td style="text-align: right; font-weight: bold; color: #005d88; font-size: 1.1rem;">${current_cases}</td>
+        <tr style="border-bottom: 1px solid #e2e8f0;">
+          <td style="padding: 7px 0; color: #475569;">Ca mắc tuần ${sys_max_wk}</td>
+          <td style="text-align: right; font-weight: 700; color: #005a87; font-size: 1.05rem;">${current_cases}</td>
         </tr>
-        <tr style="border-bottom: 1px solid #eee;">
-          <td style="padding: 8px 0; color: #666;">Số ca tích lũy đến tuần ${sys_max_wk}:</td>
-          <td style="text-align: right; font-weight: bold; color: #1a9fcc; font-size: 1.1rem;">${cumulative_cases}</td>
-        </tr>
-        <tr>
-          <td colspan="2" style="padding: 12px 0 5px 0; font-size: 0.85rem; color: #999; text-transform: uppercase;">Chênh lệch so với ngưỡng</td>
+        <tr style="border-bottom: 1px solid #e2e8f0;">
+          <td style="padding: 7px 0; color: #475569;">Tích lũy đến tuần ${sys_max_wk}</td>
+          <td style="text-align: right; font-weight: 700; color: #0f172a; font-size: 1.05rem;">${cumulative_cases}</td>
         </tr>
         <tr>
-          <td style="padding: 6px 0; color: #666;">Ngưỡng mùa:</td>
-          <td style="text-align: right;">${getPercentDiff(current_cases, ward_info.Seasonal)}</td>
+          <td colspan="2" style="padding: 12px 0 4px 0; font-size: 0.72rem; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">
+            Chênh lệch so với ngưỡng
+          </td>
         </tr>
-        <tr>
-          <td style="padding: 6px 0; color: #666;">Ngưỡng Cusum:</td>
-          <td style="text-align: right;">${getPercentDiff(current_cases, ward_info.Cusum)}</td>
-        </tr>
-        <tr>
-          <td style="padding: 6px 0; color: #666;">Ngưỡng Farrington:</td>
-          <td style="text-align: right;">${getPercentDiff(current_cases, ward_info.Farrington)}</td>
-        </tr>
-        <tr>
-          <td style="padding: 6px 0; color: #666;">Ngưỡng Mean+2SD:</td>
-          <td style="text-align: right;">${getPercentDiff(current_cases, ward_info.CDC)}</td>
-        </tr>
+        ${diffRowsHtml}${devEmptyHint}
       </table>
     `;
   })()}
@@ -1356,74 +1394,168 @@ html`
 
 ```{ojs}
 {
-  // 1. INPUT SEARCH
-  const searchInput = Inputs.search(ranking_data, {
-    label: "🔍 Tìm nhanh:", 
-    columns: ["name", "KV"],
-    placeholder: "Nhập tên phường..."
-  });
+  const modeTitle = thr_config.mode === "law"
+    ? "Theo Luật Phòng bệnh"
+    : "Ngưỡng đang phát triển";
 
-  // 2. RENDER VÒNG LẶP
-  for await (const rows of Generators.input(searchInput)) {
-    yield html`
-      
-      <div style="margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
-        <h4 style="margin: 0; color: #3278c3; font-weight: bold;">
-          Bảng kết quả cảnh báo các phường/xã (Tuần ${sys_max_wk})
+  // Danh sách Khu vực lấy động từ dữ liệu bảng hiện tại (sắp xếp chuẩn tiếng Việt)
+  const kvOptions = [...new Set(thr_ward_table_data.map(d => d.KV).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, 'vi'));
+
+  const showAllKvOption = kvOptions.length > 1;
+
+  // Chuẩn hóa chuỗi để tìm nhanh cả có dấu lẫn không dấu
+  const normalizeText = (str) => String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .trim();
+
+  const container = html`
+    <div style="font-family: inherit;">
+      <style>
+        .thr-table-toolbar {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: flex-end;
+          gap: 14px;
+          margin-bottom: 12px;
+        }
+        .thr-filter-field {
+          display: flex;
+          flex-direction: column;
+          gap: 4px;
+        }
+        .thr-filter-label {
+          font-size: 0.72rem;
+          font-weight: 700;
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          color: #64748b;
+        }
+        .thr-filter-input, .thr-filter-select {
+          height: 34px;
+          padding: 4px 10px;
+          border: 1px solid #cbd5e1;
+          border-radius: 4px;
+          font-size: 0.86rem;
+          color: #0f172a;
+          background: #ffffff;
+          font-family: inherit;
+          outline: none;
+          transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+        .thr-filter-input { width: 280px; max-width: 100%; }
+        .thr-filter-select { min-width: 210px; cursor: pointer; }
+        .thr-filter-input:focus, .thr-filter-select:focus {
+          border-color: #005a87;
+          box-shadow: 0 0 0 2px rgba(0, 90, 135, 0.15);
+        }
+        .thr-filter-count {
+          margin-left: auto;
+          font-size: 0.82rem;
+          color: #64748b;
+          padding-bottom: 6px;
+        }
+      </style>
+
+      <div style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+        <h4 style="margin: 0; color: #005a87; font-weight: 700; font-size: 1.05rem;">
+          Bảng theo dõi ngưỡng dịch các phường/xã — Tuần ${sys_max_wk} <span style="font-size: 0.88rem; font-weight: 500; color: #64748b;">(${modeTitle})</span>
         </h4>
       </div>
 
-      <div style="margin-bottom: 10px;">
-        ${searchInput}
+      <div class="thr-table-toolbar">
+        <div class="thr-filter-field">
+          <label class="thr-filter-label" for="thr-search-input">Tìm nhanh</label>
+          <input id="thr-search-input" class="thr-filter-input" type="search" placeholder="Nhập tên phường/xã..." autocomplete="off" />
+        </div>
+
+        <div class="thr-filter-field">
+          <label class="thr-filter-label" for="thr-kv-select">Khu vực</label>
+          <select id="thr-kv-select" class="thr-filter-select">
+            ${showAllKvOption ? html`<option value="__ALL__">Tất cả khu vực</option>` : ""}
+            ${kvOptions.map(kv => html`<option value="${kv}">${kv}</option>`)}
+          </select>
+        </div>
+
+        <div id="thr-row-count" class="thr-filter-count"></div>
       </div>
 
-      <div style="overflow-x: auto; max-height: 600px; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+      <div style="overflow-x: auto; max-height: 600px; border: 1px solid #e2e8f0; border-radius: 4px;">
         <table class="clean-table">
           <thead>
             <tr>
-              <th style="text-align: left; width: 15%;">Khu vực</th>
-              <th style="text-align: left; width: 25%;">Phường/Xã</th>
+              <th style="text-align: left; width: 16%;">Khu vực</th>
+              <th style="text-align: left; width: 24%;">Phường/Xã</th>
               <th style="text-align: center;">Số ca</th>
               <th style="text-align: center;">Số ca/100k dân</th>
               <th style="text-align: center;">So với tuần trước</th>
               <th style="text-align: center;">So với TB 4 tuần trước</th>
-              <th style="text-align: center;">Cảnh báo</th>
+              <th style="text-align: center;">Vượt ngưỡng đang chọn</th>
             </tr>
           </thead>
-          <tbody>
-            ${rows.map(row => {
-              let warn_badges = [];
-              if (row.far_flag) warn_badges.push(`<span class="badge-pill bg-danger-subtle" style="font-size:0.75rem; margin-right:2px;">Farrington</span>`);
-              if (row.cus_flag) warn_badges.push(`<span class="badge-pill bg-primary-subtle" style="font-size:0.75rem; margin-right:2px;">Cusum</span>`);
-              if (row.cdc_flag) warn_badges.push(`<span class="badge-pill bg-warning-subtle" style="font-size:0.75rem;">Mean+2SD</span>`);
-              if (warn_badges.length === 0) warn_badges.push(`<span style="color: #adb5bd;">-</span>`);
-
-              const col_prev = row.diff_prev_str.includes("+") ? "color: #d63384;" : (row.diff_prev_str.includes("-") ? "color: #20c997;" : "color: #adb5bd;");
-              const col_4w = row.diff_4w_str.includes("+") ? "color: #d63384;" : (row.diff_4w_str.includes("-") ? "color: #20c997;" : "color: #adb5bd;");
-              
-              let bg_style = "background-color: white;";
-              if (row.score === 3) bg_style = "background-color: #fff0f0;";      
-              else if (row.score === 2) bg_style = "background-color: #fff5e6;"; 
-              else if (row.score === 1) bg_style = "background-color: #fffbf0;"; 
-
-              return html`
-                <tr style="${bg_style}">
-                  <td style="text-align: left;">${row.KV}</td>
-                  <td style="text-align: left; font-weight: 600;">${row.name}</td>
-                  <td style="text-align: center; font-size: 1rem;">${row.cases}</td>
-                  <td style="text-align: center;">${row.rate}</td>
-                  <td style="text-align: center; ${col_prev}">${row.diff_prev_str}</td>
-                  <td style="text-align: center; ${col_4w}">${row.diff_4w_str}</td>
-                  <td style="text-align: center; line-height: 1.8;">${html`${warn_badges.join(" ")}`}</td> 
-                </tr>
-              `;
-            })}
-            ${rows.length === 0 ? html`<tr><td colspan="7" style="text-align:center; padding: 30px; color: #999;">🔍 Không tìm thấy kết quả phù hợp</td></tr>` : ""}
-          </tbody>
+          <tbody id="thr-table-body"></tbody>
         </table>
       </div>
-    `;
-  }
+    </div>
+  `;
+
+  const searchInput = container.querySelector('#thr-search-input');
+  const kvSelect = container.querySelector('#thr-kv-select');
+  const tbody = container.querySelector('#thr-table-body');
+  const countEl = container.querySelector('#thr-row-count');
+
+  const renderRows = () => {
+    const query = normalizeText(searchInput.value);
+    const selectedKv = kvSelect.value;
+
+    const filtered = thr_ward_table_data.filter(row => {
+      const kvMatch = (selectedKv === "__ALL__") || (row.KV === selectedKv);
+      if (!kvMatch) return false;
+      if (!query) return true;
+      return normalizeText(row.name).includes(query) || normalizeText(row.KV).includes(query);
+    });
+
+    countEl.innerHTML = `Hiển thị <b>${filtered.length}</b> / ${thr_ward_table_data.length} phường/xã`;
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding: 28px; color: #64748b;">Không tìm thấy kết quả phù hợp</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = filtered.map(row => {
+      let warn_badges = row.exceeded_keys.map(k => {
+        const m = thr_algo_meta[k];
+        return `<span style="display:inline-block; background:${m.badgeBg}; color:${m.badgeColor}; border:1px solid ${m.badgeBorder}; padding:2px 7px; border-radius:3px; font-size:0.75rem; font-weight:600; margin:1px 2px;">${m.label}</span>`;
+      });
+      if (warn_badges.length === 0) {
+        warn_badges.push(`<span style="color: #94a3b8;">—</span>`);
+      }
+
+      const col_prev = row.diff_prev_str.includes("+") ? "color: #c81e1e;" : (row.diff_prev_str.includes("-") ? "color: #15803d;" : "color: #94a3b8;");
+      const col_4w = row.diff_4w_str.includes("+") ? "color: #c81e1e;" : (row.diff_4w_str.includes("-") ? "color: #15803d;" : "color: #94a3b8;");
+
+      return `
+        <tr style="background-color: white;">
+          <td style="text-align: left;">${row.KV}</td>
+          <td style="text-align: left; font-weight: 600;">${row.name}</td>
+          <td style="text-align: center; font-size: 0.98rem;">${row.cases}</td>
+          <td style="text-align: center;">${row.rate}</td>
+          <td style="text-align: center; ${col_prev}">${row.diff_prev_str}</td>
+          <td style="text-align: center; ${col_4w}">${row.diff_4w_str}</td>
+          <td style="text-align: center; line-height: 1.8;">${warn_badges.join(" ")}</td>
+        </tr>
+      `;
+    }).join("");
+  };
+
+  searchInput.addEventListener("input", renderRows);
+  kvSelect.addEventListener("change", renderRows);
+
+  renderRows();
+  return container;
 }
 ```
 
@@ -1653,7 +1785,7 @@ viewof map_controls = Inputs.form({
   
   if (Highcharts) {
     Highcharts.chart(chart_container, {
-      chart: { type: 'line', style: { fontFamily: 'Arial' } },
+      chart: { type: 'line', style: { fontFamily: 'inherit' } },
       title: { 
           text: ward_name, 
           style: { fontSize: '16px', fontWeight: 'bold', color: '#003366' }
@@ -1964,296 +2096,678 @@ html`
 ```{ojs}
 //| output: false
 
-// ==========================================
-// XỬ LÝ DỮ LIỆU TỪ 2 NGUỒN: THỰC TẾ & DỰ BÁO (XGBoost)
-// ==========================================
+// =============================================================================
+// XỬ LÝ DỮ LIỆU DỰ BÁO (XGBoost) & ĐÁNH GIÁ HIỆU NĂNG (APE / sMAPE / RMSE / CI)
+// =============================================================================
 pred_weeks = Array.from({length: 52}, (_, i) => i + 1);
 
-// 1. SỐ CA THỰC TẾ (Đồng bộ theo Sidebar)
-actual_cases_pred = pred_weeks.map(wk => {
-  if (wk > sys_max_wk) return null; 
-  let rows = chart_raw_data.filter(d => Number(d.Week) === wk);
-  return d3.sum(rows, d => d.SoCa) || 0;
-});
-
-// Hàm ép kiểu an toàn
+// Hàm ép kiểu an toàn (chống lỗi NA, null, dấu phẩy Excel, lệch hoa/thường tên cột)
 getPredVal = (row, colName) => {
   if (!row) return null;
   let targetKey = Object.keys(row).find(k => k.trim().toLowerCase() === colName.trim().toLowerCase());
   if (!targetKey) return null;
-  
+
   let val_str = String(row[targetKey]).trim();
   if (val_str === "" || val_str.toLowerCase() === "na" || val_str.toLowerCase() === "null") return null;
-  
-  let num = Number(val_str.replace(',', '.')); 
+
+  let num = Number(val_str.replace(',', '.'));
   return isNaN(num) ? null : num;
 };
 
-// 2. DỮ LIỆU DỰ BÁO (Từ pred.dat)
-pred_data_filtered = data_pred.filter(d => {
-  let year_ok = !d.Year || String(d.Year) === String(sys_max_yr);
-  
+// 1. SỐ CA THỰC TẾ (Khóa cứng vào năm mới nhất sys_max_yr, tránh lệch khi Sidebar ẩn chọn Năm)
+actual_cases_pred = pred_weeks.map(wk => {
+  if (wk > sys_max_wk) return null;
+  let rows = current_data.filter(d => {
+    let ward_col = d.NoiOHienTai_SauKhiSapNhap_WardId || d.WardId;
+    let ward_ok = (selected_ward === "Toàn Thành phố") || (ward_col === selected_ward);
+    return ward_ok && Number(d.Year) === Number(sys_max_yr) && Number(d.Week) === wk;
+  });
+  return d3.sum(rows, d => Number(d.SoCa) || 0);
+});
+
+// 2. LỌC DỮ LIỆU DỰ BÁO TỪ pred.dat (Strict Mode cho Toàn TP & 13 phường/xã)
+pred_data_filtered = (data_pred || []).filter(d => {
+  let year_ok = !d.Year || Number(d.Year) === Number(sys_max_yr);
+
   let disKey = Object.keys(d).find(k => k.trim().toLowerCase() === "disease");
   let disease_ok = true;
   if (disKey && d[disKey]) {
-      let disVal = String(d[disKey]).trim().toLowerCase();
-      if (disVal !== "na" && disVal !== "null" && disVal !== "") {
-          disease_ok = (disVal === String(selected_disease).toLowerCase());
-      }
+    let disVal = String(d[disKey]).trim().toLowerCase();
+    if (disVal !== "na" && disVal !== "null" && disVal !== "") {
+      disease_ok = (disVal === String(selected_disease).toLowerCase());
+    }
   }
 
-  let wardKey = Object.keys(d).find(k => k.trim().toLowerCase() === "noiohientai_saukhisapnhap_wardid" || k.trim().toLowerCase() === "wardid");
-  let ward_ok = false; 
-  
+  let wardKey = Object.keys(d).find(k => {
+    let kl = k.trim().toLowerCase();
+    return kl === "noiohientai_saukhisapnhap_wardid" || kl === "wardid";
+  });
+
+  let ward_ok = false;
   if (selected_ward === "Toàn Thành phố") {
-      if (!wardKey || !d[wardKey]) {
-          ward_ok = true;
-      } else {
-          let wardVal = String(d[wardKey]).trim().toLowerCase();
-          if (wardVal === "na" || wardVal === "null" || wardVal === "" || wardVal === "toàn thành phố") {
-              ward_ok = true;
-          }
+    if (!wardKey || !d[wardKey]) {
+      ward_ok = true;
+    } else {
+      let wardVal = String(d[wardKey]).trim().toLowerCase();
+      if (wardVal === "na" || wardVal === "null" || wardVal === "" || wardVal === "toàn thành phố") {
+        ward_ok = true;
       }
-  } else {
-      if (wardKey && d[wardKey]) {
-          let wardVal = String(d[wardKey]).trim().toLowerCase();
-          if (wardVal === String(selected_ward).toLowerCase()) {
-              ward_ok = true;
-          }
-      }
+    }
+  } else if (wardKey && d[wardKey]) {
+    let wardVal = String(d[wardKey]).trim().toLowerCase();
+    if (wardVal === String(selected_ward).trim().toLowerCase()) {
+      ward_ok = true;
+    }
   }
-  
+
   return year_ok && disease_ok && ward_ok;
 });
 
-// 3. BÓC TÁCH XGBOOST VÀ KHOẢNG TIN CẬY
-series_pred_xgboost = pred_weeks.map(wk => {
-  if (wk < sys_max_wk) return null; 
-  if (wk === sys_max_wk) return actual_cases_pred[wk - 1]; // Điểm neo
-  
+// 3. BÓC TÁCH DỮ LIỆU GỐC CỦA MÔ HÌNH (Không cắt quá khứ để đối chiếu thực tế từ tuần bắt đầu chạy model)
+pred_raw_xgboost = pred_weeks.map(wk => {
   let row = pred_data_filtered.find(d => Number(d.Week || d.week) === wk);
   return getPredVal(row, 'Pred_XGBoost');
 });
 
-series_pred_lower = pred_weeks.map(wk => {
-  if (wk < sys_max_wk) return null; 
-  if (wk === sys_max_wk) return actual_cases_pred[wk - 1]; 
-  
+pred_raw_lower = pred_weeks.map(wk => {
   let row = pred_data_filtered.find(d => Number(d.Week || d.week) === wk);
   return getPredVal(row, 'lower');
 });
 
-series_pred_upper = pred_weeks.map(wk => {
-  if (wk < sys_max_wk) return null; 
-  if (wk === sys_max_wk) return actual_cases_pred[wk - 1]; 
-  
+pred_raw_upper = pred_weeks.map(wk => {
   let row = pred_data_filtered.find(d => Number(d.Week || d.week) === wk);
   return getPredVal(row, 'upper');
 });
 
-// Mảng cấu trúc cho vùng mờ arearange
+// Tự động xác định mốc bắt đầu & kết thúc dự báo từ pred.dat (tự khớp T39 hoặc T41...)
+pred_meta = {
+  const valid_wks = pred_weeks.filter(wk => pred_raw_xgboost[wk - 1] !== null);
+  const start_wk = valid_wks.length > 0 ? Math.min(...valid_wks) : null;
+  const end_wk = valid_wks.length > 0 ? Math.max(...valid_wks) : null;
+  // Chỉ nối điểm neo nếu tuần hiện tại nằm ngay sát trước tuần dự báo đầu tiên (chưa có tuần chồng lấp)
+  const needs_anchor = (start_wk !== null && sys_max_wk === start_wk - 1 && actual_cases_pred[sys_max_wk - 1] !== null);
+  return { has_data: valid_wks.length > 0, start_wk, end_wk, needs_anchor };
+}
+
+// 4. CHUỖI VẼ BIỂU ĐỒ ROW 1
+series_pred_xgboost = pred_weeks.map(wk => {
+  if (pred_meta.needs_anchor && wk === sys_max_wk) return actual_cases_pred[wk - 1];
+  return pred_raw_xgboost[wk - 1];
+});
+
+series_pred_lower = pred_weeks.map(wk => {
+  if (pred_meta.needs_anchor && wk === sys_max_wk) return actual_cases_pred[wk - 1];
+  return pred_raw_lower[wk - 1];
+});
+
+series_pred_upper = pred_weeks.map(wk => {
+  if (pred_meta.needs_anchor && wk === sys_max_wk) return actual_cases_pred[wk - 1];
+  return pred_raw_upper[wk - 1];
+});
+
 series_pred_ci = pred_weeks.map(wk => {
   let low = series_pred_lower[wk - 1];
   let up = series_pred_upper[wk - 1];
   return (low !== null && up !== null) ? [low, up] : [null, null];
 });
+
+// 5. TÍNH CHỈ SỐ ĐÁNH GIÁ MÔ HÌNH (Chỉ tính trên các tuần đã có ĐỒNG THỜI thực tế & dự báo)
+pred_eval = {
+  const rows = [];
+  for (let wk = 1; wk <= 52; wk++) {
+    const act = actual_cases_pred[wk - 1];
+    const pred = pred_raw_xgboost[wk - 1];
+    const low = pred_raw_lower[wk - 1];
+    const up = pred_raw_upper[wk - 1];
+
+    if (act !== null && pred !== null) {
+      const abs_err = Math.abs(act - pred);
+      const ape = act > 0 ? (abs_err / act) * 100 : null;
+      const denom = (Math.abs(act) + Math.abs(pred)) / 2;
+      const smape = denom === 0 ? 0 : (abs_err / denom) * 100;
+      const has_ci = (low !== null && up !== null);
+      const in_ci = has_ci ? (act >= low && act <= up) : null;
+
+      rows.push({
+        wk,
+        label: "T" + wk,
+        actual: act,
+        pred,
+        lower: low,
+        upper: up,
+        abs_err,
+        ape: ape !== null ? Number(ape.toFixed(1)) : null,
+        smape: Number(smape.toFixed(1)),
+        in_ci
+      });
+    }
+  }
+
+  const n_eval = rows.length;
+  const ape_vals = rows.filter(r => r.ape !== null).map(r => r.ape);
+  const smape_vals = rows.map(r => r.smape);
+
+  const mean_ape = ape_vals.length > 0 ? d3.mean(ape_vals) : null;
+  const mean_smape = smape_vals.length > 0 ? d3.mean(smape_vals) : null;
+  const rmse = n_eval > 0 ? Math.sqrt(d3.mean(rows.map(r => Math.pow(r.actual - r.pred, 2)))) : null;
+
+  const ci_rows = rows.filter(r => r.in_ci !== null);
+  const ci_covered = ci_rows.filter(r => r.in_ci).length;
+  const ci_total = ci_rows.length;
+  const ci_pct = ci_total > 0 ? (ci_covered / ci_total) * 100 : null;
+
+  const best_wk = n_eval > 0 ? rows.reduce((a, b) => a.smape <= b.smape ? a : b) : null;
+  const worst_wk = n_eval > 0 ? rows.reduce((a, b) => a.smape >= b.smape ? a : b) : null;
+
+  // Đánh giá xu hướng các tuần tương lai (sau sys_max_wk)
+  const future_wks = pred_weeks
+    .filter(wk => wk > sys_max_wk && pred_raw_xgboost[wk - 1] !== null)
+    .map(wk => ({ wk, val: pred_raw_xgboost[wk - 1], upper: pred_raw_upper[wk - 1] }));
+
+  let future_trend = null;
+  if (future_wks.length > 0) {
+    const base_val = actual_cases_pred[sys_max_wk - 1] ?? future_wks[0].val;
+    const end_val = future_wks[future_wks.length - 1].val;
+    const peak_obj = future_wks.reduce((a, b) => a.val >= b.val ? a : b);
+    const pct_change = base_val > 0 ? ((end_val - base_val) / base_val) * 100 : 0;
+    future_trend = {
+      start_wk: future_wks[0].wk,
+      end_wk: future_wks[future_wks.length - 1].wk,
+      end_val,
+      peak_wk: peak_obj.wk,
+      peak_val: peak_obj.val,
+      peak_upper: peak_obj.upper,
+      pct_change
+    };
+  }
+
+  return {
+    rows, n_eval, mean_ape, mean_smape, rmse,
+    ci_covered, ci_total, ci_pct, best_wk, worst_wk, future_trend
+  };
+}
 ```
 
 ## Row 1
 
 ```{ojs}
-//| title: "Biểu đồ dự báo diễn tiến dịch bệnh"
+//| title: "Biểu đồ dự báo diễn tiến dịch bệnh (Thực tế vs XGBoost)"
 
 chart_pred_main = {
   if (selected_disease === "Tay chân miệng") {
     return html`
       <div style="height: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; background-color: #f8f9fa; border: 2px dashed #dee2e6; border-radius: 8px; padding: 20px;">
-        <h4 style="color: #6c757d; font-weight: 600; margin: 0; margin-bottom: 8px;">Chưa có dữ liệu dự báo</h4>
+        <h4 style="color: #6c757d; font-weight: 600; margin: 0 0 8px 0; font-family: inherit;">Chưa có dữ liệu dự báo</h4>
         <span style="color: #adb5bd; font-size: 0.95rem; text-align: center;">Mô hình dự báo Tay chân miệng đang được phát triển và kiểm định.</span>
       </div>
     `;
-  } else {
-    
-    let hasPredData = series_pred_xgboost.some((v, idx) => v !== null && idx > sys_max_wk);
+  }
 
-    const chartNode = createHighchart("chart-pred-main", {
-      chart: { type: 'line' },
-      xAxis: { 
-        categories: pred_weeks.map(w => 'T' + w), // Đổi thành T1, T2... T52
-        title: { text: 'Tuần', style: { fontWeight: 'bold', color: '#000000' } },
-        labels: { 
-          rotation: 0,   
-          step: 4       
-        },
-        crosshair: true,
-        plotLines: [{
-          color: '#1a9fcc',
-          width: 2,
-          dashStyle: 'Dash',
-          value: sys_max_wk - 1, 
-          zIndex: 5,
-        }]
-      },
-      yAxis: { 
-        title: { text: 'Số ca mắc', style: { fontWeight: 'bold', color: '#000000' } },
-        min: 0
-      },
-      tooltip: { 
-        shared: true, 
-        useHTML: true,
-        formatter: function () {
-          let tooltipHtml = `<b>${this.x}</b><br/>`;
-          
-          this.points.forEach(p => {
-             // Ẩn các đường biên và arearange khỏi tooltip để giao diện gọn gàng
-             if (p.series.name.includes('Cận') || p.series.name.includes('KTC')) return;
+  // Xây dựng PlotBands & PlotLines tự động theo mốc thực tế và mốc chạy mô hình
+  const plotBands = [];
+  const plotLines = [];
 
-             if (p.series.name === 'Số ca thực tế') {
-                 tooltipHtml += `<span style="color:${p.color}">●</span> Thực tế: <b>${Highcharts.numberFormat(p.y, 0)} ca</b><br/>`;
-             }
-             if (p.series.name === 'Dự báo XGBoost') {
-                 if (this.x === 'T' + sys_max_wk) return; // Bỏ qua điểm neo tuần hiện tại
-                 
-                 let lowVal = series_pred_lower[this.point.index];
-                 let upVal = series_pred_upper[this.point.index];
-                 let ciStr = (lowVal !== null && upVal !== null) 
-                     ? ` <span style="color:#888; font-size: 0.85em;">(${Highcharts.numberFormat(lowVal, 0)} - ${Highcharts.numberFormat(upVal, 0)})</span>` : '';
-                 
-                 tooltipHtml += `<span style="color:${p.color}">■</span> Dự báo: <b>${Highcharts.numberFormat(p.y, 0)} ca</b>${ciStr}<br/>`;
-             }
-          });
-          return tooltipHtml;
-        }
-      },
-      plotOptions: {
-        line: { 
-          connectNulls: false 
-        }
-      },
-      series: [
-        { 
-            name: 'Khoảng tin cậy 95%', type: 'arearange', 
-            data: series_pred_ci, color: '#ff9999', fillOpacity: 0.2, 
-            lineWidth: 0, marker: { enabled: false }, zIndex: 1, enableMouseTracking: false 
-        },
-        { 
-            name: 'Cận dưới (Lower)', type: 'line', 
-            data: series_pred_lower, color: '#ff7f7f', 
-            lineWidth: 1.5, dashStyle: 'solid', marker: { enabled: false }, zIndex: 2, enableMouseTracking: false, showInLegend: false
-        },
-        { 
-            name: 'Cận trên (Upper)', type: 'line', 
-            data: series_pred_upper, color: '#ff7f7f', 
-            lineWidth: 1.5, dashStyle: 'solid', marker: { enabled: false }, zIndex: 2, enableMouseTracking: false, showInLegend: false
-        },
-        { 
-            name: 'Dự báo XGBoost', data: series_pred_xgboost, 
-            color: '#dc3545', dashStyle: 'ShortDash', 
-            lineWidth: 2.5, marker: { symbol: 'square', radius: 3, enabled: true }, zIndex: 3 
-        },
-        { 
-            name: 'Số ca thực tế', data: actual_cases_pred, 
-            color: '#222222', 
-            lineWidth: 2.5, marker: { symbol: 'circle', radius: 3, enabled: true }, zIndex: 4 
-        }
-      ]
+  if (pred_meta.has_data) {
+    // Mốc bắt đầu chạy mô hình dự báo (VD: T39 hoặc T41)
+    plotLines.push({
+      color: '#1a9fcc',
+      width: 1.8,
+      dashStyle: 'Dash',
+      value: pred_meta.start_wk - 1,
+      zIndex: 5,
+      label: {
+        text: 'Bắt đầu dự báo (T' + pred_meta.start_wk + ')',
+        style: { color: '#1a9fcc', fontWeight: 'bold', fontSize: '0.78rem' },
+        y: 14
+      }
     });
 
-    const wrapper = document.createElement("div");
-    wrapper.style.position = "relative";
-    wrapper.style.width = "100%";
-    wrapper.style.height = "100%";
-    wrapper.appendChild(chartNode);
-    
-    let toastHtml = '';
-    if (!hasPredData && selected_ward !== "Toàn Thành phố") {
-      toastHtml = `
-        <div style="position: absolute; top: 15px; right: 25px; background: rgba(255, 243, 205, 0.95); border-left: 4px solid #ffc107; color: #856404; padding: 12px 18px; border-radius: 6px; font-size: 0.9rem; box-shadow: 0 4px 15px rgba(0,0,0,0.1); z-index: 100; backdrop-filter: blur(5px);">
-          ⚠️ <b>Đang cập nhật:</b> Mô hình XGBoost cho <b>${selected_ward}</b> đang được tính toán. Vui lòng xem tạm ở mức Toàn thành phố.
-        </div>
-      `;
-    } else if (hasPredData) {
-      toastHtml = `
-        <div style="position: absolute; top: 15px; right: 25px; background: rgba(232, 244, 253, 0.9); border-left: 4px solid #1a9fcc; color: #0c5460; padding: 10px 15px; border-radius: 6px; font-size: 0.85rem; box-shadow: 0 4px 15px rgba(0,0,0,0.1); z-index: 100; animation: fadeOut 8s forwards; pointer-events: none;">
-          💡 <b>Cập nhật:</b> Mô hình XGBoost đã triển khai (Tuần ${sys_max_wk + 1} - 52)
-        </div>
-        <style>@keyframes fadeOut { 0% {opacity: 1;} 80% {opacity: 1;} 100% {opacity: 0; display:none;} }</style>
-      `;
+    // Nếu đã có tuần đối chiếu chồng lấp (sys_max_wk >= start_wk)
+    if (sys_max_wk >= pred_meta.start_wk) {
+      const overlap_end = Math.min(sys_max_wk, pred_meta.end_wk);
+      plotBands.push({
+        from: pred_meta.start_wk - 1,
+        to: overlap_end - 1,
+        color: 'rgba(26, 159, 204, 0.06)',
+        label: {
+          text: 'Giai đoạn đối chiếu',
+          style: { color: '#64748b', fontSize: '0.75rem', fontStyle: 'italic' },
+          y: 14
+        }
+      });
+
+      if (sys_max_wk > pred_meta.start_wk) {
+        plotLines.push({
+          color: '#64748b',
+          width: 1.5,
+          dashStyle: 'Dot',
+          value: sys_max_wk - 1,
+          zIndex: 5,
+          label: {
+            text: 'Hiện tại (T' + sys_max_wk + ')',
+            style: { color: '#475569', fontWeight: 'bold', fontSize: '0.78rem' },
+            y: 30
+          }
+        });
+      }
     }
-    
-    wrapper.insertAdjacentHTML('beforeend', toastHtml);
-    return wrapper;
   }
+
+  const chartNode = createHighchart("chart-pred-main", {
+    chart: {
+      type: 'line',
+      backgroundColor: 'transparent',
+      style: { fontFamily: 'inherit' },
+      height: 410
+    },
+    xAxis: {
+      categories: pred_weeks.map(w => 'T' + w),
+      title: { text: 'Tuần giám sát', style: { fontWeight: 'bold', color: '#000000' } },
+      labels: { rotation: 0, step: 2 },
+      crosshair: true,
+      plotBands: plotBands,
+      plotLines: plotLines
+    },
+    yAxis: {
+      title: { text: 'Số ca mắc', style: { fontWeight: 'bold', color: '#000000' } },
+      min: 0
+    },
+    tooltip: {
+      shared: true,
+      useHTML: true,
+      formatter: function () {
+        let tooltipHtml = `<b>${this.x} / ${sys_max_yr}</b><br/>`;
+        let actVal = null;
+        let predVal = null;
+        let wkIdx = null;
+
+        this.points.forEach(p => {
+          if (p.series.name.includes('Cận') || p.series.name.includes('Vùng')) return;
+          wkIdx = p.point.index;
+
+          if (p.series.name === 'Số ca thực tế') {
+            actVal = p.y;
+            tooltipHtml += `<span style="color:${p.color}">●</span> Thực tế: <b>${Highcharts.numberFormat(p.y, 0)} ca</b><br/>`;
+          }
+          if (p.series.name === 'Dự báo XGBoost') {
+            if (pred_meta.needs_anchor && (wkIdx + 1) === sys_max_wk) return;
+            predVal = p.y;
+            let lowVal = series_pred_lower[wkIdx];
+            let upVal = series_pred_upper[wkIdx];
+            let ciStr = (lowVal !== null && upVal !== null)
+              ? ` <span style="color:#666; font-size:0.85em;">(${Highcharts.numberFormat(lowVal, 0)} – ${Highcharts.numberFormat(upVal, 0)})</span>`
+              : '';
+            tooltipHtml += `<span style="color:${p.color}">■</span> Dự báo: <b>${Highcharts.numberFormat(p.y, 0)} ca</b>${ciStr}<br/>`;
+          }
+        });
+
+        // Nếu tuần này có cả Thực tế & Dự báo -> hiện luôn sai số tức thời
+        if (actVal !== null && predVal !== null) {
+          let diff = predVal - actVal;
+          let denom = (Math.abs(actVal) + Math.abs(predVal)) / 2;
+          let smapeWk = denom === 0 ? 0 : (Math.abs(diff) / denom) * 100;
+          let sign = diff > 0 ? '+' : '';
+          tooltipHtml += `<div style="margin-top:4px; padding-top:4px; border-top:1px dashed #ddd; font-size:0.82rem; color:#475569;">↳ Chênh lệch: <b>${sign}${Highcharts.numberFormat(diff, 0)} ca</b> | sAPE: <b>${smapeWk.toFixed(1)}%</b></div>`;
+        }
+        return tooltipHtml;
+      }
+    },
+    plotOptions: {
+      line: { connectNulls: false }
+    },
+    series: [
+      {
+        name: 'Vùng khoảng tin cậy 95%',
+        type: 'arearange',
+        data: series_pred_ci,
+        color: '#ff9999',
+        fillOpacity: 0.2,
+        lineWidth: 0,
+        marker: { enabled: false },
+        zIndex: 1,
+        enableMouseTracking: false
+      },
+      {
+        name: 'Cận dưới (Lower)',
+        type: 'line',
+        data: series_pred_lower,
+        color: '#ff7f7f',
+        lineWidth: 1.5,
+        dashStyle: 'Solid',
+        marker: { enabled: false },
+        zIndex: 2,
+        enableMouseTracking: false,
+        showInLegend: false
+      },
+      {
+        name: 'Cận trên (Upper)',
+        type: 'line',
+        data: series_pred_upper,
+        color: '#ff7f7f',
+        lineWidth: 1.5,
+        dashStyle: 'Solid',
+        marker: { enabled: false },
+        zIndex: 2,
+        enableMouseTracking: false,
+        showInLegend: false
+      },
+      {
+        name: 'Dự báo XGBoost',
+        data: series_pred_xgboost,
+        color: '#dc3545',
+        dashStyle: 'ShortDash',
+        lineWidth: 2.5,
+        marker: { symbol: 'square', radius: 3.5, enabled: true },
+        zIndex: 3
+      },
+      {
+        name: 'Số ca thực tế',
+        data: actual_cases_pred,
+        color: '#222222',
+        lineWidth: 2.5,
+        marker: { symbol: 'circle', radius: 3.5, enabled: true },
+        zIndex: 4
+      }
+    ]
+  });
+
+  const wrapper = document.createElement("div");
+  wrapper.style.cssText = "position: relative; width: 100%; height: 100%;";
+  wrapper.appendChild(chartNode);
+
+  if (!pred_meta.has_data && selected_ward !== "Toàn Thành phố") {
+    wrapper.insertAdjacentHTML('beforeend', `
+      <div style="position: absolute; top: 12px; right: 20px; background: rgba(255, 243, 205, 0.96); border-left: 4px solid #ffc107; color: #856404; padding: 10px 16px; border-radius: 6px; font-size: 0.88rem; box-shadow: 0 4px 12px rgba(0,0,0,0.08); z-index: 100;">
+        ⚠️ <b>Đang phát triển mô hình:</b> Chưa có kết quả dự báo cho <b>${selected_ward}</b>. Vui lòng chọn <i>Toàn Thành phố</i> hoặc một trong các phường/xã đã triển khai.
+      </div>
+    `);
+  }
+
+  return wrapper;
 }
 ```
 
 ## Row 2
 
+### Column 1 {width=60%}
+
 ```{ojs}
-//| title: "Nhận định & Mô tả thuật toán"
+//| title: "Đánh giá sai số dự báo theo tuần (APE & sAPE %)"
 
 {
   if (selected_disease === "Tay chân miệng") {
-    return html`<div style="display:none;"></div>`; 
+    return html`<div style="display:none;"></div>`;
   }
 
-  let start_pred_val = series_pred_xgboost[sys_max_wk] || 0; 
-  let end_pred_val = [...series_pred_xgboost].reverse().find(v => v !== null) || 0;
-  let is_trend_up = end_pred_val > start_pred_val;
+  if (!pred_meta.has_data) {
+    return html`
+      <div style="height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f8f9fa; border: 2px dashed #dee2e6; border-radius: 8px; padding: 20px; text-align: center;">
+        <div style="font-size: 2rem; opacity: 0.4; margin-bottom: 8px;">📉</div>
+        <div style="color: #6c757d; font-weight: 600;">Chưa có dữ liệu dự báo cho ${selected_ward}</div>
+        <div style="color: #94a3b8; font-size: 0.88rem; margin-top: 4px;">Đang trong quá trình phát triển mô hình cho địa bàn này.</div>
+      </div>
+    `;
+  }
 
-  let hasPredData = series_pred_xgboost.some((v, idx) => v !== null && idx > sys_max_wk);
-
-  return html`
-    <div style="display: flex; gap: 20px; width: 100%; padding: 5px;">
-      
-      <!-- CỘT 1: NHẬN ĐỊNH KẾT QUẢ -->
-      <div style="flex: 1; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-        <h4 style="margin-top: 0; color: #d32f2f; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-          Nhận định kết quả dự báo
-        </h4>
-        <div style="color: #444; font-size: 0.95rem; line-height: 1.6; margin-top: 15px;">
-          ${!hasPredData 
-            ? `<div style="padding: 20px; text-align: center; color: #888; font-style: italic;">Đang chờ cập nhật kết quả dự báo cho địa bàn này...</div>`
-            : `
-              <p>Dựa trên kết quả chạy mô hình từ Tuần ${sys_max_wk + 1} cho <b>${selected_ward}</b>, hệ thống ghi nhận:</p>
-              <ul style="padding-left: 20px; margin-bottom: 15px;">
-                <li style="margin-bottom: 8px;">Đường dự báo (màu đỏ đứt nét, đánh dấu bằng ô vuông) thể hiện giá trị kỳ vọng về số ca mắc mới trong các tuần tới.</li>
-                <li style="margin-bottom: 8px;">Vùng mây nền kết hợp với hai đường biên cận trên và cận dưới (màu đỏ nhạt, nét liền độ dày 1.5) tạo thành hành lang khoảng tin cậy 95%.</li>
-                <li>Theo mô hình XGBoost, số ca mắc có dấu hiệu <b>${is_trend_up ? '<span style="color:#d32f2f; font-weight:bold;">TĂNG</span>' : '<span style="color:#28a745; font-weight:bold;">GIẢM HOẶC ĐI NGANG</span>'}</b> trong giai đoạn cuối năm ${sys_max_yr}.</li>
-              </ul>
-              <div style="background: #fff8e1; border-left: 4px solid #ffc107; padding: 10px 15px; border-radius: 4px; font-size: 0.85rem; color: #856404;">
-                <b>Khuyến nghị:</b> Các đơn vị y tế dự phòng cần căn cứ vào <i>cận trên (Upper limit)</i> của biểu đồ để chuẩn bị sẵn sàng vật tư và nhân lực ứng phó.
-              </div>
-            `
-          }
+  if (pred_eval.n_eval === 0) {
+    return html`
+      <div style="height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f8f9fa; border: 2px dashed #dee2e6; border-radius: 8px; padding: 24px; text-align: center;">
+        <div style="font-size: 2rem; opacity: 0.45; margin-bottom: 8px;">⏳</div>
+        <div style="color: #475569; font-weight: 600;">Chưa có tuần đối chiếu giữa Thực tế và Dự báo</div>
+        <div style="color: #64748b; font-size: 0.88rem; margin-top: 6px; max-width: 440px;">
+          Số liệu thực tế hiện mới cập nhật đến <b>T${sys_max_wk}</b>, trong khi mô hình dự báo bắt đầu từ <b>T${pred_meta.start_wk}</b>. Biểu đồ APE & sAPE sẽ tự động hiển thị khi có dữ liệu thực tế từ T${pred_meta.start_wk}.
         </div>
       </div>
+    `;
+  }
 
-      <!-- CỘT 2: MÔ TẢ THUẬT TOÁN -->
-      <div style="flex: 1; background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-        <h4 style="margin-top: 0; color: #005d88; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-          Mô hình XGBoost (Extreme Gradient Boosting)
-        </h4>
-        <div style="color: #444; font-size: 0.95rem; line-height: 1.6; margin-top: 15px;">
-          <p style="margin-bottom: 10px;">Hệ thống SWAPER hiện sử dụng mô hình học máy <b>XGBoost</b> để dự báo số ca bệnh, tối ưu hơn so với các mô hình chuỗi thời gian tuyến tính truyền thống.</p>
-          
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px;">
-            <div style="background: white; padding: 12px; border-radius: 6px; border: 1px solid #eee;">
-              <div style="font-weight: bold; color: #333; margin-bottom: 5px;">🎯 Ưu điểm vượt trội</div>
-              <div style="font-size: 0.85rem; color: #666;">Xử lý cực tốt dữ liệu phi tuyến tính, tự động hiệu chỉnh sai số (boosting) qua từng cây quyết định để cho ra dự báo sát thực tế nhất.</div>
-            </div>
-            <div style="background: white; padding: 12px; border-radius: 6px; border: 1px solid #eee;">
-              <div style="font-weight: bold; color: #333; margin-bottom: 5px;">📊 Dữ liệu đầu vào</div>
-              <div style="font-size: 0.85rem; color: #666;">Bao gồm chuỗi ca bệnh quá khứ (Lag features), dữ liệu khí hậu (Nhiệt độ, lượng mưa) và các biến xu hướng theo mùa.</div>
-            </div>
+  const eval_cats = pred_eval.rows.map(r => r.label);
+  const ape_data = pred_eval.rows.map(r => r.ape);
+  const sape_data = pred_eval.rows.map(r => r.smape);
+
+  return createHighchart("chart-pred-error", {
+    chart: {
+      type: 'column',
+      backgroundColor: 'transparent',
+      style: { fontFamily: 'inherit' },
+      height: 375
+    },
+    xAxis: {
+      categories: eval_cats,
+      title: { text: 'Tuần đối chiếu', style: { fontWeight: 'bold', color: '#000000' } },
+      labels: { rotation: 0 },
+      crosshair: true
+    },
+    yAxis: {
+      min: 0,
+      title: { text: 'Sai số (%)', style: { fontWeight: 'bold', color: '#000000' } },
+      plotBands: [
+        { from: 0, to: 15, color: 'rgba(40, 167, 69, 0.06)' }
+      ]
+    },
+    tooltip: {
+      shared: true,
+      useHTML: true,
+      formatter: function () {
+        const idx = this.points[0].point.index;
+        const r = pred_eval.rows[idx];
+        const apeTxt = r.ape !== null ? `<b>${r.ape.toFixed(1)}%</b>` : `<i style="color:#94a3b8;">N/A (0 ca thực tế)</i>`;
+        const ciBadge = r.in_ci === null
+          ? ''
+          : (r.in_ci
+              ? `<span style="color:#28a745; font-weight:bold;">✓ Trong KTC 95%</span>`
+              : `<span style="color:#dc3545; font-weight:bold;">✗ Ngoài KTC 95%</span>`);
+
+        return `
+          <div style="font-size:0.85rem; line-height:1.5;">
+            <b>${r.label} / ${sys_max_yr}</b><br/>
+            Thực tế: <b>${Highcharts.numberFormat(r.actual, 0)}</b> | Dự báo: <b>${Highcharts.numberFormat(r.pred, 0)}</b><br/>
+            <span style="color:#4e79a7;">■</span> APE: ${apeTxt}<br/>
+            <span style="color:#e67e22;">●</span> sAPE: <b>${r.smape.toFixed(1)}%</b><br/>
+            ${ciBadge}
           </div>
+        `;
+      }
+    },
+    plotOptions: {
+      column: { borderRadius: 4, maxPointWidth: 36 },
+      line: { lineWidth: 2.5, marker: { enabled: true, radius: 4, symbol: 'circle' } }
+    },
+    series: [
+      {
+        name: 'APE (%)',
+        type: 'column',
+        data: ape_data,
+        color: 'rgba(78, 121, 167, 0.72)',
+        zIndex: 1
+      },
+      {
+        name: 'sAPE (%)',
+        type: 'line',
+        data: sape_data,
+        color: '#e67e22',
+        zIndex: 3
+      }
+    ]
+  });
+}
+```
+
+### Column 2 {width=40%}
+
+```{ojs}
+//| title: "Nhận định và định nghĩa"
+
+{
+  if (selected_disease === "Tay chân miệng") {
+    return html`<div style="display:none;"></div>`;
+  }
+
+  // Lấy tuần đối chiếu mới nhất (không dùng trung bình)
+  const latest_eval = pred_eval.n_eval > 0 ? pred_eval.rows[pred_eval.n_eval - 1] : null;
+  const wkTag = latest_eval ? ` (${latest_eval.label})` : "";
+
+  const sapeStr = latest_eval ? latest_eval.smape.toFixed(1) + "%" : "—";
+  const apeStr = latest_eval
+    ? (latest_eval.ape !== null ? latest_eval.ape.toFixed(1) + "%" : "N/A")
+    : "—";
+  const ciStr = pred_eval.ci_pct !== null
+    ? `${pred_eval.ci_pct.toFixed(0)}% <span style="font-size:0.75rem; font-weight:normal; color:#64748b;">(${pred_eval.ci_covered}/${pred_eval.ci_total})</span>`
+    : "—";
+
+  // Nội dung Tab 1: Nhận định nhanh
+  let insightHtml = "";
+  if (!pred_meta.has_data) {
+    insightHtml = `
+      <div style="padding: 25px 15px; text-align: center; color: #64748b; font-style: italic;">
+        Mô hình XGBoost cho <b>${selected_ward}</b> đang trong quá trình phát triển. Vui lòng xem kết quả ở mức <b>Toàn Thành phố</b> hoặc các phường/xã đã cập nhật.
+      </div>
+    `;
+  } else {
+    let evalSentence = "";
+    if (latest_eval) {
+      const apeDetail = latest_eval.ape !== null
+        ? `<b>APE = ${latest_eval.ape.toFixed(1)}%</b>`
+        : `<b>APE = N/A</b> (0 ca thực tế)`;
+
+      evalSentence = `
+        <li style="margin-bottom: 6px;">
+          Tại tuần đối chiếu mới nhất (<b>${latest_eval.label}</b>): ghi nhận <b>${Highcharts.numberFormat(latest_eval.actual, 0)} ca</b> so với dự báo <b>${Highcharts.numberFormat(latest_eval.pred, 0)} ca</b> (<b>sAPE = ${sapeStr}</b>, ${apeDetail}).
+        </li>
+      `;
+
+      if (pred_eval.n_eval > 1) {
+        evalSentence += `
+          <li style="margin-bottom: 6px;">
+            Trong <b>${pred_eval.n_eval} tuần đối chiếu</b> (T${pred_eval.rows[0].wk} – T${latest_eval.wk}), khớp nhất tại <b>${pred_eval.best_wk.label}</b> (sAPE ${pred_eval.best_wk.smape.toFixed(1)}%) và lệch lớn nhất tại <b>${pred_eval.worst_wk.label}</b> (sAPE ${pred_eval.worst_wk.smape.toFixed(1)}%).
+          </li>
+        `;
+      }
+    } else {
+      evalSentence = `
+        <li style="margin-bottom: 6px;">
+          Mô hình đã xuất dự báo từ <b>T${pred_meta.start_wk} – T${pred_meta.end_wk}</b>. Chỉ số APE và sAPE sẽ tự động hiển thị khi có ca thực tế từ T${pred_meta.start_wk}.
+        </li>
+      `;
+    }
+
+    let trendSentence = "";
+    if (pred_eval.future_trend) {
+      const ft = pred_eval.future_trend;
+      const trendBadge = ft.pct_change > 5
+        ? `<span style="color:#dc3545; font-weight:700;">TĂNG (+${ft.pct_change.toFixed(1)}%)</span>`
+        : (ft.pct_change < -5
+            ? `<span style="color:#16a34a; font-weight:700;">GIẢM (${ft.pct_change.toFixed(1)}%)</span>`
+            : `<span style="color:#d97706; font-weight:700;">ỔN ĐỊNH (${ft.pct_change >= 0 ? '+' : ''}${ft.pct_change.toFixed(1)}%)</span>`);
+
+      trendSentence = `
+        <li style="margin-bottom: 6px;">
+          Giai đoạn tới (<b>T${ft.start_wk} – T${ft.end_wk}</b>), số ca mắc có xu hướng ${trendBadge}; đỉnh dự kiến rơi vào <b>T${ft.peak_wk}</b> (~<b>${Highcharts.numberFormat(ft.peak_val, 0)} ca</b>, cận trên ${Highcharts.numberFormat(ft.peak_upper, 0)} ca).
+        </li>
+      `;
+    }
+
+    insightHtml = `
+      <div style="margin-bottom: 12px;">
+        <span style="font-weight: 700; color: #005d88; font-size: 1rem;">📍 ${selected_ward}</span>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px;">
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; text-align: center;">
+          <div style="font-size: 0.72rem; color: #64748b; text-transform: uppercase; font-weight: 600;">sAPE${wkTag}</div>
+          <div style="font-size: 1.15rem; font-weight: 800; color: #d35400; margin-top: 2px;">${sapeStr}</div>
+        </div>
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; text-align: center;">
+          <div style="font-size: 0.72rem; color: #64748b; text-transform: uppercase; font-weight: 600;">APE${wkTag}</div>
+          <div style="font-size: 1.15rem; font-weight: 800; color: #4e79a7; margin-top: 2px;">${apeStr}</div>
+        </div>
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; text-align: center;">
+          <div style="font-size: 0.72rem; color: #64748b; text-transform: uppercase; font-weight: 600;">Phủ KTC 95%</div>
+          <div style="font-size: 1.05rem; font-weight: 800; color: #005d88; margin-top: 2px;">${ciStr}</div>
         </div>
       </div>
 
+      <ul style="padding-left: 18px; margin: 0 0 12px 0; color: #334155; font-size: 0.88rem; line-height: 1.55;">
+        ${evalSentence}
+        ${trendSentence}
+      </ul>
+
+      <div style="background: #fffbeb; border-left: 4px solid #f59e0b; padding: 9px 12px; border-radius: 4px; font-size: 0.82rem; color: #92400e; line-height: 1.45;">
+        <b>Khuyến nghị:</b> Theo dõi sát đường <i>cận trên KTC 95%</i> làm kịch bản xấu nhất để chủ động chuẩn bị nhân lực và vật tư phòng chống dịch.
+      </div>
+    `;
+  }
+
+  // Nội dung Tab 2: Định nghĩa, mục đích sử dụng chỉ số & Mô tả mô hình
+  const defHtml = `
+    <div style="display: flex; flex-direction: column; gap: 8px; font-size: 0.83rem; color: #334155; line-height: 1.48; max-height: 330px; overflow-y: auto; padding-right: 4px;">
+      <div style="background: #f8fafc; border-left: 3px solid #4e79a7; padding: 8px 10px; border-radius: 4px;">
+        <b style="color:#1e3a8a;">APE (%) — Sai số phần trăm tuyệt đối theo tuần:</b><br/>
+        <code>APE = |Thực tế − Dự báo| / Thực tế × 100%</code>.<br/>
+        <b>Mục đích:</b> Đo trực diện độ lệch phần trăm của từng tuần so với số ca thực tế, dễ diễn giải ở quy mô lớn (Toàn Thành phố). Không xác định ở tuần có 0 ca thực tế.
+      </div>
+      <div style="background: #fff7ed; border-left: 3px solid #e67e22; padding: 8px 10px; border-radius: 4px;">
+        <b style="color:#9a3412;">sAPE (%) — Sai số phần trăm đối xứng theo tuần:</b><br/>
+        <code>sAPE = |Thực tế − Dự báo| / [(|Thực tế| + |Dự báo|)/2] × 100%</code>.<br/>
+        <b>Mục đích:</b> Đánh giá từng tuần ổn định và công bằng hơn ở cấp phường/xã ít ca; khắc phục lỗi chia cho 0, giới hạn trần ở 200% và cân bằng giữa dự báo cao hơn/thấp hơn thực tế. Tham chiếu: <b>&lt;15%</b> Rất tốt, <b>15–30%</b> Khá, <b>&gt;30%</b> Sai số cao.
+      </div>
+      <div style="background: #f8fafc; border-left: 3px solid #005d88; padding: 8px 10px; border-radius: 4px;">
+        <b style="color:#005d88;">Độ phủ KTC 95%:</b><br/>
+        <b>Mục đích:</b> Đánh giá độ tin cậy của khoảng dự báo, thể hiện tỷ lệ tuần có số ca thực tế nằm trong khoảng <code>[Lower – Upper]</code>.
+      </div>
+      <div style="background: #f0f9ff; border-left: 3px solid #0284c7; padding: 8px 10px; border-radius: 4px;">
+        <b style="color:#0369a1;">Mô hình XGBoost (Extreme Gradient Boosting):</b><br/>
+        Thuật toán học máy cây quyết định tăng cường độ dốc, xử lý tốt quan hệ phi tuyến từ chuỗi ca bệnh quá khứ (lag features), tính mùa vụ và biến ngoại sinh; tự động cập nhật hằng tuần.
+      </div>
     </div>
   `;
+
+  // Render khung chứa 2 Tab mini tương tác mượt mà
+  const card = html`
+    <div style="font-family: inherit; height: 100%; display: flex; flex-direction: column;">
+      <style>
+        .pred-mini-tabs { display: flex; gap: 6px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px; }
+        .pred-tab-btn {
+          flex: 1; border: 1px solid #cbd5e1; background: #f8fafc; color: #475569;
+          padding: 6px 10px; border-radius: 6px; font-size: 0.83rem; font-weight: 700;
+          cursor: pointer; transition: all 0.2s ease; font-family: inherit;
+        }
+        .pred-tab-btn:hover { background: #e2e8f0; }
+        .pred-tab-btn.active { background: #005d88; color: #ffffff; border-color: #005d88; }
+      </style>
+
+      <div class="pred-mini-tabs">
+        <button id="btn-pred-insight" class="pred-tab-btn active">📊 Nhận định nhanh</button>
+        <button id="btn-pred-def" class="pred-tab-btn">📖 Định nghĩa và mô hình</button>
+      </div>
+
+      <div id="pane-pred-insight" style="flex: 1;"></div>
+      <div id="pane-pred-def" style="flex: 1; display: none;"></div>
+    </div>
+  `;
+
+  const pInsight = card.querySelector('#pane-pred-insight');
+  const pDef = card.querySelector('#pane-pred-def');
+  const bInsight = card.querySelector('#btn-pred-insight');
+  const bDef = card.querySelector('#btn-pred-def');
+
+  pInsight.innerHTML = insightHtml;
+  pDef.innerHTML = defHtml;
+
+  bInsight.onclick = () => {
+    bInsight.classList.add('active');
+    bDef.classList.remove('active');
+    pInsight.style.display = 'block';
+    pDef.style.display = 'none';
+  };
+  bDef.onclick = () => {
+    bDef.classList.add('active');
+    bInsight.classList.remove('active');
+    pDef.style.display = 'block';
+    pInsight.style.display = 'none';
+  };
+
+  return card;
 }
 ```
 
