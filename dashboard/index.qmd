@@ -2777,20 +2777,44 @@ chart_pred_main = {
 //| output: false
 //| echo: false
 
-// 1. LỌC VÀ CHUẨN BỊ DỮ LIỆU
+// 1. HÀM ÉP KIỂU AN TOÀN & LỌC DỮ LIỆU
+function rt_getNum(val) {
+  if (val === null || val === undefined) return null;
+  const s = String(val).trim();
+  if (s === "" || s.toLowerCase() === "na" || s.toLowerCase() === "null") return null;
+  const n = Number(s.replace(',', '.'));
+  return isNaN(n) ? null : n;
+}
+
 rt_raw_selected = rt_disease_select === "Cúm" ? data_rt_cum : data_rt_covid;
 
 city_rt_data = (rt_raw_selected || [])
   .filter(d => d.variable === "R" && String(d.WardId).trim() === "Toàn Thành phố")
-  .map(d => ({ ...d, date_ts: new Date(d.date).getTime() }))
+  .map(d => ({
+    ...d,
+    date_ts: new Date(d.date).getTime(),
+    confirm_num: rt_getNum(d.confirm)
+  }))
   .sort((a, b) => a.date_ts - b.date_ts);
 
-// LẤY NGÀY MỚI NHẤT BAO GỒM CẢ ESTIMATE VÀ PARTIAL DATA (Bỏ qua Forecast)
+// Lấy ngày mới nhất bao gồm cả Estimate và Partial data (bỏ qua Forecast)
 city_estimate_only = city_rt_data.filter(d => d.type === 'estimate' || d.type === 'estimate based on partial data');
 city_latest_estimate_date = d3.max(city_estimate_only, d => d.date);
 latest_estimate_entry = city_estimate_only.find(d => d.date === city_latest_estimate_date) || {};
 
-// 2. HÀM TÍNH XÁC SUẤT P(Rt > 1) VÀ BẢNG MÀU MỚI
+// Thống kê nhanh số ca thực tế theo ngày (từ cột confirm đã ghép trong function_rt.R)
+city_case_stats = {
+  const actualDays = city_rt_data.filter(d => d.type !== 'forecast' && d.confirm_num !== null);
+  const nDays = actualDays.length;
+  const totalCases = d3.sum(actualDays, d => d.confirm_num) || 0;
+  const last7 = d3.sum(actualDays.slice(-7), d => d.confirm_num) || 0;
+  const prev7 = d3.sum(actualDays.slice(-14, -7), d => d.confirm_num) || 0;
+  const pct7 = prev7 > 0 ? ((last7 - prev7) / prev7) * 100 : (last7 > 0 ? 100 : 0);
+  const latestDay = nDays > 0 ? actualDays[nDays - 1].confirm_num : null;
+  return { nDays, totalCases, last7, prev7, pct7, latestDay };
+}
+
+// 2. HÀM TÍNH XÁC SUẤT P(Rt > 1) VÀ PHÂN LOẠI US CDC
 function getRtProbability(mean, lower, upper) {
     if (mean == null || lower == null || upper == null) return null;
     const m = Number(mean); const l = Number(lower); const u = Number(upper);
@@ -2808,212 +2832,244 @@ function getRtProbability(mean, lower, upper) {
 
 getRtClass = (prob) => {
     if (prob === null) return { class: "Không tính được", color: "#6c757d" };
-    if (prob > 0.90) return { class: "Tăng", color: "#6f42c1" }; // Tím
-    if (prob >= 0.76) return { class: "Có khả năng tăng", color: "#dc3545" }; // Đỏ
-    if (prob >= 0.26) return { class: "Ổn định / Không rõ", color: "#fd7e14" }; // Cam
-    if (prob >= 0.10) return { class: "Có khả năng giảm", color: "#eab308" }; // Vàng (Dùng mã eab308 để dễ đọc trên nền trắng)
-    return { class: "Giảm", color: "#28a745" }; // Xanh lá
+    if (prob > 0.90) return { class: "Tăng", color: "#6f42c1" };
+    if (prob >= 0.76) return { class: "Có khả năng tăng", color: "#dc3545" };
+    if (prob >= 0.26) return { class: "Ổn định / Không rõ", color: "#fd7e14" };
+    if (prob >= 0.10) return { class: "Có khả năng giảm", color: "#eab308" };
+    return { class: "Giảm", color: "#28a745" };
 };
 
 city_risk = getRtClass(getRtProbability(latest_estimate_entry.estimate, latest_estimate_entry.lower, latest_estimate_entry.upper));
 city_prob = getRtProbability(latest_estimate_entry.estimate, latest_estimate_entry.lower, latest_estimate_entry.upper);
 ```
 
-## Row 1 {height = "auto}
+## Row 1
 
 ### Column 1 {width="35%"}
 
 ```{ojs}
-//| title: "📊 Thông tin mức độ nguy cơ"
-html`
-<style>
-  /* KHUNG CHỨA NÚT THÔNG TIN VÀ POPUP PANEL */
-  .param-popup-container {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    z-index: 100;
-  }
-  .param-info-btn {
-    background: #f8fafc;
-    color: #0369a1;
-    border: 1px solid #cbd5e1;
-    padding: 4px 10px;
-    border-radius: 20px;
-    font-size: 0.75rem;
-    font-weight: bold;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-    transition: all 0.2s ease;
-  }
-  .param-info-btn:hover {
-    background: #0284c7;
-    color: #ffffff;
-    border-color: #0284c7;
-  }
-  .param-dropdown-panel {
-    position: absolute;
-    right: 0;
-    top: 28px;
-    width: 460px;
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    padding: 15px;
-    display: none;
-    flex-direction: column;
-    gap: 10px;
-    z-index: 101;
-  }
-  /* KÍCH HOẠT HIỂN THỊ KHI HOVER CONTAINER */
-  .param-popup-container:hover .param-dropdown-panel {
-    display: flex;
-  }
-</style>
+//| title: "Thông tin mức độ nguy cơ"
+{
+  const trendHtml = city_case_stats.nDays === 0
+    ? `<span style="color:#64748b;">---</span>`
+    : (city_case_stats.pct7 > 0
+        ? `<span style="color:#c81e1e; font-weight:700;">▲ +${city_case_stats.pct7.toFixed(1)}%</span>`
+        : (city_case_stats.pct7 < 0
+            ? `<span style="color:#15803d; font-weight:700;">▼ ${city_case_stats.pct7.toFixed(1)}%</span>`
+            : `<span style="color:#475569; font-weight:700;">= 0.0%</span>`));
 
-<div style="padding: 20px; font-family: sans-serif; background: #fff; border-radius: 8px; position: relative;">
-    
-    <div class="param-popup-container">
-        <button class="param-info-btn">ⓘ Tham số mô hình</button>
-        <div class="param-dropdown-panel">
-            <h4 style="margin: 0 0 5px 0; color: #003366; font-size: 0.9rem; border-bottom: 2px solid #f1f3f5; padding-bottom: 5px; font-weight: bold;">
-                🛠️ Tham số cấu hình Bayes MCMC (${rt_disease_select})
-            </h4>
-            ${rt_disease_select === "Cúm" ? `
-                <div style="display: flex; gap: 8px; flex-direction: column;">
-                    <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian thế hệ (Generation Time)</div>
-                        <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.2 ngày</b> | Độ lệch (&sigma;): <b>2.1 ngày</b></div>
-                    </div>
-                    <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian ủ bệnh (Incubation Period)</div>
-                        <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>2.1 ngày</b> | Độ lệch (&sigma;): <b>0.72 ngày</b></div>
-                    </div>
-                    <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Độ trễ báo cáo (Reporting Delay)</div>
-                        <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>1.48 ngày</b> | Độ lệch (&sigma;): <b>1.19 ngày</b></div>
-                    </div>
-                    <div style="font-size: 0.75rem; color: #555; background: #fafafa; padding: 8px; border: 1px dashed #ccc; border-radius: 4px; line-height: 1.4; font-style: italic;">
-                        <b>Mô tả:</b> Tham số Cúm được tham khảo từ y văn. Độ trễ báo cáo được nội suy thực tế từ dữ liệu giám sát.
-                    </div>
-                </div>
-            ` : `
-                <div style="display: flex; gap: 8px; flex-direction: column;">
-                    <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian thế hệ (Generation Time)</div>
-                        <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.5 ngày</b> | Độ lệch (&sigma;): <b>2.1 ngày</b></div>
-                    </div>
-                    <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian ủ bệnh (Incubation Period)</div>
-                        <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>2.6 ngày</b> | Độ lệch (&sigma;): <b>1.0 ngày</b></div>
-                    </div>
-                    <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
-                        <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Độ trễ báo cáo (Reporting Delay)</div>
-                        <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.0 ngày</b> | Độ lệch (&sigma;): <b>2.0 ngày</b></div>
-                    </div>
-                    <div style="font-size: 0.75rem; color: #555; background: #fafafa; padding: 8px; border: 1px dashed #ccc; border-radius: 4px; line-height: 1.4; font-style: italic;">
-                        <b>Mô tả:</b> Tham số COVID-19 tham khảo từ y văn. Độ trễ báo cáo được nội suy thực tế từ dữ liệu giám sát.
-                    </div>
-                </div>
-            `}
-        </div>
-    </div>
+  return html`
+  <style>
+    .param-popup-container {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      z-index: 100;
+    }
+    .param-info-btn {
+      background: #f8fafc;
+      color: #0369a1;
+      border: 1px solid #cbd5e1;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .param-info-btn:hover {
+      background: #0284c7;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+    .param-dropdown-panel {
+      position: absolute;
+      right: 0;
+      top: 28px;
+      width: 440px;
+      max-width: 85vw;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      padding: 15px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 101;
+    }
+    .param-popup-container:hover .param-dropdown-panel {
+      display: flex;
+    }
+  </style>
 
-    <div style="border-bottom: 2px solid #f1f3f5; padding-bottom: 15px; margin-bottom: 20px; padding-right: 140px;">
-        <h3 style="color: #003366; margin: 0; font-size: 1.4rem; font-weight: bold;">Toàn Thành phố</h3>
-        <p style="color: #666; font-size: 0.9rem; margin: 5px 0 0 0;">Cập nhật: <b>${city_latest_estimate_date ? new Date(city_latest_estimate_date).toLocaleDateString('vi-VN') : '---'}</b></p>
-    </div>
+  <div style="padding: 16px; font-family: inherit; background: #fff; border-radius: 8px; position: relative;">
+      
+      <div class="param-popup-container">
+          <button class="param-info-btn">ⓘ Tham số mô hình</button>
+          <div class="param-dropdown-panel">
+              <h4 style="margin: 0 0 5px 0; color: #003366; font-size: 0.9rem; border-bottom: 2px solid #f1f3f5; padding-bottom: 5px; font-weight: bold;">
+                  Tham số cấu hình Bayes MCMC (${rt_disease_select})
+              </h4>
+              ${rt_disease_select === "Cúm" ? html`
+                  <div style="display: flex; gap: 8px; flex-direction: column;">
+                      <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian thế hệ (Generation Time)</div>
+                          <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.2 ngày</b> | Độ lệch (&sigma;): <b>2.1 ngày</b></div>
+                      </div>
+                      <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian ủ bệnh (Incubation Period)</div>
+                          <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>2.1 ngày</b> | Độ lệch (&sigma;): <b>0.72 ngày</b></div>
+                      </div>
+                      <div style="padding: 8px 12px; background: #f0f4f8; border-radius: 6px; border-left: 4px solid #01665e;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Độ trễ báo cáo (Reporting Delay)</div>
+                          <div style="color: #01665e; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>1.48 ngày</b> | Độ lệch (&sigma;): <b>1.19 ngày</b></div>
+                      </div>
+                      <div style="font-size: 0.75rem; color: #555; background: #fafafa; padding: 8px; border: 1px dashed #ccc; border-radius: 4px; line-height: 1.4; font-style: italic;">
+                          <b>Mô tả:</b> Tham số Cúm được tham khảo từ y văn. Độ trễ báo cáo được nội suy thực tế từ dữ liệu giám sát.
+                      </div>
+                  </div>
+              ` : html`
+                  <div style="display: flex; gap: 8px; flex-direction: column;">
+                      <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian thế hệ (Generation Time)</div>
+                          <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.5 ngày</b> | Độ lệch (&sigma;): <b>2.1 ngày</b></div>
+                      </div>
+                      <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Thời gian ủ bệnh (Incubation Period)</div>
+                          <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>2.6 ngày</b> | Độ lệch (&sigma;): <b>1.0 ngày</b></div>
+                      </div>
+                      <div style="padding: 8px 12px; background: #fff0f0; border-radius: 6px; border-left: 4px solid #d73027;">
+                          <div style="font-size: 0.75rem; color: #475569; font-weight: bold; text-transform: uppercase;">Độ trễ báo cáo (Reporting Delay)</div>
+                          <div style="color: #d73027; font-size: 0.85rem; margin-top: 2px;">Trung bình (&mu;): <b>3.0 ngày</b> | Độ lệch (&sigma;): <b>2.0 ngày</b></div>
+                      </div>
+                      <div style="font-size: 0.75rem; color: #555; background: #fafafa; padding: 8px; border: 1px dashed #ccc; border-radius: 4px; line-height: 1.4; font-style: italic;">
+                          <b>Mô tả:</b> Tham số COVID-19 tham khảo từ y văn. Độ trễ báo cáo được nội suy thực tế từ dữ liệu giám sát.
+                      </div>
+                  </div>
+              `}
+          </div>
+      </div>
 
-    <div style="background: #f8f9fa; padding: 20px; border-radius: 12px; border-left: 5px solid #005d88; margin-bottom: 20px;">
-        <div style="margin-bottom: 15px;">
-            <div style="font-size: 0.9rem; color: #555;">Hệ số lây nhiễm (R<sub>t</sub>):</div>
-            <div style="font-size: 2.8rem; font-weight: 900; color: #003366; line-height: 1;">
-                ${latest_estimate_entry.estimate ? Number(latest_estimate_entry.estimate).toFixed(2) : '---'}
-            </div>
-            <div style="font-size: 0.95rem; color: #666; margin-top: 5px;">
-                Khoảng tin cậy: [${latest_estimate_entry.lower ? Number(latest_estimate_entry.lower).toFixed(2) : '---'} - ${latest_estimate_entry.upper ? Number(latest_estimate_entry.upper).toFixed(2) : '---'}]
-            </div>
-        </div>
-        
-        <div style="border-top: 1px solid #dee2e6; padding-top: 15px;">
-            <div style="font-size: 0.8rem; color: #555;">
-                Xác suất dịch đang ở mức <b style="color: ${city_risk.color}; font-size: 0.8rem;">${city_risk.class} (${city_prob !== null ? (city_prob * 100).toFixed(1) : '---'}%)</b>
-            </div>
-        </div>
-    </div>
+      <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; margin-bottom: 14px; padding-right: 135px;">
+          <h3 style="color: #003366; margin: 0; font-size: 1.3rem; font-weight: 700;">Toàn Thành phố</h3>
+          <p style="color: #64748b; font-size: 0.86rem; margin: 4px 0 0 0;">Cập nhật: <b>${city_latest_estimate_date ? new Date(city_latest_estimate_date).toLocaleDateString('vi-VN') : '---'}</b></p>
+      </div>
 
-    <div style="padding-top: 10px;">
-        <div style="font-size: 0.85rem; color: #888; font-weight: bold; margin-bottom: 8px; text-transform: uppercase;">Tiêu chuẩn phân loại US CDC</div>
-        <table style="width: 100%; font-size: 0.8rem; border-collapse: collapse; text-align: center;">
-            <thead>
-                <tr style="border-bottom: 2px solid #ccc;">
-                    <th style="padding: 6px; text-align: left;">Nguy cơ</th>
-                    <th style="padding: 6px;">Mã màu</th>
-                    <th style="padding: 6px;">Xác suất P(R<sub>t</sub> > 1)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr style="border-bottom: 1px solid #eee;">
-                    <td style="padding: 6px; text-align: left; font-weight: bold;">Tăng</td>
-                    <td style="padding: 6px; color: #6f42c1; font-weight: bold;">Tím</td>
-                    <td style="padding: 6px;">> 90%</td>
-                </tr>
-                <tr style="border-bottom: 1px solid #eee;">
-                    <td style="padding: 6px; text-align: left; font-weight: bold;">Có khả năng tăng</td>
-                    <td style="padding: 6px; color: #dc3545; font-weight: bold;">Đỏ</td>
-                    <td style="padding: 6px;">76% – 90%</td>
-                </tr>
-                <tr style="border-bottom: 1px solid #eee;">
-                    <td style="padding: 6px; text-align: left; font-weight: bold;">Ổn định / Không rõ</td>
-                    <td style="padding: 6px; color: #fd7e14; font-weight: bold;">Cam</td>
-                    <td style="padding: 6px;">26% – 75%</td>
-                </tr>
-                <tr style="border-bottom: 1px solid #eee;">
-                    <td style="padding: 6px; text-align: left; font-weight: bold;">Có khả năng giảm</td>
-                    <td style="padding: 6px; color: #eab308; font-weight: bold;">Vàng</td>
-                    <td style="padding: 6px;">10% – 25%</td>
-                </tr>
-                <tr>
-                    <td style="padding: 6px; text-align: left; font-weight: bold;">Giảm</td>
-                    <td style="padding: 6px; color: #28a745; font-weight: bold;">Xanh lá</td>
-                    <td style="padding: 6px;">< 10%</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-</div>
-`
+      <div style="background: #f8fafc; padding: 16px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #005d88; margin-bottom: 12px;">
+          <div style="margin-bottom: 12px;">
+              <div style="font-size: 0.84rem; color: #475569;">Hệ số lây nhiễm (R<sub>t</sub>):</div>
+              <div style="font-size: 2.5rem; font-weight: 800; color: #003366; line-height: 1.1; margin-top: 2px;">
+                  ${latest_estimate_entry.estimate ? Number(latest_estimate_entry.estimate).toFixed(2) : '---'}
+              </div>
+              <div style="font-size: 0.88rem; color: #64748b; margin-top: 4px;">
+                  KTC 90%: [${latest_estimate_entry.lower ? Number(latest_estimate_entry.lower).toFixed(2) : '---'} – ${latest_estimate_entry.upper ? Number(latest_estimate_entry.upper).toFixed(2) : '---'}]
+              </div>
+          </div>
+          
+          <div style="border-top: 1px solid #e2e8f0; padding-top: 10px;">
+              <div style="font-size: 0.84rem; color: #475569;">
+                  Xu hướng dịch: <b style="color: ${city_risk.color};">${city_risk.class} (${city_prob !== null ? (city_prob * 100).toFixed(1) : '---'}%)</b>
+              </div>
+          </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px;">
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 12px;">
+              <div style="font-size: 0.72rem; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em;">Ca 7 ngày gần nhất</div>
+              <div style="font-size: 1.35rem; font-weight: 800; color: #005d88; margin-top: 2px;">${city_case_stats.nDays > 0 ? city_case_stats.last7.toLocaleString('vi-VN') : '---'}</div>
+              <div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">${html`${trendHtml}`} vs 7 ngày trước</div>
+          </div>
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 12px;">
+              <div style="font-size: 0.72rem; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em;">Tổng ca (${city_case_stats.nDays || 90} ngày)</div>
+              <div style="font-size: 1.35rem; font-weight: 800; color: #0f172a; margin-top: 2px;">${city_case_stats.nDays > 0 ? city_case_stats.totalCases.toLocaleString('vi-VN') : '---'}</div>
+              <div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">Ngày mới nhất: <b>${city_case_stats.latestDay !== null ? city_case_stats.latestDay : '---'} ca</b></div>
+          </div>
+      </div>
+
+      <div style="padding-top: 6px;">
+          <div style="font-size: 0.76rem; color: #64748b; font-weight: 700; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.04em;">Tiêu chuẩn phân loại US CDC</div>
+          <table style="width: 100%; font-size: 0.8rem; border-collapse: collapse; text-align: center;">
+              <thead>
+                  <tr style="border-bottom: 2px solid #cbd5e1;">
+                      <th style="padding: 6px; text-align: left;">Nguy cơ</th>
+                      <th style="padding: 6px;">Mã màu</th>
+                      <th style="padding: 6px;">Xác suất P(R<sub>t</sub> > 1)</th>
+                  </tr>
+              </thead>
+              <tbody>
+                  <tr style="border-bottom: 1px solid #f1f5f9;">
+                      <td style="padding: 5px 6px; text-align: left; font-weight: 600;">Tăng</td>
+                      <td style="padding: 5px 6px; color: #6f42c1; font-weight: 700;">Tím</td>
+                      <td style="padding: 5px 6px;">&gt; 90%</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #f1f5f9;">
+                      <td style="padding: 5px 6px; text-align: left; font-weight: 600;">Có khả năng tăng</td>
+                      <td style="padding: 5px 6px; color: #dc3545; font-weight: 700;">Đỏ</td>
+                      <td style="padding: 5px 6px;">76% – 90%</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #f1f5f9;">
+                      <td style="padding: 5px 6px; text-align: left; font-weight: 600;">Ổn định / Không rõ</td>
+                      <td style="padding: 5px 6px; color: #fd7e14; font-weight: 700;">Cam</td>
+                      <td style="padding: 5px 6px;">26% – 75%</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #f1f5f9;">
+                      <td style="padding: 5px 6px; text-align: left; font-weight: 600;">Có khả năng giảm</td>
+                      <td style="padding: 5px 6px; color: #eab308; font-weight: 700;">Vàng</td>
+                      <td style="padding: 5px 6px;">10% – 25%</td>
+                  </tr>
+                  <tr>
+                      <td style="padding: 5px 6px; text-align: left; font-weight: 600;">Giảm</td>
+                      <td style="padding: 5px 6px; color: #28a745; font-weight: 700;">Xanh lá</td>
+                      <td style="padding: 5px 6px;">&lt; 10%</td>
+                  </tr>
+              </tbody>
+          </table>
+      </div>
+  </div>
+  `;
+}
 ```
 
 ### Column 2 {width="65%"}
 
 ```{ojs}
-//| title: "Hệ số lây nhiễm hiệu quả Rt"
+//| title: "Diễn tiến số ca mắc theo ngày và hệ số lây nhiễm hiệu quả (Rt)"
 {
-  const container = html`<div style="height: 100%; width: 100%;"></div>`;
-  
-  // 1. CHUẨN BỊ MẢNG DỮ LIỆU CHUẨN
+  const container = html`<div style="height: 580px; width: 100%;"></div>`;
+
+  // 1. CHUẨN BỊ MẢNG DỮ LIỆU
   const data = city_rt_data;
-  
+
+  // Tầng trên: Cột số ca thực tế theo ngày (chỉ lấy các ngày có dữ liệu confirm, bỏ Forecast)
+  const dailyCaseBars = data
+    .filter(d => d.type !== 'forecast' && d.confirm_num !== null)
+    .map(d => ({
+      x: d.date_ts,
+      y: d.confirm_num,
+      color: d.type === 'estimate based on partial data' ? 'rgba(78, 121, 167, 0.45)' : '#4e79a7',
+      isPartial: d.type === 'estimate based on partial data'
+    }));
+
+  // Tầng dưới: Hệ số lây nhiễm Rt
   const estRows = data.filter(d => d.type === 'estimate');
   const partRows = data.filter(d => d.type === 'estimate based on partial data');
   const foreRows = data.filter(d => d.type === 'forecast');
 
-  // Đổ dữ liệu Line
   const estLine = estRows.map(d => [d.date_ts, Number(d.estimate)]);
   const partLine = partRows.map(d => [d.date_ts, Number(d.estimate)]);
   const foreLine = foreRows.map(d => [d.date_ts, Number(d.estimate)]);
 
-  // Đổ dữ liệu Area (Khoảng tin cậy)
   const estArea = estRows.map(d => [d.date_ts, Number(d.lower), Number(d.upper)]);
   const partArea = partRows.map(d => [d.date_ts, Number(d.lower), Number(d.upper)]);
   const foreArea = foreRows.map(d => [d.date_ts, Number(d.lower), Number(d.upper)]);
 
-  // Nối đuôi biểu đồ liền mạch
+  // Nối liền mạch giữa các giai đoạn Rt
   if (estRows.length > 0 && partRows.length > 0) {
       const last = estRows[estRows.length - 1];
       partLine.unshift([last.date_ts, Number(last.estimate)]);
@@ -3030,49 +3086,112 @@ html`
       foreArea.unshift([last.date_ts, Number(last.lower), Number(last.upper)]);
   }
 
-  // 2. KHAI BÁO BẢNG MÀU CHUẨN EPINOW2
+  // Mốc dọc phân tách ngày chốt số liệu thực tế sang giai đoạn Forecast
+  const latestTs = city_latest_estimate_date ? new Date(city_latest_estimate_date).getTime() : null;
+  const xPlotLines = latestTs ? [{
+    value: latestTs,
+    color: '#94a3b8',
+    width: 1.3,
+    dashStyle: 'Dot',
+    zIndex: 4,
+    label: {
+      text: 'Ngày chốt số liệu',
+      align: 'right',
+      x: -5,
+      y: 12,
+      style: { color: '#64748b', fontSize: '0.72rem', fontWeight: '600' }
+    }
+  }] : [];
+
+  // 2. BẢNG MÀU CHUẨN EPINOW2
   const colEstLine = '#01665e', colEstFill = '#5ab4ac';
   const colPartLine = '#8c510a', colPartFill = '#d8b365';
   const colForeLine = '#542788', colForeFill = '#b2abd2';
-
   const dummyX = data.length > 0 ? data[0].date_ts : new Date().getTime();
 
   requestAnimationFrame(() => {
     if (Highcharts) {
       Highcharts.chart(container, {
-        chart: { 
-          type: 'line', 
-          zoomType: 'x', 
+        chart: {
+          type: 'line',
+          zoomType: 'x',
           backgroundColor: 'transparent',
-          spacingTop: 15,
-          spacingBottom: 10
+          height: 580,
+          spacingTop: 14,
+          spacingBottom: 10,
+          style: { fontFamily: 'inherit' }
         },
         title: { text: null },
-        xAxis: { 
+        xAxis: {
           type: 'datetime',
-          labels: { style: { color: '#444' } },
-          crosshair: true
+          labels: { style: { color: '#334155' } },
+          crosshair: { width: 1, color: '#94a3b8', dashStyle: 'ShortDash' },
+          plotLines: xPlotLines
         },
-        yAxis: {
-          title: { text: 'Hệ số Rt', style: { fontWeight: 'bold' } },
-          min: 0,
-          plotLines: [{ value: 1, color: '#000000', dashStyle: 'Dash', width: 2, zIndex: 5 }]
-        },
-        
-        // 3. TOOLTIP THÔNG MINH
+        // 2 TẦNG TRỤC Y ĐỒNG BỘ TRỤC THỜI GIAN
+        yAxis: [
+          {
+            title: { text: 'Số ca thực tế / ngày', style: { fontWeight: 'bold', color: '#000000' } },
+            top: '2%',
+            height: '35%',
+            offset: 0,
+            min: 0,
+            allowDecimals: false,
+            lineWidth: 1,
+            lineColor: '#cbd5e1',
+            gridLineColor: '#f1f5f9'
+          },
+          {
+            title: { text: 'Hệ số lây nhiễm (Rt)', style: { fontWeight: 'bold', color: '#000000' } },
+            top: '44%',
+            height: '56%',
+            offset: 0,
+            min: 0,
+            lineWidth: 1,
+            lineColor: '#cbd5e1',
+            gridLineColor: '#f1f5f9',
+            plotLines: [{
+              value: 1,
+              color: '#000000',
+              dashStyle: 'Dash',
+              width: 1.8,
+              zIndex: 5,
+              label: {
+                text: 'Rt = 1',
+                align: 'right',
+                x: -6,
+                y: -5,
+                style: { color: '#1e293b', fontSize: '0.75rem', fontWeight: '700' }
+              }
+            }]
+          }
+        ],
+
+        // 3. TOOLTIP ĐỒNG BỘ CẢ SỐ CA & Rt TRONG CÙNG 1 NGÀY
         tooltip: {
           shared: true,
           useHTML: true,
-          backgroundColor: 'rgba(255, 255, 255, 0.95)',
+          backgroundColor: 'rgba(255, 255, 255, 0.96)',
           formatter: function () {
-            let tooltipHtml = `<b>${Highcharts.dateFormat('%d/%m/%Y', this.x)}</b><br/><hr style="margin: 4px 0; border: 0; border-top: 1px solid #ccc;" />`;
-            
+            const chart = this.points[0].series.chart;
+            let tooltipHtml = `<b>${Highcharts.dateFormat('%d/%m/%Y', this.x)}</b><br/><hr style="margin: 4px 0; border: 0; border-top: 1px solid #cbd5e1;" />`;
+
+            // Dòng 1: Số ca thực tế (nếu ngày đó nằm trong vùng có số liệu)
+            const casePoint = this.points.find(p => p.series.name === 'Số ca thực tế');
+            if (casePoint) {
+              const partialTag = casePoint.point.isPartial
+                ? ` <span style="color:#8c510a; font-size:0.78rem;">(dữ liệu chưa hoàn thiện)</span>`
+                : '';
+              tooltipHtml += `<span style="color:#4e79a7;">■</span> Số ca thực tế: <b>${Highcharts.numberFormat(casePoint.y, 0)} ca</b>${partialTag}<br/>`;
+            }
+
+            // Dòng 2: Hệ số Rt & KTC 90%
             let rtPoints = this.points.filter(p => p.series.name.startsWith('Rt ('));
-            
+
             const hasEst = rtPoints.some(p => p.series.name === 'Rt (Estimate)');
             const hasPart = rtPoints.some(p => p.series.name === 'Rt (Estimate based on partial data)');
             const hasFore = rtPoints.some(p => p.series.name === 'Rt (Forecast)');
-            
+
             if (hasEst && hasPart) rtPoints = rtPoints.filter(p => p.series.name !== 'Rt (Estimate based on partial data)');
             if (hasPart && hasFore) rtPoints = rtPoints.filter(p => p.series.name !== 'Rt (Forecast)');
             if (hasEst && hasFore) rtPoints = rtPoints.filter(p => p.series.name !== 'Rt (Forecast)');
@@ -3080,39 +3199,52 @@ html`
             rtPoints.forEach(p => {
                 const catName = p.series.name.replace('Rt (', '').replace(')', '');
                 const areaSeriesName = `CI (${catName})`;
-                
-                const areaSeries = this.series.chart.series.find(s => s.name === areaSeriesName);
+
+                const areaSeries = chart.series.find(s => s.name === areaSeriesName);
                 const areaPoint = areaSeries ? areaSeries.data.find(d => d.x === p.x) : null;
-                
+
                 const lower = areaPoint ? areaPoint.low.toFixed(2) : '--';
                 const upper = areaPoint ? areaPoint.high.toFixed(2) : '--';
-                
-                tooltipHtml += `<span style="color:${p.color}">■</span> ${catName}: <b>${p.y.toFixed(2)}</b> <span style="color: #555; font-size: 0.85rem;">[${lower} - ${upper}]</span><br/>`;
+
+                tooltipHtml += `<span style="color:${p.color}">■</span> ${catName}: <b>${p.y.toFixed(2)}</b> <span style="color: #475569; font-size: 0.84rem;">[${lower} – ${upper}]</span><br/>`;
             });
             return tooltipHtml;
           }
         },
-        
+
         legend: { enabled: true, align: 'center', verticalAlign: 'bottom', itemStyle: { fontWeight: 'normal' } },
         credits: { enabled: false },
+        exporting: { enabled: true },
         plotOptions: {
+          column: { borderWidth: 0, borderRadius: 1, pointPadding: 0.08, groupPadding: 0.05 },
           series: { marker: { enabled: false }, connectNulls: true, states: { hover: { halo: { size: 0 } } } },
-          arearange: { fillOpacity: 0.6, lineWidth: 0, zIndex: 0, marker: { enabled: false }, enableMouseTracking: false }
+          arearange: { fillOpacity: 0.55, lineWidth: 0, zIndex: 0, marker: { enabled: false }, enableMouseTracking: false }
         },
-        
+
         series: [
-          { name: 'Estimate', type: 'scatter', color: colEstFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colEstLine }, data: [[dummyX, null]] },
-          { name: 'Estimate based on partial data', type: 'scatter', color: colPartFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colPartLine }, data: [[dummyX, null]] },
-          { name: 'Forecast', type: 'scatter', color: colForeFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colForeLine }, data: [[dummyX, null]] },
-          
-          { name: 'CI (Estimate)', type: 'arearange', data: estArea, color: colEstFill, showInLegend: false },
-          { name: 'Rt (Estimate)', data: estLine, color: colEstLine, lineWidth: 2, zIndex: 3, showInLegend: false },
-          
-          { name: 'CI (Estimate based on partial data)', type: 'arearange', data: partArea, color: colPartFill, showInLegend: false },
-          { name: 'Rt (Estimate based on partial data)', data: partLine, color: colPartLine, lineWidth: 2, dashStyle: 'Dot', zIndex: 3, showInLegend: false },
-          
-          { name: 'CI (Forecast)', type: 'arearange', data: foreArea, color: colForeFill, showInLegend: false },
-          { name: 'Rt (Forecast)', data: foreLine, color: colForeLine, lineWidth: 2, dashStyle: 'ShortDash', zIndex: 3, showInLegend: false }
+          // --- TẦNG TRÊN (yAxis: 0): SỐ CA THỰC TẾ THEO NGÀY ---
+          {
+            name: 'Số ca thực tế',
+            type: 'column',
+            yAxis: 0,
+            color: '#4e79a7',
+            data: dailyCaseBars,
+            zIndex: 2
+          },
+
+          // --- TẦNG DƯỚI (yAxis: 1): CHÚ THÍCH & HỆ SỐ Rt ---
+          { name: 'Estimate', type: 'scatter', yAxis: 1, color: colEstFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colEstLine }, data: [[dummyX, null]] },
+          { name: 'Estimate based on partial data', type: 'scatter', yAxis: 1, color: colPartFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colPartLine }, data: [[dummyX, null]] },
+          { name: 'Forecast', type: 'scatter', yAxis: 1, color: colForeFill, marker: { enabled: true, symbol: 'square', radius: 7, lineWidth: 2, lineColor: colForeLine }, data: [[dummyX, null]] },
+
+          { name: 'CI (Estimate)', type: 'arearange', yAxis: 1, data: estArea, color: colEstFill, showInLegend: false },
+          { name: 'Rt (Estimate)', yAxis: 1, data: estLine, color: colEstLine, lineWidth: 2, zIndex: 3, showInLegend: false },
+
+          { name: 'CI (Estimate based on partial data)', type: 'arearange', yAxis: 1, data: partArea, color: colPartFill, showInLegend: false },
+          { name: 'Rt (Estimate based on partial data)', yAxis: 1, data: partLine, color: colPartLine, lineWidth: 2, dashStyle: 'Dot', zIndex: 3, showInLegend: false },
+
+          { name: 'CI (Forecast)', type: 'arearange', yAxis: 1, data: foreArea, color: colForeFill, showInLegend: false },
+          { name: 'Rt (Forecast)', yAxis: 1, data: foreLine, color: colForeLine, lineWidth: 2, dashStyle: 'ShortDash', zIndex: 3, showInLegend: false }
         ]
       });
     }
@@ -3121,4 +3253,3 @@ html`
   return container;
 }
 ```
-
