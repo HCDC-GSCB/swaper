@@ -1,354 +1,354 @@
 Hệ thống: Trợ lý dịch tễ SWAPER HCDC.
-Dữ liệu cập nhật: Tuần 49 năm 2026.
+Dữ liệu cập nhật: Tuần 50 năm 2026.
 Hướng dẫn: Luôn ưu tiên trả lời mức độ nguy cơ/trạng thái trước khi đưa số liệu thô. Nếu hỏi về Phường X, hãy tìm trong danh sách phường/xã.
 
 --- DỮ LIỆU BỆNH SỐT XUẤT HUYẾT ---
-  + Toàn Thành phố: 2325 ca (giảm 1.1% so với 2351 ca tuần trước). Tích lũy: 56222 ca. Ngưỡng [Mùa: 532.5, Cusum: 0, Farrington: 1068.63665973837, Mean+2SD: 1440.68463349644]. Trạng thái: Báo động (Mức 3).
+  + Toàn Thành phố: 2257 ca (giảm 4.6% so với 2367 ca tuần trước). Tích lũy: 58522 ca. Ngưỡng [Mùa: 532.5, Cusum: 0, Farrington: 1024.31711914988, Mean+2SD: 1308.62296447751]. Trạng thái: Báo động (Mức 3).
   + Đánh giá nguy cơ PISA (Toàn Thành phố):
-    - Mức độ lây truyền: Đang ở mức Rất cao (Số ca: 2325. Các ngưỡng: Mùa 532.5, Vừa 1351.4611247325, Cao 1613.20538831816, Rất cao 1751.08852717132).
-    - Mức độ nặng: Đang ở mức Cao (Số ca nội trú: 1284. Các ngưỡng: Thấp 759.4, Vừa 1028.90751380991, Cao 1567.92254142974).
+    - Mức độ lây truyền: Đang ở mức Rất cao (Số ca: 2257. Các ngưỡng: Mùa 532.5, Vừa 1351.4611247325, Cao 1613.20538831816, Rất cao 1751.08852717132).
+    - Mức độ nặng: Đang ở mức Cao (Số ca nội trú: 1183. Các ngưỡng: Thấp 683.2, Vừa 967.169540620117, Cao 1535.10862186035).
 CHI TIẾT CÁC PHƯỜNG/XÃ:
-  + Phường An Hội Tây: 14 ca (tăng 55.6% so với 9 ca tuần trước). Tích lũy: 324 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: 31.2598925512604, Mean+2SD: 11.028964600959]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường An Hội Đông: 11 ca (tăng 37.5% so với 8 ca tuần trước). Tích lũy: 237 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 14.9751237669567, Mean+2SD: 9.61536192416212]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường An Khánh: 11 ca (tăng 83.3% so với 6 ca tuần trước). Tích lũy: 153 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 8.17269197831584, Mean+2SD: 4.69442719099992]. Trạng thái: Báo động (Mức 3).
-  + Phường An Lạc: 32 ca (tăng 39.1% so với 23 ca tuần trước). Tích lũy: 583 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 18.7112328676436, Mean+2SD: 17.2994505328619]. Trạng thái: Báo động (Mức 3).
-  + Phường An Nhơn: 13 ca (giảm 31.6% so với 19 ca tuần trước). Tích lũy: 223 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 16.9045351191952, Mean+2SD: 11.8037024344425]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường An Phú: 24 ca (giảm 50.0% so với 48 ca tuần trước). Tích lũy: 753 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 8.84918948217762, Mean+2SD: 17.359919678391]. Trạng thái: Báo động (Mức 3).
-  + Phường An Phú Đông: 22 ca (tăng 57.1% so với 14 ca tuần trước). Tích lũy: 285 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 17.5698050899765]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường An Đông: 5 ca (không đổi so với 5 ca tuần trước). Tích lũy: 87 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.49812111652332, Mean+2SD: 12.4702256149271]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bà Rịa: 3 ca (giảm 50.0% so với 6 ca tuần trước). Tích lũy: 80 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 9.5651490577144, Mean+2SD: 13.2233751915118]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bàn Cờ: 2 ca (giảm 33.3% so với 3 ca tuần trước). Tích lũy: 65 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 11.6406530252997, Mean+2SD: 11.6938330115242]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bình Cơ: 10 ca (giảm 28.6% so với 14 ca tuần trước). Tích lũy: 170 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 18.705754989462, Mean+2SD: 26.1243437789852]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bình Dương: 30 ca (tăng 7.1% so với 28 ca tuần trước). Tích lũy: 515 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 11.5308416019673, Mean+2SD: 7.7466401061363]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Hòa: 36 ca (tăng 63.6% so với 22 ca tuần trước). Tích lũy: 536 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 13.7287600783632, Mean+2SD: 25.8849623886578]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Hưng Hòa: 59 ca (tăng 47.5% so với 40 ca tuần trước). Tích lũy: 1078 ca. Ngưỡng [Mùa: 12, Cusum: 0, Farrington: 42.5195870088414, Mean+2SD: 57.468900247208]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Lợi Trung: 18 ca (tăng 100.0% so với 9 ca tuần trước). Tích lũy: 335 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 11.0865030320679, Mean+2SD: 13.0990195135928]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Phú: 17 ca (giảm 10.5% so với 19 ca tuần trước). Tích lũy: 311 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.00882187393677, Mean+2SD: 4.99089023002066]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Quới: 3 ca (giảm 50.0% so với 6 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 1, Cusum: 2.97771307332282, Farrington: 7.30434895737923, Mean+2SD: 7.29878030638384]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bình Thạnh: 19 ca (tăng 11.8% so với 17 ca tuần trước). Tích lũy: 427 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 19.3456965434957, Mean+2SD: 24.295630140987]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bình Thới: 10 ca (tăng 150.0% so với 4 ca tuần trước). Tích lũy: 137 ca. Ngưỡng [Mùa: 2, Cusum: 9.1107807270328, Farrington: 4.19763691615386, Mean+2SD: 10.028964600959]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Bình Tiên: 6 ca (không đổi so với 6 ca tuần trước). Tích lũy: 173 ca. Ngưỡng [Mùa: 2, Cusum: 3.28208745440846, Farrington: 4.56008358151086, Mean+2SD: 9.74977477020464]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Bình Trưng: 17 ca (tăng 112.5% so với 8 ca tuần trước). Tích lũy: 487 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 13.3151761573436, Mean+2SD: 11.7472882706655]. Trạng thái: Báo động (Mức 3).
-  + Phường Bình Trị Đông: 28 ca (giảm 33.3% so với 42 ca tuần trước). Tích lũy: 776 ca. Ngưỡng [Mùa: 10, Cusum: 0, Farrington: 15.6981702711054, Mean+2SD: 50.5306852353742]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Bình Tân: 24 ca (tăng 14.3% so với 21 ca tuần trước). Tích lũy: 626 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 22.4107478445628, Mean+2SD: 27.422205101856]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Bình Tây: 3 ca (không đổi so với 3 ca tuần trước). Tích lũy: 128 ca. Ngưỡng [Mùa: 1, Cusum: 7.78582410404842, Farrington: 2.3062411236421, Mean+2SD: 8.47722557505166]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Bình Đông: 8 ca (tăng 33.3% so với 6 ca tuần trước). Tích lũy: 381 ca. Ngưỡng [Mùa: 5, Cusum: 7.03938919446079, Farrington: 14.675610996186, Mean+2SD: 17.3484692283495]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bảy Hiền: 8 ca (giảm 33.3% so với 12 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 8.2310105854789, Mean+2SD: 17.1230945255886]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Bến Cát: 33 ca (tăng 6.5% so với 31 ca tuần trước). Tích lũy: 539 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 25.1980496429176, Mean+2SD: 28.5230838344032]. Trạng thái: Báo động (Mức 3).
-  + Phường Bến Thành: 1 ca (không đổi so với 1 ca tuần trước). Tích lũy: 60 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 6.96897130263431, Mean+2SD: 6.44948974278318]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Chánh Hiệp: 17 ca (tăng 13.3% so với 15 ca tuần trước). Tích lũy: 312 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.4181492008841, Mean+2SD: 4.18885438199983]. Trạng thái: Báo động (Mức 3).
-  + Phường Chánh Hưng: 28 ca (tăng 3.7% so với 27 ca tuần trước). Tích lũy: 640 ca. Ngưỡng [Mùa: 9, Cusum: 0, Farrington: 26.3735661728225, Mean+2SD: 27.9593103261893]. Trạng thái: Báo động (Mức 3).
-  + Phường Chánh Phú Hòa: 20 ca (tăng 5.3% so với 19 ca tuần trước). Tích lũy: 601 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.84063200017743, Mean+2SD: 4.76647939483827]. Trạng thái: Báo động (Mức 3).
-  + Phường Chợ Lớn: 7 ca (giảm 30.0% so với 10 ca tuần trước). Tích lũy: 127 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 13.7449609596494, Mean+2SD: 15.7214034007931]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Chợ Quán: 5 ca (tăng 25.0% so với 4 ca tuần trước). Tích lũy: 112 ca. Ngưỡng [Mùa: 2, Cusum: 5.64067785830281, Farrington: 4.4426191201835, Mean+2SD: 6.98178046004133]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Cát Lái: 4 ca (giảm 55.6% so với 9 ca tuần trước). Tích lũy: 193 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.59735696722923, Mean+2SD: 6.98178046004133]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Cầu Kiệu: 10 ca (giảm 9.1% so với 11 ca tuần trước). Tích lũy: 186 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.23085449771849, Mean+2SD: 10.0990195135928]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Cầu Ông Lãnh: 5 ca (giảm 66.7% so với 15 ca tuần trước). Tích lũy: 199 ca. Ngưỡng [Mùa: 4, Cusum: 4.83199139063186, Farrington: 13.6510317910784, Mean+2SD: 18.1888820216977]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Diên Hồng: 4 ca (tăng 100.0% so với 2 ca tuần trước). Tích lũy: 118 ca. Ngưỡng [Mùa: 3, Cusum: 10.194851249527, Farrington: 7.36551529858775, Mean+2SD: 9.13589667773576]. Trạng thái: Bình thường (Mức 0).
-  + Phường Dĩ An: 73 ca (tăng 1.4% so với 72 ca tuần trước). Tích lũy: 1076 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 26.0669231732345, Mean+2SD: 22.01744823647]. Trạng thái: Báo động (Mức 3).
-  + Phường Gia Định: 15 ca (giảm 6.2% so với 16 ca tuần trước). Tích lũy: 398 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 17.198884898518, Mean+2SD: 18.4746516952745]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Gò Vấp: 17 ca (tăng 13.3% so với 15 ca tuần trước). Tích lũy: 306 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.92999342462331, Mean+2SD: 7.486335345031]. Trạng thái: Báo động (Mức 3).
-  + Phường Hiệp Bình: 48 ca (giảm 20.0% so với 60 ca tuần trước). Tích lũy: 920 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 32.9384843281895, Mean+2SD: 30.6607692147429]. Trạng thái: Báo động (Mức 3).
-  + Phường Hòa Bình: 9 ca (tăng 200.0% so với 3 ca tuần trước). Tích lũy: 134 ca. Ngưỡng [Mùa: 2, Cusum: 4.16633001071214, Farrington: 5.94254582064037, Mean+2SD: 10.428964600959]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Hòa Hưng: 9 ca (tăng 200.0% so với 3 ca tuần trước). Tích lũy: 171 ca. Ngưỡng [Mùa: 3, Cusum: 10.8621886330926, Farrington: 7.27227961949784, Mean+2SD: 13.6938330115242]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Hòa Lợi: 33 ca (tăng 135.7% so với 14 ca tuần trước). Tích lũy: 520 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 3.55285221610902, Mean+2SD: 9.61996015920445]. Trạng thái: Báo động (Mức 3).
-  + Phường Hạnh Thông: 15 ca (tăng 15.4% so với 13 ca tuần trước). Tích lũy: 287 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 10.4238948287538, Mean+2SD: 17.4995495404093]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Khánh Hội: 3 ca (giảm 50.0% so với 6 ca tuần trước). Tích lũy: 179 ca. Ngưỡng [Mùa: 2, Cusum: 6.2665551164386, Farrington: 11.6799684391714, Mean+2SD: 12.0187226143525]. Trạng thái: Bình thường (Mức 0).
-  + Phường Linh Xuân: 29 ca (giảm 35.6% so với 45 ca tuần trước). Tích lũy: 833 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 30.0073773140075, Mean+2SD: 35.0561678430575]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Long Bình: 9 ca (tăng 50.0% so với 6 ca tuần trước). Tích lũy: 199 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 16.5775040109925, Mean+2SD: 7.61536192416212]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Long Hương: 3 ca (không đổi so với 3 ca tuần trước). Tích lũy: 91 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.36726071017081, Mean+2SD: 6.61536192416212]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Long Nguyên: 8 ca (giảm 42.9% so với 14 ca tuần trước). Tích lũy: 175 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 7.16562834065575, Mean+2SD: 7.03318042491699]. Trạng thái: Báo động (Mức 3).
-  + Phường Long Phước: 2 ca (không đổi so với 2 ca tuần trước). Tích lũy: 130 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.09298281581931, Mean+2SD: 8.8932802122726]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Long Trường: 7 ca (giảm 36.4% so với 11 ca tuần trước). Tích lũy: 427 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 13.0807172381761, Mean+2SD: 6.77770876399966]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Lái Thiêu: 38 ca (tăng 8.6% so với 35 ca tuần trước). Tích lũy: 561 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 20.7519700100427, Mean+2SD: 18.4498962651137]. Trạng thái: Báo động (Mức 3).
-  + Phường Minh Phụng: 8 ca (giảm 11.1% so với 9 ca tuần trước). Tích lũy: 152 ca. Ngưỡng [Mùa: 2, Cusum: 2.00605728659022, Farrington: 8.32551086025527, Mean+2SD: 11.4199601592045]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Nhiêu Lộc: 12 ca (tăng 100.0% so với 6 ca tuần trước). Tích lũy: 236 ca. Ngưỡng [Mùa: 3, Cusum: 1.83193267299861, Farrington: 9.91690255149471, Mean+2SD: 16.9974354758472]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Phú An: 21 ca (không đổi so với 21 ca tuần trước). Tích lũy: 264 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.07354422965826, Mean+2SD: 3.47332005306815]. Trạng thái: Báo động (Mức 3).
-  + Phường Phú Lâm: 14 ca (giảm 17.6% so với 17 ca tuần trước). Tích lũy: 244 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 6.86905385157423, Mean+2SD: 10.4199601592045]. Trạng thái: Báo động (Mức 3).
-  + Phường Phú Lợi: 19 ca (tăng 26.7% so với 15 ca tuần trước). Tích lũy: 432 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 8.26140820262005, Mean+2SD: 19.0445751624941]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Phú Mỹ: 11 ca (không đổi so với 11 ca tuần trước). Tích lũy: 255 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 20.677440887093, Mean+2SD: 14.4868329805051]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Phú Nhuận: 6 ca (không đổi so với 6 ca tuần trước). Tích lũy: 145 ca. Ngưỡng [Mùa: 2, Cusum: 4.93828678645202, Farrington: 3.24910956761252, Mean+2SD: 9.80370243444252]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Phú Thuận: 6 ca (giảm 40.0% so với 10 ca tuần trước). Tích lũy: 249 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 11.6482406518923, Mean+2SD: 12.9282032302755]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Phú Thạnh: 17 ca (tăng 41.7% so với 12 ca tuần trước). Tích lũy: 308 ca. Ngưỡng [Mùa: 4.5, Cusum: 0, Farrington: 8.16065785003348, Mean+2SD: 19.1909053312273]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Phú Thọ: 4 ca (giảm 55.6% so với 9 ca tuần trước). Tích lũy: 111 ca. Ngưỡng [Mùa: 2, Cusum: 6.31189087663131e-07, Farrington: 2.96046081713882, Mean+2SD: 8.89897948556636]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Phú Thọ Hòa: 16 ca (giảm 40.7% so với 27 ca tuần trước). Tích lũy: 456 ca. Ngưỡng [Mùa: 7, Cusum: 6.93991704373384, Farrington: 24.4438470231746, Mean+2SD: 55.2998281781869]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Phú Định: 11 ca (giảm 21.4% so với 14 ca tuần trước). Tích lũy: 388 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 17.9400196709714, Mean+2SD: 15.6568542494924]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Phước Long: 12 ca (giảm 7.7% so với 13 ca tuần trước). Tích lũy: 409 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 20.321985751359, Mean+2SD: 24.6843417870369]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Phước Thắng: 8 ca (giảm 33.3% so với 12 ca tuần trước). Tích lũy: 226 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 12.1413037143111, Mean+2SD: 14.1230945255886]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Rạch Dừa: 9 ca (giảm 35.7% so với 14 ca tuần trước). Tích lũy: 320 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.5723651922295, Mean+2SD: 13.6027022093287]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Sài Gòn: 3 ca (tăng 50.0% so với 2 ca tuần trước). Tích lũy: 72 ca. Ngưỡng [Mùa: 1, Cusum: 4.28633944481042, Farrington: 5.45308803200663, Mean+2SD: 4.39089023002066]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tam Bình: 49 ca (tăng 8.9% so với 45 ca tuần trước). Tích lũy: 624 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 14.3935972341971, Mean+2SD: 28.180542409798]. Trạng thái: Báo động (Mức 3).
-  + Phường Tam Long: 4 ca (tăng 33.3% so với 3 ca tuần trước). Tích lũy: 125 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 2.91941668518517, Mean+2SD: 5.23318042491699]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tam Thắng: 6 ca (tăng 100.0% so với 3 ca tuần trước). Tích lũy: 157 ca. Ngưỡng [Mùa: 4, Cusum: 14.3367768736117, Farrington: 5.3719799129421, Mean+2SD: 27.529877069365]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Thuận An: 23 ca (tăng 43.8% so với 16 ca tuần trước). Tích lũy: 246 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 3.67496274882261, Mean+2SD: 7.23318042491699]. Trạng thái: Báo động (Mức 3).
-  + Phường Thuận Giao: 26 ca (giảm 3.7% so với 27 ca tuần trước). Tích lũy: 740 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 4.97594848197457, Mean+2SD: 21.3713993572584]. Trạng thái: Báo động (Mức 3).
-  + Phường Thông Tây Hội: 17 ca (tăng 6.2% so với 16 ca tuần trước). Tích lũy: 441 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 17.7140180939633, Mean+2SD: 12.0037024344425]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Thới An: 22 ca (tăng 10.0% so với 20 ca tuần trước). Tích lũy: 364 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 11.9572098185576, Mean+2SD: 14.459006035093]. Trạng thái: Báo động (Mức 3).
-  + Phường Thạnh Mỹ Tây: 22 ca (tăng 46.7% so với 15 ca tuần trước). Tích lũy: 303 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 15.0238716166313, Mean+2SD: 24.9773987574126]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Thới Hòa: 27 ca (tăng 28.6% so với 21 ca tuần trước). Tích lũy: 447 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 17.0455229432807, Mean+2SD: 20.6782977438973]. Trạng thái: Báo động (Mức 3).
-  + Phường Thủ Dầu Một: 9 ca (giảm 18.2% so với 11 ca tuần trước). Tích lũy: 262 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 3.86540526119064, Mean+2SD: 10.172670690062]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Thủ Đức: 23 ca (tăng 43.8% so với 16 ca tuần trước). Tích lũy: 414 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 20.9397266759429, Mean+2SD: 19.9544511501033]. Trạng thái: Báo động (Mức 3).
-  + Phường Trung Mỹ Tây: 19 ca (giảm 34.5% so với 29 ca tuần trước). Tích lũy: 634 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.7515284032663, Mean+2SD: 14.9768716422179]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Bình: 18 ca (tăng 12.5% so với 16 ca tuần trước). Tích lũy: 324 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 7.98213346425442, Mean+2SD: 11.8187226143525]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Hiệp: 48 ca (giảm 11.1% so với 54 ca tuần trước). Tích lũy: 1144 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 14.564083007947, Mean+2SD: 14.8938330115242]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Hòa: 7 ca (giảm 36.4% so với 11 ca tuần trước). Tích lũy: 202 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 13.1153970824073, Mean+2SD: 15.0386991009991]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Tân Hưng: 15 ca (tăng 7.1% so với 14 ca tuần trước). Tích lũy: 465 ca. Ngưỡng [Mùa: 6.5, Cusum: 15.2324239291014, Farrington: 21.7997720496898, Mean+2SD: 26.1351394525509]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Hải: 4 ca (tăng 33.3% so với 3 ca tuần trước). Tích lũy: 59 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 4.08984818937452, Mean+2SD: 5.53589667773576]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Tân Khánh: 32 ca (không đổi so với 32 ca tuần trước). Tích lũy: 659 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 16.9040128052303, Mean+2SD: 15.9365291557105]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Mỹ: 4 ca (không đổi so với 4 ca tuần trước). Tích lũy: 149 ca. Ngưỡng [Mùa: 2, Cusum: 1.24778592258679e-05, Farrington: 10.1814986648122, Mean+2SD: 12.6938330115242]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Tân Phú: 23 ca (tăng 15.0% so với 20 ca tuần trước). Tích lũy: 361 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 17.4987361107575, Mean+2SD: 23.937942414926]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Phước: 3 ca (giảm 40.0% so với 5 ca tuần trước). Tích lũy: 103 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.28943020072597, Mean+2SD: 4.68035085019828]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Tân Sơn: 19 ca (tăng 46.2% so với 13 ca tuần trước). Tích lũy: 264 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 15.4665026868833, Mean+2SD: 13.172670690062]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Sơn Hòa: 1 ca (giảm 90.0% so với 10 ca tuần trước). Tích lũy: 148 ca. Ngưỡng [Mùa: 2, Cusum: 1.77973013776552, Farrington: 4.42334638669541, Mean+2SD: 14.6023252670426]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Sơn Nhì: 16 ca (giảm 11.1% so với 18 ca tuần trước). Tích lũy: 394 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 11.906812168814, Mean+2SD: 18.9186537372342]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Sơn Nhất: 9 ca (tăng 125.0% so với 4 ca tuần trước). Tích lũy: 137 ca. Ngưỡng [Mùa: 3, Cusum: 8.41597677665357, Farrington: 5.36715928967541, Mean+2SD: 20.01744823647]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Thuận: 16 ca (tăng 33.3% so với 12 ca tuần trước). Tích lũy: 350 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 17.7217269668507, Mean+2SD: 22.41034021896]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Tân Thành: 1 ca (tăng 100.0% so với 0 ca tuần trước). Tích lũy: 43 ca. Ngưỡng [Mùa: 0, Cusum: 4.19479579967126, Farrington: 0, Mean+2SD: 1.69544511501033]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Thới Hiệp: 18 ca (giảm 14.3% so với 21 ca tuần trước). Tích lũy: 547 ca. Ngưỡng [Mùa: 7, Cusum: 1.50651303548554, Farrington: 10.4959315814544, Mean+2SD: 26.6418648119966]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Tạo: 10 ca (giảm 9.1% so với 11 ca tuần trước). Tích lũy: 457 ca. Ngưỡng [Mùa: 5.5, Cusum: 8.36468118214438, Farrington: 8.10821040811181, Mean+2SD: 28.2974574445032]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Tân Uyên: 19 ca (giảm 24.0% so với 25 ca tuần trước). Tích lũy: 375 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 9.43013319007486, Mean+2SD: 8.80370243444252]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Đông Hiệp: 35 ca (tăng 40.0% so với 25 ca tuần trước). Tích lũy: 652 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 13.6633964784364, Mean+2SD: 7.74728827066554]. Trạng thái: Báo động (Mức 3).
-  + Phường Tân Định: 6 ca (tăng 20.0% so với 5 ca tuần trước). Tích lũy: 85 ca. Ngưỡng [Mùa: 2, Cusum: 10.4712757449358, Farrington: 10.6955099029138, Mean+2SD: 8.37770876399966]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tây Nam: 19 ca (giảm 38.7% so với 31 ca tuần trước). Tích lũy: 472 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 4.17217395072456, Mean+2SD: 2.09442719099992]. Trạng thái: Báo động (Mức 3).
-  + Phường Tây Thạnh: 17 ca (tăng 41.7% so với 12 ca tuần trước). Tích lũy: 396 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 11.3999367470661, Mean+2SD: 9.23318042491699]. Trạng thái: Báo động (Mức 3).
-  + Phường Tăng Nhơn Phú: 14 ca (không đổi so với 14 ca tuần trước). Tích lũy: 369 ca. Ngưỡng [Mùa: 6, Cusum: 3.35748384452642, Farrington: 26.4614692320451, Mean+2SD: 17.3322916030806]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Vĩnh Hội: 3 ca (giảm 50.0% so với 6 ca tuần trước). Tích lũy: 140 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 3.38890757705127, Mean+2SD: 6.24264068711928]. Trạng thái: Lưu ý (Mức 1).
-  + Phường Vĩnh Tân: 31 ca (tăng 72.2% so với 18 ca tuần trước). Tích lũy: 291 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 13.1103530427013, Mean+2SD: 10.4681158050723]. Trạng thái: Báo động (Mức 3).
-  + Phường Vũng Tàu: 15 ca (tăng 15.4% so với 13 ca tuần trước). Tích lũy: 215 ca. Ngưỡng [Mùa: 4, Cusum: 10.2702429356774, Farrington: 7.85001986210326, Mean+2SD: 22.2315462117278]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Vườn Lài: 4 ca (giảm 20.0% so với 5 ca tuần trước). Tích lũy: 143 ca. Ngưỡng [Mùa: 3, Cusum: 11.9120106573713, Farrington: 8.98872067749105, Mean+2SD: 18.5587400793602]. Trạng thái: Bình thường (Mức 0).
-  + Phường Xuân Hòa: 3 ca (giảm 25.0% so với 4 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 2, Cusum: 3.98380107479385, Farrington: 8.85617378599978, Mean+2SD: 10.1799598391955]. Trạng thái: Bình thường (Mức 0).
-  + Phường Xóm Chiếu: 8 ca (tăng 60.0% so với 5 ca tuần trước). Tích lũy: 128 ca. Ngưỡng [Mùa: 1, Cusum: 1.19179884682722, Farrington: 6.87713553107394, Mean+2SD: 8.47213595499958]. Trạng thái: Cảnh báo (Mức 2).
-  + Phường Đông Hòa: 35 ca (giảm 12.5% so với 40 ca tuần trước). Tích lũy: 1242 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 10.3314602430861, Mean+2SD: 10.2702256149271]. Trạng thái: Báo động (Mức 3).
-  + Phường Đông Hưng Thuận: 26 ca (giảm 21.2% so với 33 ca tuần trước). Tích lũy: 687 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 11.5978344596977, Mean+2SD: 22.0605506082074]. Trạng thái: Báo động (Mức 3).
-  + Phường Đức Nhuận: 7 ca (tăng 250.0% so với 2 ca tuần trước). Tích lũy: 162 ca. Ngưỡng [Mùa: 1.5, Cusum: 8.66443516973606, Farrington: 14.092082526158, Mean+2SD: 16.1166517590817]. Trạng thái: Bình thường (Mức 0).
-  + Xã An Long: 6 ca (giảm 62.5% so với 16 ca tuần trước). Tích lũy: 98 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.33903059645102, Mean+2SD: 6.04707681233427]. Trạng thái: Cảnh báo (Mức 2).
-  + Xã An Nhơn Tây: 15 ca (giảm 11.8% so với 17 ca tuần trước). Tích lũy: 310 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 7.78657582013114, Mean+2SD: 9.75541752799933]. Trạng thái: Báo động (Mức 3).
-  + Xã An Thới Đông: 4 ca (tăng 100.0% so với 0 ca tuần trước). Tích lũy: 31 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 4.31561549698996, Mean+2SD: 4.7466401061363]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Bà Điểm: 35 ca (tăng 6.1% so với 33 ca tuần trước). Tích lũy: 865 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 12.6866646842467, Mean+2SD: 18.2230428862432]. Trạng thái: Báo động (Mức 3).
-  + Xã Bàu Bàng: 18 ca (giảm 40.0% so với 30 ca tuần trước). Tích lũy: 315 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.30744851204113, Mean+2SD: 5.086335345031]. Trạng thái: Báo động (Mức 3).
-  + Xã Bàu Lâm: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 61 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.41493929980679, Mean+2SD: 4.08328157299975]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Chánh: 9 ca (tăng 12.5% so với 8 ca tuần trước). Tích lũy: 318 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: 12.348679922606, Mean+2SD: 12.4807406984079]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Bình Châu: 7 ca (tăng 16.7% so với 6 ca tuần trước). Tích lũy: 108 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.9793937783311, Mean+2SD: 3.28328157299975]. Trạng thái: Báo động (Mức 3).
-  + Xã Bình Giã: 3 ca (tăng 200.0% so với 1 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 1, Cusum: 2.19601268494211, Farrington: 6.95032385172947, Mean+2SD: 5.78178046004133]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Bình Hưng: 7 ca (giảm 66.7% so với 21 ca tuần trước). Tích lũy: 580 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 11.581412491067, Mean+2SD: 10.486335345031]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Bình Khánh: 1 ca (giảm 66.7% so với 3 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 10.6691433198925, Mean+2SD: 14.1344085462111]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Bình Lợi: 5 ca (tăng 150.0% so với 2 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 1, Cusum: 0.616448758461758, Farrington: 4.35752087671872, Mean+2SD: 4.63315017762062]. Trạng thái: Báo động (Mức 3).
-  + Xã Bình Mỹ: 18 ca (tăng 20.0% so với 15 ca tuần trước). Tích lũy: 454 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.00317359399176, Mean+2SD: 8.76070170039655]. Trạng thái: Báo động (Mức 3).
-  + Xã Bắc Tân Uyên: 7 ca (tăng 16.7% so với 6 ca tuần trước). Tích lũy: 114 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 2.98813841143489, Mean+2SD: 6.77770876399966]. Trạng thái: Báo động (Mức 3).
-  + Xã Châu Pha: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 183 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.55353605958237, Mean+2SD: 2.47332005306815]. Trạng thái: Bình thường (Mức 0).
-  + Xã Châu Đức: 4 ca (tăng 300.0% so với 1 ca tuần trước). Tích lũy: 196 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.43266210744096, Mean+2SD: 4.7466401061363]. Trạng thái: Cảnh báo (Mức 2).
-  + Xã Cần Giờ: 5 ca (giảm 28.6% so với 7 ca tuần trước). Tích lũy: 86 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 5.01275231388218, Mean+2SD: 4.46410161513775]. Trạng thái: Cảnh báo (Mức 2).
-  + Xã Củ Chi: 33 ca (tăng 43.5% so với 23 ca tuần trước). Tích lũy: 569 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 13.1484103085878, Mean+2SD: 10.6470768123343]. Trạng thái: Báo động (Mức 3).
-  + Xã Dầu Tiếng: 4 ca (giảm 60.0% so với 10 ca tuần trước). Tích lũy: 135 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 2.23659965280273, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
-  + Xã Hiệp Phước: 12 ca (giảm 29.4% so với 17 ca tuần trước). Tích lũy: 495 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 9.51992140930661, Mean+2SD: 7.53589667773576]. Trạng thái: Báo động (Mức 3).
-  + Xã Hòa Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 37 ca. Ngưỡng [Mùa: 0, Cusum: 4.36427586398912, Farrington: 0, Mean+2SD: 4.77770876399966]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hòa Hội: 9 ca (tăng 28.6% so với 7 ca tuần trước). Tích lũy: 299 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.21068226654439, Mean+2SD: 4.46410161513775]. Trạng thái: Báo động (Mức 3).
-  + Xã Hóc Môn: 7 ca (giảm 12.5% so với 8 ca tuần trước). Tích lũy: 342 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 9.13620213078263, Mean+2SD: 10.6153619241621]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Hưng Long: 2 ca (giảm 66.7% so với 6 ca tuần trước). Tích lũy: 218 ca. Ngưỡng [Mùa: 2, Cusum: 7.62989830083799, Farrington: 8.10409545181447, Mean+2SD: 12.2498447189992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hồ Tràm: 6 ca (tăng 50.0% so với 4 ca tuần trước). Tích lũy: 222 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 6.96584576961311, Mean+2SD: 6.49871773792359]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Kim Long: 2 ca (giảm 81.8% so với 11 ca tuần trước). Tích lũy: 219 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 13.5503689920174, Mean+2SD: 9.1665631459995]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Long Hoà: 9 ca (giảm 10.0% so với 10 ca tuần trước). Tích lũy: 136 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.23659965280273, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
-  + Xã Long Hải: 13 ca (giảm 43.5% so với 23 ca tuần trước). Tích lũy: 529 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 8.10522228709661, Mean+2SD: 6.74165738677394]. Trạng thái: Báo động (Mức 3).
-  + Xã Long Sơn: 2 ca (tăng 100.0% so với 0 ca tuần trước). Tích lũy: 16 ca. Ngưỡng [Mùa: 0, Cusum: 1.02238012281026, Farrington: 3.13343890612589, Mean+2SD: 2.18885438199983]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Long Điền: 3 ca (giảm 40.0% so với 5 ca tuần trước). Tích lũy: 136 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.04737168205768, Mean+2SD: 7.69915248150105]. Trạng thái: Cảnh báo (Mức 2).
-  + Xã Minh Thạnh: 2 ca (tăng 100.0% so với 1 ca tuần trước). Tích lũy: 215 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.67754104445781, Mean+2SD: 3.39089023002066]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Nghĩa Thành: 5 ca (tăng 150.0% so với 2 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.71891537473067, Mean+2SD: 2.87332005306815]. Trạng thái: Báo động (Mức 3).
-  + Xã Ngãi Giao: 6 ca (giảm 40.0% so với 10 ca tuần trước). Tích lũy: 472 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.50130928107877, Mean+2SD: 5.77770876399966]. Trạng thái: Báo động (Mức 3).
-  + Xã Nhuận Đức: 8 ca (giảm 33.3% so với 12 ca tuần trước). Tích lũy: 300 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 3.60131991541394, Mean+2SD: 2.87332005306815]. Trạng thái: Báo động (Mức 3).
-  + Xã Nhà Bè: 39 ca (tăng 2.6% so với 38 ca tuần trước). Tích lũy: 829 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.9821928689554, Mean+2SD: 18.8187226143525]. Trạng thái: Báo động (Mức 3).
-  + Xã Phú Giáo: 3 ca (giảm 40.0% so với 5 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 4.08853147615205, Mean+2SD: 12.9274118724822]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Phú Hòa Đông: 16 ca (tăng 6.7% so với 15 ca tuần trước). Tích lũy: 642 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 11.6805823926736, Mean+2SD: 11.4833147735479]. Trạng thái: Báo động (Mức 3).
-  + Xã Phước Hoà: 15 ca (tăng 87.5% so với 8 ca tuần trước). Tích lũy: 316 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 7.61224413114089, Mean+2SD: 9.12309452558864]. Trạng thái: Báo động (Mức 3).
-  + Xã Phước Hải: 7 ca (không đổi so với 7 ca tuần trước). Tích lũy: 203 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.81383164979701, Mean+2SD: 1.49544511501033]. Trạng thái: Báo động (Mức 3).
-  + Xã Phước Thành: 7 ca (giảm 12.5% so với 8 ca tuần trước). Tích lũy: 161 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.40722820442467, Mean+2SD: 1.09442719099992]. Trạng thái: Báo động (Mức 3).
-  + Xã Thanh An: 6 ca (giảm 25.0% so với 8 ca tuần trước). Tích lũy: 91 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.99151237919301, Mean+2SD: 1.09442719099992]. Trạng thái: Báo động (Mức 3).
-  + Xã Thái Mỹ: 19 ca (giảm 9.5% so với 21 ca tuần trước). Tích lũy: 475 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 11.0262563118774, Mean+2SD: 13.0717933554715]. Trạng thái: Báo động (Mức 3).
-  + Xã Thường Tân: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 65 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 0, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Hội Tây: 5 ca (giảm 64.3% so với 14 ca tuần trước). Tích lũy: 329 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: 18.7490301571668, Mean+2SD: 20.911649033835]. Trạng thái: Lưu ý (Mức 1).
+  + Phường An Hội Đông: 7 ca (giảm 36.4% so với 11 ca tuần trước). Tích lũy: 243 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 9.08971536732211, Mean+2SD: 10.3329587896765]. Trạng thái: Lưu ý (Mức 1).
+  + Phường An Khánh: 8 ca (giảm 27.3% so với 11 ca tuần trước). Tích lũy: 161 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.1884931822662, Mean+2SD: 6.16647939483827]. Trạng thái: Báo động (Mức 3).
+  + Phường An Lạc: 23 ca (giảm 28.1% so với 32 ca tuần trước). Tích lũy: 606 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 22.5519015351902, Mean+2SD: 20.0395488626163]. Trạng thái: Báo động (Mức 3).
+  + Phường An Nhơn: 10 ca (giảm 28.6% so với 14 ca tuần trước). Tích lũy: 234 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 8.98803580007245, Mean+2SD: 8.09901951359278]. Trạng thái: Báo động (Mức 3).
+  + Phường An Phú: 34 ca (tăng 30.8% so với 26 ca tuần trước). Tích lũy: 789 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 7.32823417534049, Mean+2SD: 14.066360849834]. Trạng thái: Báo động (Mức 3).
+  + Phường An Phú Đông: 21 ca (giảm 4.5% so với 22 ca tuần trước). Tích lũy: 306 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 12.8296702484027]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường An Đông: 1 ca (giảm 75.0% so với 4 ca tuần trước). Tích lũy: 87 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 12.0511498238321, Mean+2SD: 10.4991802727908]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bà Rịa: 3 ca (không đổi so với 3 ca tuần trước). Tích lũy: 83 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 2.88994592730746, Mean+2SD: 4.68035085019828]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bàn Cờ: 3 ca (tăng 200.0% so với 1 ca tuần trước). Tích lũy: 67 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 4.94965767287452, Mean+2SD: 10.7497747702046]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Cơ: 8 ca (giảm 20.0% so với 10 ca tuần trước). Tích lũy: 178 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 23.0169582370032, Mean+2SD: 21.3189531303052]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Dương: 27 ca (giảm 12.9% so với 31 ca tuần trước). Tích lũy: 543 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 10.5822944592366, Mean+2SD: 9.98178046004133]. Trạng thái: Báo động (Mức 3).
+  + Phường Bình Hòa: 22 ca (giảm 45.0% so với 40 ca tuần trước). Tích lũy: 562 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 11.3916440182622, Mean+2SD: 30.6646035876584]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bình Hưng Hòa: 41 ca (giảm 30.5% so với 59 ca tuần trước). Tích lũy: 1119 ca. Ngưỡng [Mùa: 12, Cusum: 0, Farrington: 39.0314485075687, Mean+2SD: 62.2680271825527]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bình Lợi Trung: 13 ca (giảm 18.8% so với 16 ca tuần trước). Tích lũy: 346 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 14.3983671855462, Mean+2SD: 19.0995049383621]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Phú: 13 ca (giảm 23.5% so với 17 ca tuần trước). Tích lũy: 324 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.37198444289789, Mean+2SD: 7.54728827066554]. Trạng thái: Báo động (Mức 3).
+  + Phường Bình Quới: 5 ca (tăng 66.7% so với 3 ca tuần trước). Tích lũy: 118 ca. Ngưỡng [Mùa: 1, Cusum: 3.22226554637601, Farrington: 7.37528989149231, Mean+2SD: 8.13589667773576]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Thạnh: 21 ca (tăng 10.5% so với 19 ca tuần trước). Tích lũy: 448 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 20.4527687721328, Mean+2SD: 17.8296702484027]. Trạng thái: Báo động (Mức 3).
+  + Phường Bình Thới: 4 ca (giảm 55.6% so với 9 ca tuần trước). Tích lũy: 139 ca. Ngưỡng [Mùa: 2, Cusum: 4.65865370366315, Farrington: 4.15201816196943, Mean+2SD: 5]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Tiên: 3 ca (giảm 50.0% so với 6 ca tuần trước). Tích lũy: 176 ca. Ngưỡng [Mùa: 2, Cusum: 2.22126454124384, Farrington: 9.41251432805135, Mean+2SD: 10.1619441163552]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Trưng: 11 ca (giảm 38.9% so với 18 ca tuần trước). Tích lũy: 500 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 13.3187648908093, Mean+2SD: 12.155699854483]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Trị Đông: 44 ca (tăng 46.7% so với 30 ca tuần trước). Tích lũy: 822 ca. Ngưỡng [Mùa: 10, Cusum: 0, Farrington: 13.9357503760956, Mean+2SD: 45.6230666909187]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bình Tân: 18 ca (giảm 25.0% so với 24 ca tuần trước). Tích lũy: 644 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 25.1540458096187, Mean+2SD: 26.4427917452336]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Bình Tây: 4 ca (không đổi so với 4 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 1, Cusum: 7.64804197773288, Farrington: 2.61430153820763, Mean+2SD: 8.74977477020464]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bình Đông: 5 ca (giảm 37.5% so với 8 ca tuần trước). Tích lũy: 386 ca. Ngưỡng [Mùa: 5, Cusum: 7.51776275385516, Farrington: 14.7718892029608, Mean+2SD: 13.8309518948453]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bảy Hiền: 14 ca (tăng 75.0% so với 8 ca tuần trước). Tích lũy: 370 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 8.65846995758569, Mean+2SD: 19.2258948821795]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Bến Cát: 40 ca (tăng 21.2% so với 33 ca tuần trước). Tích lũy: 579 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 24.4865782899828, Mean+2SD: 20.1398189118313]. Trạng thái: Báo động (Mức 3).
+  + Phường Bến Thành: 4 ca (tăng 300.0% so với 1 ca tuần trước). Tích lũy: 64 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 9.78985028188015, Mean+2SD: 10.6904157598234]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Chánh Hiệp: 19 ca (tăng 11.8% so với 17 ca tuần trước). Tích lũy: 331 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 6.45574137339359, Mean+2SD: 11.9186537372342]. Trạng thái: Báo động (Mức 3).
+  + Phường Chánh Hưng: 34 ca (tăng 30.8% so với 26 ca tuần trước). Tích lũy: 671 ca. Ngưỡng [Mùa: 9, Cusum: 0, Farrington: 26.4120339988178, Mean+2SD: 27.4530152104477]. Trạng thái: Báo động (Mức 3).
+  + Phường Chánh Phú Hòa: 30 ca (tăng 50.0% so với 20 ca tuần trước). Tích lũy: 631 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.25366868090636, Mean+2SD: 7.00434577328853]. Trạng thái: Báo động (Mức 3).
+  + Phường Chợ Lớn: 3 ca (giảm 57.1% so với 7 ca tuần trước). Tích lũy: 130 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 12.9392537085191, Mean+2SD: 19.6843417870369]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Chợ Quán: 5 ca (không đổi so với 5 ca tuần trước). Tích lũy: 117 ca. Ngưỡng [Mùa: 2, Cusum: 5.03928114410192, Farrington: 4.59593415317051, Mean+2SD: 8.77995983919549]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Cát Lái: 9 ca (tăng 125.0% so với 4 ca tuần trước). Tích lũy: 202 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.63616407426131, Mean+2SD: 6.74728827066554]. Trạng thái: Báo động (Mức 3).
+  + Phường Cầu Kiệu: 10 ca (không đổi so với 10 ca tuần trước). Tích lũy: 196 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.60081049935392, Mean+2SD: 10.0990195135928]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Cầu Ông Lãnh: 10 ca (tăng 100.0% so với 5 ca tuần trước). Tích lũy: 209 ca. Ngưỡng [Mùa: 4, Cusum: 7.31855986952077, Farrington: 14.0964228296744, Mean+2SD: 11.7607017003966]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Diên Hồng: 3 ca (giảm 40.0% so với 5 ca tuần trước). Tích lũy: 122 ca. Ngưỡng [Mùa: 3, Cusum: 10.194851249527, Farrington: 6.22767857078453, Mean+2SD: 9.69041575982343]. Trạng thái: Bình thường (Mức 0).
+  + Phường Dĩ An: 69 ca (giảm 9.2% so với 76 ca tuần trước). Tích lũy: 1148 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 22.9163211567915, Mean+2SD: 24.5241298554448]. Trạng thái: Báo động (Mức 3).
+  + Phường Gia Định: 24 ca (tăng 60.0% so với 15 ca tuần trước). Tích lũy: 422 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 11.1848867908897, Mean+2SD: 14.164414002969]. Trạng thái: Báo động (Mức 3).
+  + Phường Gò Vấp: 16 ca (giảm 5.9% so với 17 ca tuần trước). Tích lũy: 322 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.62391951917652, Mean+2SD: 10.7856996786292]. Trạng thái: Báo động (Mức 3).
+  + Phường Hiệp Bình: 62 ca (tăng 24.0% so với 50 ca tuần trước). Tích lũy: 984 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: 29.8538499007963, Mean+2SD: 34.0974574445031]. Trạng thái: Báo động (Mức 3).
+  + Phường Hòa Bình: 6 ca (giảm 33.3% so với 9 ca tuần trước). Tích lũy: 140 ca. Ngưỡng [Mùa: 2, Cusum: 0.558890582913156, Farrington: 5.4316684562425, Mean+2SD: 9]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Hòa Hưng: 4 ca (giảm 60.0% so với 10 ca tuần trước). Tích lũy: 176 ca. Ngưỡng [Mùa: 3, Cusum: 6.48604356157109, Farrington: 10.6523253181338, Mean+2SD: 7.086335345031]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hòa Lợi: 24 ca (giảm 29.4% so với 34 ca tuần trước). Tích lũy: 545 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 3.20947222444137, Mean+2SD: 12.0380092438916]. Trạng thái: Báo động (Mức 3).
+  + Phường Hạnh Thông: 10 ca (giảm 33.3% so với 15 ca tuần trước). Tích lũy: 297 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 9.46675592681889, Mean+2SD: 9.13589667773576]. Trạng thái: Báo động (Mức 3).
+  + Phường Khánh Hội: 6 ca (tăng 100.0% so với 3 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 2, Cusum: 8.73592122016868, Farrington: 12.7101333433174, Mean+2SD: 9.41996015920445]. Trạng thái: Bình thường (Mức 0).
+  + Phường Linh Xuân: 30 ca (tăng 3.4% so với 29 ca tuần trước). Tích lũy: 863 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 27.8602480624644, Mean+2SD: 28.4913767461894]. Trạng thái: Báo động (Mức 3).
+  + Phường Long Bình: 5 ca (giảm 50.0% so với 10 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 9.63497012727657, Mean+2SD: 9.47722557505166]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Long Hương: 4 ca (tăng 33.3% so với 3 ca tuần trước). Tích lũy: 95 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 0.802569425403226, Mean+2SD: 4.77770876399966]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Long Nguyên: 10 ca (tăng 25.0% so với 8 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 7.08267044911715, Mean+2SD: 8.57493455452533]. Trạng thái: Báo động (Mức 3).
+  + Phường Long Phước: 5 ca (tăng 150.0% so với 2 ca tuần trước). Tích lũy: 135 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 6.85392511281422, Mean+2SD: 2.38885438199983]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Long Trường: 6 ca (giảm 14.3% so với 7 ca tuần trước). Tích lũy: 433 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 6.89242697893969, Mean+2SD: 7.69041575982343]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Lái Thiêu: 42 ca (tăng 7.7% so với 39 ca tuần trước). Tích lũy: 604 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 19.983879103042, Mean+2SD: 23.7605471010897]. Trạng thái: Báo động (Mức 3).
+  + Phường Minh Phụng: 3 ca (giảm 62.5% so với 8 ca tuần trước). Tích lũy: 155 ca. Ngưỡng [Mùa: 2, Cusum: 0.197424366633967, Farrington: 11.8092764534418, Mean+2SD: 12.0187226143525]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Nhiêu Lộc: 3 ca (giảm 76.9% so với 13 ca tuần trước). Tích lũy: 240 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 12.9330454881797, Mean+2SD: 9.77995983919549]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Phú An: 23 ca (tăng 9.5% so với 21 ca tuần trước). Tích lũy: 287 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 1.92272559850233, Mean+2SD: 3.44948974278318]. Trạng thái: Báo động (Mức 3).
+  + Phường Phú Lâm: 7 ca (giảm 46.2% so với 13 ca tuần trước). Tích lũy: 249 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 5.58399785643394, Mean+2SD: 11.2663003552412]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Phú Lợi: 12 ca (giảm 40.0% so với 20 ca tuần trước). Tích lũy: 445 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 7.76090507012862, Mean+2SD: 22.2690474021636]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Phú Mỹ: 12 ca (tăng 9.1% so với 11 ca tuần trước). Tích lũy: 267 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 15.8321381331515, Mean+2SD: 5.47332005306815]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Phú Nhuận: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 145 ca. Ngưỡng [Mùa: 2, Cusum: 3.26120857568767, Farrington: 4.24438564118804, Mean+2SD: 7.24264068711928]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Thuận: 6 ca (giảm 25.0% so với 8 ca tuần trước). Tích lũy: 258 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 11.2346729744741, Mean+2SD: 12.1619441163552]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Phú Thạnh: 15 ca (giảm 16.7% so với 18 ca tuần trước). Tích lũy: 324 ca. Ngưỡng [Mùa: 4.5, Cusum: 0, Farrington: 8.31713932398981, Mean+2SD: 17.3365774725667]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Phú Thọ: 5 ca (tăng 25.0% so với 4 ca tuần trước). Tích lũy: 117 ca. Ngưỡng [Mùa: 2, Cusum: 0.00440438556474554, Farrington: 3.35967508735818, Mean+2SD: 4.82842712474619]. Trạng thái: Báo động (Mức 3).
+  + Phường Phú Thọ Hòa: 25 ca (tăng 56.2% so với 16 ca tuần trước). Tích lũy: 481 ca. Ngưỡng [Mùa: 7, Cusum: 6.7536630352305, Farrington: 23.5119766151749, Mean+2SD: 45.1318351587061]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Phú Định: 19 ca (tăng 46.2% so với 13 ca tuần trước). Tích lũy: 410 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 19.5792791687625, Mean+2SD: 21.6770782520313]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Phước Long: 8 ca (giảm 38.5% so với 13 ca tuần trước). Tích lũy: 418 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 19.5606237749893, Mean+2SD: 20.0605506082074]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Phước Thắng: 11 ca (tăng 37.5% so với 8 ca tuần trước). Tích lũy: 237 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 7.1245750910447, Mean+2SD: 9.54728827066554]. Trạng thái: Báo động (Mức 3).
+  + Phường Rạch Dừa: 9 ca (không đổi so với 9 ca tuần trước). Tích lũy: 329 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 7.58714348312661, Mean+2SD: 22.7840487520902]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Sài Gòn: 6 ca (tăng 50.0% so với 4 ca tuần trước). Tích lũy: 79 ca. Ngưỡng [Mùa: 1, Cusum: 3.35506750127434, Farrington: 9.60249260712867, Mean+2SD: 3]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tam Bình: 41 ca (giảm 12.8% so với 47 ca tuần trước). Tích lũy: 663 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 11.888130862758, Mean+2SD: 35.2390972045347]. Trạng thái: Báo động (Mức 3).
+  + Phường Tam Long: 5 ca (tăng 25.0% so với 4 ca tuần trước). Tích lũy: 130 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 2.1691444704553, Mean+2SD: 5.64707681233427]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tam Thắng: 3 ca (giảm 57.1% so với 7 ca tuần trước). Tích lũy: 165 ca. Ngưỡng [Mùa: 4, Cusum: 14.3367768736117, Farrington: 4.44150700616598, Mean+2SD: 31.5332355814125]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thuận An: 15 ca (giảm 28.6% so với 21 ca tuần trước). Tích lũy: 259 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 3.03303726582471, Mean+2SD: 8.8932802122726]. Trạng thái: Báo động (Mức 3).
+  + Phường Thuận Giao: 31 ca (tăng 6.9% so với 29 ca tuần trước). Tích lũy: 774 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 5.44896923706574, Mean+2SD: 33.3415956026327]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Thông Tây Hội: 8 ca (giảm 52.9% so với 17 ca tuần trước). Tích lũy: 449 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 18.3867875632995, Mean+2SD: 12.1230945255886]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Thới An: 19 ca (giảm 13.6% so với 22 ca tuần trước). Tích lũy: 383 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 11.0386202356557, Mean+2SD: 8.18885438199983]. Trạng thái: Báo động (Mức 3).
+  + Phường Thạnh Mỹ Tây: 24 ca (tăng 20.0% so với 20 ca tuần trước). Tích lũy: 325 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.6567634306012, Mean+2SD: 14.0037024344425]. Trạng thái: Báo động (Mức 3).
+  + Phường Thới Hòa: 24 ca (giảm 11.1% so với 27 ca tuần trước). Tích lũy: 470 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 15.9550046699689, Mean+2SD: 16.7246451024636]. Trạng thái: Báo động (Mức 3).
+  + Phường Thủ Dầu Một: 7 ca (giảm 12.5% so với 8 ca tuần trước). Tích lũy: 268 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 3.62693005872371, Mean+2SD: 7.7466401061363]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Thủ Đức: 22 ca (giảm 4.3% so với 23 ca tuần trước). Tích lũy: 436 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 14.7301448568257, Mean+2SD: 11.5358966777358]. Trạng thái: Báo động (Mức 3).
+  + Phường Trung Mỹ Tây: 19 ca (không đổi so với 19 ca tuần trước). Tích lũy: 653 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 15.8672920348256, Mean+2SD: 18.6746516952745]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Bình: 13 ca (giảm 31.6% so với 19 ca tuần trước). Tích lũy: 338 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 12.2743238261116, Mean+2SD: 9.46410161513775]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Hiệp: 59 ca (tăng 22.9% so với 48 ca tuần trước). Tích lũy: 1203 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 30.8561114314595, Mean+2SD: 19.8567051239665]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Hòa: 5 ca (giảm 28.6% so với 7 ca tuần trước). Tích lũy: 207 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 4.82755177612788, Mean+2SD: 13.6027022093287]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tân Hưng: 14 ca (tăng 7.7% so với 13 ca tuần trước). Tích lũy: 477 ca. Ngưỡng [Mùa: 6.5, Cusum: 13.2064300513974, Farrington: 21.9179113964771, Mean+2SD: 27.2664991614216]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Hải: 1 ca (giảm 75.0% so với 4 ca tuần trước). Tích lũy: 60 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 4.16920283934218, Mean+2SD: 2.99089023002066]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Khánh: 24 ca (giảm 25.0% so với 32 ca tuần trước). Tích lũy: 683 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 17.7973566429278, Mean+2SD: 18.6995495404093]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Mỹ: 5 ca (tăng 25.0% so với 4 ca tuần trước). Tích lũy: 154 ca. Ngưỡng [Mùa: 2, Cusum: 0.229286892888094, Farrington: 11.80687971109, Mean+2SD: 7.47213595499958]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Phú: 18 ca (giảm 21.7% so với 23 ca tuần trước). Tích lũy: 379 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 15.7239734247141, Mean+2SD: 11.6991802727908]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Phước: 4 ca (tăng 33.3% so với 3 ca tuần trước). Tích lũy: 107 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 4.19672858700199, Mean+2SD: 3.82842712474619]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tân Sơn: 8 ca (giảm 57.9% so với 19 ca tuần trước). Tích lũy: 272 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 10.5837042046504, Mean+2SD: 13.4142711667001]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Sơn Hòa: 6 ca (tăng 500.0% so với 1 ca tuần trước). Tích lũy: 154 ca. Ngưỡng [Mùa: 2, Cusum: 1.2871874032169, Farrington: 5.82658849718548, Mean+2SD: 9.21663783151692]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tân Sơn Nhì: 14 ca (giảm 22.2% so với 18 ca tuần trước). Tích lũy: 410 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.9095982188511, Mean+2SD: 15.3245553203368]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Sơn Nhất: 3 ca (giảm 70.0% so với 10 ca tuần trước). Tích lũy: 141 ca. Ngưỡng [Mùa: 3, Cusum: 4.12395292612615, Farrington: 6.90134636207133, Mean+2SD: 11.9282032302755]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Thuận: 10 ca (giảm 28.6% so với 14 ca tuần trước). Tích lũy: 358 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.1188307588534, Mean+2SD: 13.9817804600413]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Tân Thành: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 43 ca. Ngưỡng [Mùa: 0, Cusum: 4.19479579967126, Farrington: 0, Mean+2SD: 6.69041575982343]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Thới Hiệp: 23 ca (tăng 27.8% so với 18 ca tuần trước). Tích lũy: 570 ca. Ngưỡng [Mùa: 7, Cusum: 0.00649986955501447, Farrington: 10.9847375416137, Mean+2SD: 27.0588633048507]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Tân Tạo: 5 ca (giảm 50.0% so với 10 ca tuần trước). Tích lũy: 462 ca. Ngưỡng [Mùa: 5.5, Cusum: 8.9097033168727, Farrington: 9.58837348032863, Mean+2SD: 23.0610549363711]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Uyên: 18 ca (giảm 5.3% so với 19 ca tuần trước). Tích lũy: 393 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 12.4078904261087, Mean+2SD: 13.4332756630338]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Đông Hiệp: 28 ca (giảm 28.2% so với 39 ca tuần trước). Tích lũy: 684 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 12.0079510647447, Mean+2SD: 15.1888820216977]. Trạng thái: Báo động (Mức 3).
+  + Phường Tân Định: 4 ca (giảm 33.3% so với 6 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 2, Cusum: 9.85577705823983, Farrington: 9.70641843364693, Mean+2SD: 8.43315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tây Nam: 16 ca (giảm 15.8% so với 19 ca tuần trước). Tích lũy: 488 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 4.39133313227586, Mean+2SD: 3.47332005306815]. Trạng thái: Báo động (Mức 3).
+  + Phường Tây Thạnh: 18 ca (tăng 12.5% so với 16 ca tuần trước). Tích lũy: 413 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 7.00588652438885, Mean+2SD: 9.80768096208106]. Trạng thái: Báo động (Mức 3).
+  + Phường Tăng Nhơn Phú: 20 ca (tăng 42.9% so với 14 ca tuần trước). Tích lũy: 389 ca. Ngưỡng [Mùa: 6, Cusum: 1.88255875347732, Farrington: 17.414544472144, Mean+2SD: 16.3365774725667]. Trạng thái: Báo động (Mức 3).
+  + Phường Vĩnh Hội: 4 ca (tăng 33.3% so với 3 ca tuần trước). Tích lũy: 144 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 4.0806613941369, Mean+2SD: 8.77995983919549]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Vĩnh Tân: 17 ca (giảm 46.9% so với 32 ca tuần trước). Tích lũy: 309 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 11.8317768886103, Mean+2SD: 11.6938330115242]. Trạng thái: Báo động (Mức 3).
+  + Phường Vũng Tàu: 12 ca (giảm 14.3% so với 14 ca tuần trước). Tích lũy: 226 ca. Ngưỡng [Mùa: 4, Cusum: 5.30410592293883, Farrington: 4.91773022699974, Mean+2SD: 32.8389509073478]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Vườn Lài: 9 ca (tăng 80.0% so với 5 ca tuần trước). Tích lũy: 152 ca. Ngưỡng [Mùa: 3, Cusum: 11.9120106573713, Farrington: 8.65542361824071, Mean+2SD: 15.8486993241759]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Xuân Hòa: 8 ca (tăng 166.7% so với 3 ca tuần trước). Tích lũy: 97 ca. Ngưỡng [Mùa: 2, Cusum: 5.89816221717481, Farrington: 8.37802028320764, Mean+2SD: 7.24264068711928]. Trạng thái: Cảnh báo (Mức 2).
+  + Phường Xóm Chiếu: 3 ca (giảm 62.5% so với 8 ca tuần trước). Tích lũy: 131 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 8.6931740875068, Mean+2SD: 8]. Trạng thái: Lưu ý (Mức 1).
+  + Phường Đông Hòa: 43 ca (tăng 7.5% so với 40 ca tuần trước). Tích lũy: 1290 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 8.7181408564143, Mean+2SD: 9.69918027279076]. Trạng thái: Báo động (Mức 3).
+  + Phường Đông Hưng Thuận: 26 ca (không đổi so với 26 ca tuần trước). Tích lũy: 713 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 18.4441978205709, Mean+2SD: 16.8938330115242]. Trạng thái: Báo động (Mức 3).
+  + Phường Đức Nhuận: 5 ca (giảm 28.6% so với 7 ca tuần trước). Tích lũy: 167 ca. Ngưỡng [Mùa: 1.5, Cusum: 5.80358122416044, Farrington: 13.6012070611464, Mean+2SD: 14.6567051239665]. Trạng thái: Bình thường (Mức 0).
+  + Xã An Long: 8 ca (tăng 33.3% so với 6 ca tuần trước). Tích lũy: 106 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.84037019239596, Mean+2SD: 5.54728827066554]. Trạng thái: Báo động (Mức 3).
+  + Xã An Nhơn Tây: 16 ca (tăng 6.7% so với 15 ca tuần trước). Tích lũy: 326 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 6.07811318720785, Mean+2SD: 4.7466401061363]. Trạng thái: Báo động (Mức 3).
+  + Xã An Thới Đông: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 30 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 4.58453712502655, Mean+2SD: 5.53589667773576]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bà Điểm: 39 ca (tăng 11.4% so với 35 ca tuần trước). Tích lũy: 904 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 19.4991443647013, Mean+2SD: 21.2249721603218]. Trạng thái: Báo động (Mức 3).
+  + Xã Bàu Bàng: 27 ca (tăng 50.0% so với 18 ca tuần trước). Tích lũy: 342 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 4.63758898444301, Mean+2SD: 5.89878030638384]. Trạng thái: Báo động (Mức 3).
+  + Xã Bàu Lâm: 1 ca (tăng 100.0% so với 0 ca tuần trước). Tích lũy: 62 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 0, Mean+2SD: 2.38885438199983]. Trạng thái: Cảnh báo (Mức 2).
+  + Xã Bình Chánh: 5 ca (giảm 44.4% so với 9 ca tuần trước). Tích lũy: 323 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: 13.3538440342279, Mean+2SD: 15.7186537372342]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Bình Châu: 15 ca (tăng 114.3% so với 7 ca tuần trước). Tích lũy: 123 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.36410346424138, Mean+2SD: 0]. Trạng thái: Báo động (Mức 3).
+  + Xã Bình Giã: 2 ca (giảm 33.3% so với 3 ca tuần trước). Tích lũy: 91 ca. Ngưỡng [Mùa: 1, Cusum: 1.81518687610233, Farrington: 5.68273936916208, Mean+2SD: 7.81536192416212]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Bình Hưng: 14 ca (tăng 55.6% so với 9 ca tuần trước). Tích lũy: 597 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 12.729037067516, Mean+2SD: 11.3777087639997]. Trạng thái: Báo động (Mức 3).
+  + Xã Bình Khánh: 5 ca (tăng 400.0% so với 1 ca tuần trước). Tích lũy: 94 ca. Ngưỡng [Mùa: 1, Cusum: 0.465328922476391, Farrington: 26.845304384149, Mean+2SD: 10.1856996786292]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Bình Lợi: 8 ca (tăng 60.0% so với 5 ca tuần trước). Tích lũy: 192 ca. Ngưỡng [Mùa: 1, Cusum: 0.380304383823999, Farrington: 4.81474568801974, Mean+2SD: 4.80768096208106]. Trạng thái: Báo động (Mức 3).
+  + Xã Bình Mỹ: 14 ca (giảm 22.2% so với 18 ca tuần trước). Tích lũy: 468 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.4455905911183, Mean+2SD: 6.23318042491699]. Trạng thái: Báo động (Mức 3).
+  + Xã Bắc Tân Uyên: 9 ca (tăng 28.6% so với 7 ca tuần trước). Tích lũy: 123 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 6.50902702276163, Mean+2SD: 4.63315017762062]. Trạng thái: Báo động (Mức 3).
+  + Xã Châu Pha: 2 ca (tăng 100.0% so với 0 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.55353605958237, Mean+2SD: 3]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Châu Đức: 3 ca (giảm 25.0% so với 4 ca tuần trước). Tích lũy: 199 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 4.99779749123688, Mean+2SD: 3.68035085019828]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Cần Giờ: 4 ca (giảm 20.0% so với 5 ca tuần trước). Tích lũy: 90 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 5.70078122576396, Mean+2SD: 6.77995983919549]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Củ Chi: 35 ca (không đổi so với 35 ca tuần trước). Tích lũy: 606 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 10.714015281977, Mean+2SD: 9.23318042491699]. Trạng thái: Báo động (Mức 3).
+  + Xã Dầu Tiếng: 10 ca (tăng 150.0% so với 4 ca tuần trước). Tích lũy: 145 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 3.43468760586575, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Hiệp Phước: 15 ca (tăng 25.0% so với 12 ca tuần trước). Tích lũy: 510 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.65106057719688, Mean+2SD: 10.1230945255886]. Trạng thái: Báo động (Mức 3).
+  + Xã Hòa Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 37 ca. Ngưỡng [Mùa: 0, Cusum: 4.36427586398912, Farrington: 0, Mean+2SD: 1.69544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hòa Hội: 5 ca (giảm 44.4% so với 9 ca tuần trước). Tích lũy: 304 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.26100120154308, Mean+2SD: 2.41421356237309]. Trạng thái: Báo động (Mức 3).
+  + Xã Hóc Môn: 11 ca (tăng 37.5% so với 8 ca tuần trước). Tích lũy: 354 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 8.18761205610645, Mean+2SD: 6.486335345031]. Trạng thái: Báo động (Mức 3).
+  + Xã Hưng Long: 5 ca (tăng 150.0% so với 2 ca tuần trước). Tích lũy: 223 ca. Ngưỡng [Mùa: 2, Cusum: 9.16588173051267, Farrington: 8.33937074807307, Mean+2SD: 6.46410161513775]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hồ Tràm: 8 ca (tăng 14.3% so với 7 ca tuần trước). Tích lũy: 231 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.06964539356215, Mean+2SD: 4.43315017762062]. Trạng thái: Báo động (Mức 3).
+  + Xã Kim Long: 5 ca (tăng 150.0% so với 2 ca tuần trước). Tích lũy: 224 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 11.0365667614118, Mean+2SD: 3.87332005306815]. Trạng thái: Cảnh báo (Mức 2).
+  + Xã Long Hoà: 8 ca (giảm 11.1% so với 9 ca tuần trước). Tích lũy: 144 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.51143481111543, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Long Hải: 13 ca (không đổi so với 13 ca tuần trước). Tích lũy: 542 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 3.55520223481189, Mean+2SD: 5.54728827066554]. Trạng thái: Báo động (Mức 3).
+  + Xã Long Sơn: 1 ca (giảm 50.0% so với 2 ca tuần trước). Tích lũy: 17 ca. Ngưỡng [Mùa: 0, Cusum: 0.169322458174301, Farrington: 3.13343890612589, Mean+2SD: 4.46410161513775]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Long Điền: 3 ca (không đổi so với 3 ca tuần trước). Tích lũy: 139 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.72922444879321, Mean+2SD: 5.23318042491699]. Trạng thái: Cảnh báo (Mức 2).
+  + Xã Minh Thạnh: 1 ca (giảm 50.0% so với 2 ca tuần trước). Tích lũy: 216 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.68480109835402, Mean+2SD: 0]. Trạng thái: Cảnh báo (Mức 2).
+  + Xã Nghĩa Thành: 5 ca (không đổi so với 5 ca tuần trước). Tích lũy: 118 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.55353605958237, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Ngãi Giao: 10 ca (tăng 66.7% so với 6 ca tuần trước). Tích lũy: 482 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 5.10878399031145, Mean+2SD: 3.44948974278318]. Trạng thái: Báo động (Mức 3).
+  + Xã Nhuận Đức: 10 ca (tăng 25.0% so với 8 ca tuần trước). Tích lũy: 310 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 9.59857961645517, Mean+2SD: 3]. Trạng thái: Báo động (Mức 3).
+  + Xã Nhà Bè: 40 ca (tăng 5.3% so với 38 ca tuần trước). Tích lũy: 867 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: 16.5430387139094, Mean+2SD: 16.0991524815011]. Trạng thái: Báo động (Mức 3).
+  + Xã Phú Giáo: 11 ca (tăng 266.7% so với 3 ca tuần trước). Tích lũy: 170 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 5.41122161809381, Mean+2SD: 11.2702256149271]. Trạng thái: Cảnh báo (Mức 2).
+  + Xã Phú Hòa Đông: 26 ca (tăng 44.4% so với 18 ca tuần trước). Tích lũy: 670 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 12.371186545659, Mean+2SD: 11.4807406984079]. Trạng thái: Báo động (Mức 3).
+  + Xã Phước Hoà: 15 ca (tăng 7.1% so với 14 ca tuần trước). Tích lũy: 330 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 7.39706961579242, Mean+2SD: 9.78232998312527]. Trạng thái: Báo động (Mức 3).
+  + Xã Phước Hải: 10 ca (tăng 42.9% so với 7 ca tuần trước). Tích lũy: 213 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.77169334905564, Mean+2SD: 2.18885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Phước Thành: 10 ca (tăng 42.9% so với 7 ca tuần trước). Tích lũy: 171 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.85216065757297, Mean+2SD: 3.80768096208106]. Trạng thái: Báo động (Mức 3).
+  + Xã Thanh An: 6 ca (giảm 25.0% so với 8 ca tuần trước). Tích lũy: 99 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.88007507342293, Mean+2SD: 2.41421356237309]. Trạng thái: Báo động (Mức 3).
+  + Xã Thái Mỹ: 24 ca (tăng 20.0% so với 20 ca tuần trước). Tích lũy: 500 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: 18.4982235437703, Mean+2SD: 9.74977477020464]. Trạng thái: Báo động (Mức 3).
+  + Xã Thường Tân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 65 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 0, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
   + Xã Thạnh An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 1 ca. Ngưỡng [Mùa: 0, Cusum: 1.75511696344208, Farrington: 0, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Xã Trừ Văn Thố: 4 ca (giảm 50.0% so với 8 ca tuần trước). Tích lũy: 175 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 6.16977953891819, Mean+2SD: 3.28328157299975]. Trạng thái: Cảnh báo (Mức 2).
-  + Xã Tân An Hội: 18 ca (tăng 50.0% so với 12 ca tuần trước). Tích lũy: 324 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 6.72238438034429, Mean+2SD: 6.16227766016838]. Trạng thái: Báo động (Mức 3).
-  + Xã Tân Nhựt: 12 ca (giảm 42.9% so với 21 ca tuần trước). Tích lũy: 454 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 10.2411957235216, Mean+2SD: 7.77770876399966]. Trạng thái: Báo động (Mức 3).
-  + Xã Tân Vĩnh Lộc: 24 ca (giảm 22.6% so với 31 ca tuần trước). Tích lũy: 831 ca. Ngưỡng [Mùa: 8, Cusum: 0, Farrington: 28.7622093717879, Mean+2SD: 34.591260281974]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Vĩnh Lộc: 19 ca (giảm 13.6% so với 22 ca tuần trước). Tích lũy: 639 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 21.8830350936948, Mean+2SD: 22.5892805845595]. Trạng thái: Lưu ý (Mức 1).
-  + Xã Xuyên Mộc: 4 ca (tăng 100.0% so với 2 ca tuần trước). Tích lũy: 82 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.23659965280273, Mean+2SD: 1.49544511501033]. Trạng thái: Báo động (Mức 3).
-  + Xã Xuân Sơn: 9 ca (tăng 50.0% so với 6 ca tuần trước). Tích lũy: 117 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 6.35865616483443, Mean+2SD: 6.13589667773576]. Trạng thái: Báo động (Mức 3).
-  + Xã Xuân Thới Sơn: 12 ca (tăng 9.1% so với 11 ca tuần trước). Tích lũy: 487 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 8.41481044721656, Mean+2SD: 8]. Trạng thái: Báo động (Mức 3).
-  + Xã Đông Thạnh: 37 ca (tăng 85.0% so với 20 ca tuần trước). Tích lũy: 661 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 10.1109823410571, Mean+2SD: 17.6938330115242]. Trạng thái: Báo động (Mức 3).
-  + Xã Đất Đỏ: 8 ca (giảm 11.1% so với 9 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.40650725812246, Mean+2SD: 0]. Trạng thái: Báo động (Mức 3).
-  + Đặc khu Côn Đảo: 4 ca (giảm 42.9% so với 7 ca tuần trước). Tích lũy: 146 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.43940860754101, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Trừ Văn Thố: 6 ca (tăng 50.0% so với 4 ca tuần trước). Tích lũy: 181 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 3.6105656958256, Mean+2SD: 2.38885438199983]. Trạng thái: Báo động (Mức 3).
+  + Xã Tân An Hội: 14 ca (giảm 30.0% so với 20 ca tuần trước). Tích lũy: 340 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: 7.16946830627134, Mean+2SD: 9.36194411635517]. Trạng thái: Báo động (Mức 3).
+  + Xã Tân Nhựt: 12 ca (giảm 7.7% so với 13 ca tuần trước). Tích lũy: 467 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: 7.48452214931277, Mean+2SD: 9.54728827066554]. Trạng thái: Báo động (Mức 3).
+  + Xã Tân Vĩnh Lộc: 25 ca (tăng 4.2% so với 24 ca tuần trước). Tích lũy: 856 ca. Ngưỡng [Mùa: 8, Cusum: 0, Farrington: 28.8799042752822, Mean+2SD: 31.1891530826622]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Vĩnh Lộc: 24 ca (tăng 20.0% so với 20 ca tuần trước). Tích lũy: 664 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 20.7373424043259, Mean+2SD: 19.2540147089177]. Trạng thái: Báo động (Mức 3).
+  + Xã Xuyên Mộc: 2 ca (giảm 50.0% so với 4 ca tuần trước). Tích lũy: 84 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.9793937783311, Mean+2SD: 1.09442719099992]. Trạng thái: Báo động (Mức 3).
+  + Xã Xuân Sơn: 1 ca (giảm 88.9% so với 9 ca tuần trước). Tích lũy: 118 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 5.76401670795392, Mean+2SD: 3.28328157299975]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Xuân Thới Sơn: 12 ca (không đổi so với 12 ca tuần trước). Tích lũy: 500 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: 4.96332528342342, Mean+2SD: 6.16227766016838]. Trạng thái: Báo động (Mức 3).
+  + Xã Đông Thạnh: 14 ca (giảm 62.2% so với 37 ca tuần trước). Tích lũy: 675 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: 15.2622626652103, Mean+2SD: 16.0717933554715]. Trạng thái: Lưu ý (Mức 1).
+  + Xã Đất Đỏ: 4 ca (giảm 50.0% so với 8 ca tuần trước). Tích lũy: 163 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 2.40650725812246, Mean+2SD: 1]. Trạng thái: Báo động (Mức 3).
+  + Đặc khu Côn Đảo: 1 ca (giảm 75.0% so với 4 ca tuần trước). Tích lũy: 147 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: 1.6118901588563, Mean+2SD: 0]. Trạng thái: Cảnh báo (Mức 2).
 
 --- DỮ LIỆU BỆNH TAY CHÂN MIỆNG ---
-  + Toàn Thành phố: 0 ca (giảm 100.0% so với 1163 ca tuần trước). Tích lũy: 51702 ca. Ngưỡng [Mùa: 434.5, Cusum: 0, Farrington: NA, Mean+2SD: 1065.51377798013]. Trạng thái: Bình thường (Mức 0).
+  + Toàn Thành phố: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 51702 ca. Ngưỡng [Mùa: 434.5, Cusum: 0, Farrington: NA, Mean+2SD: 683.365001306628]. Trạng thái: Bình thường (Mức 0).
   + Đánh giá nguy cơ PISA (Toàn Thành phố):
     - Mức độ lây truyền: Đang ở mức Rất thấp (Số ca: 0. Các ngưỡng: Mùa 434.5, Vừa 1904.39256257606, Cao 2594.55043066133, Rất cao 2958.11573617053).
-    - Mức độ nặng: Đang ở mức Cao (Số ca nội trú: 182. Các ngưỡng: Thấp 117.6, Vừa 181.265532276107, Cao 308.59659682832).
+    - Mức độ nặng: Đang ở mức Cao (Số ca nội trú: 173. Các ngưỡng: Thấp 101.6, Vừa 164.140386951153, Cao 289.22116085346).
 CHI TIẾT CÁC PHƯỜNG/XÃ:
-  + Phường An Hội Tây: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 385 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.69041575982343]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Hội Đông: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 378 ca. Ngưỡng [Mùa: 2.5, Cusum: 0, Farrington: NA, Mean+2SD: 7.49871773792359]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Khánh: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 10.4142711667001]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Lạc: 0 ca (giảm 100.0% so với 19 ca tuần trước). Tích lũy: 863 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 27.2493243106139]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Nhơn: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 271 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.77995983919549]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Phú: 0 ca (giảm 100.0% so với 16 ca tuần trước). Tích lũy: 928 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 15.3713920350152]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Phú Đông: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 472 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 7.49871773792359]. Trạng thái: Bình thường (Mức 0).
-  + Phường An Đông: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 2, Cusum: 6.16637432374962, Farrington: NA, Mean+2SD: 7.41663783151692]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bà Rịa: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 174 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 12.0445751624941]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bàn Cờ: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 130 ca. Ngưỡng [Mùa: 2, Cusum: 9.7475139146036, Farrington: NA, Mean+2SD: 4.44948974278318]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Cơ: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 168 ca. Ngưỡng [Mùa: 0.5, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Dương: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.77770876399966]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Hòa: 0 ca (giảm 100.0% so với 12 ca tuần trước). Tích lũy: 549 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 15.2540147089177]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Hưng Hòa: 0 ca (giảm 100.0% so với 27 ca tuần trước). Tích lũy: 962 ca. Ngưỡng [Mùa: 8, Cusum: 0, Farrington: NA, Mean+2SD: 29.2997354478839]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Lợi Trung: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 273 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.61996015920445]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Phú: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 314 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 12.0710678118655]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Quới: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 91 ca. Ngưỡng [Mùa: 1, Cusum: 7.76318470951911, Farrington: NA, Mean+2SD: 5.63315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Thạnh: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 339 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.64707681233427]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Thới: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 162 ca. Ngưỡng [Mùa: 2, Cusum: 4.34665619470739, Farrington: NA, Mean+2SD: 10.164414002969]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Tiên: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 189 ca. Ngưỡng [Mùa: 3, Cusum: 9.91269812578638, Farrington: NA, Mean+2SD: 8.9466401061363]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Trưng: 0 ca (giảm 100.0% so với 15 ca tuần trước). Tích lũy: 532 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.64707681233427]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Trị Đông: 0 ca (giảm 100.0% so với 31 ca tuần trước). Tích lũy: 841 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 28.5499287747842]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Tân: 0 ca (giảm 100.0% so với 17 ca tuần trước). Tích lũy: 695 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 14.4086915465771]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Tây: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.61536192416212]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bình Đông: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 619 ca. Ngưỡng [Mùa: 5.5, Cusum: 0, Farrington: NA, Mean+2SD: 16.2736184954957]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bảy Hiền: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 403 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 11.3230945255886]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bến Cát: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 317 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.16227766016838]. Trạng thái: Bình thường (Mức 0).
-  + Phường Bến Thành: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 1, Cusum: 2.73995105764896, Farrington: NA, Mean+2SD: 7.09901951359278]. Trạng thái: Bình thường (Mức 0).
-  + Phường Chánh Hiệp: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 148 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.63315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Chánh Hưng: 0 ca (giảm 100.0% so với 21 ca tuần trước). Tích lũy: 770 ca. Ngưỡng [Mùa: 9, Cusum: 0, Farrington: NA, Mean+2SD: 16.3329587896765]. Trạng thái: Bình thường (Mức 0).
-  + Phường Chánh Phú Hòa: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 223 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Phường Chợ Lớn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 160 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 7.64707681233427]. Trạng thái: Bình thường (Mức 0).
-  + Phường Chợ Quán: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 1, Cusum: 6.93466248312041, Farrington: NA, Mean+2SD: 8.09901951359278]. Trạng thái: Bình thường (Mức 0).
-  + Phường Cát Lái: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 304 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.68035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Phường Cầu Kiệu: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 137 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.40768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Phường Cầu Ông Lãnh: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 160 ca. Ngưỡng [Mùa: 2, Cusum: 3.20380896131338, Farrington: NA, Mean+2SD: 9.34977477020464]. Trạng thái: Bình thường (Mức 0).
-  + Phường Diên Hồng: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.77770876399966]. Trạng thái: Bình thường (Mức 0).
-  + Phường Dĩ An: 0 ca (giảm 100.0% so với 25 ca tuần trước). Tích lũy: 1052 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 23.0659175793531]. Trạng thái: Bình thường (Mức 0).
-  + Phường Gia Định: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 349 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 10.1230945255886]. Trạng thái: Bình thường (Mức 0).
-  + Phường Gò Vấp: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 342 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.43315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Hiệp Bình: 0 ca (giảm 100.0% so với 21 ca tuần trước). Tích lũy: 712 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 23.2996453856117]. Trạng thái: Bình thường (Mức 0).
-  + Phường Hòa Bình: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 122 ca. Ngưỡng [Mùa: 2, Cusum: 7.8479037530542, Farrington: NA, Mean+2SD: 4]. Trạng thái: Bình thường (Mức 0).
-  + Phường Hòa Hưng: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 238 ca. Ngưỡng [Mùa: 2, Cusum: 0.265299050729784, Farrington: NA, Mean+2SD: 8.69041575982343]. Trạng thái: Bình thường (Mức 0).
-  + Phường Hòa Lợi: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 224 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4]. Trạng thái: Bình thường (Mức 0).
-  + Phường Hạnh Thông: 0 ca (giảm 100.0% so với 13 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 7.74728827066554]. Trạng thái: Bình thường (Mức 0).
-  + Phường Khánh Hội: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 266 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 5.76647939483827]. Trạng thái: Bình thường (Mức 0).
-  + Phường Linh Xuân: 0 ca (giảm 100.0% so với 12 ca tuần trước). Tích lũy: 403 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: NA, Mean+2SD: 11.0043457732885]. Trạng thái: Bình thường (Mức 0).
-  + Phường Long Bình: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 459 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.68035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Phường Long Hương: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 153 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 4.486335345031]. Trạng thái: Bình thường (Mức 0).
-  + Phường Long Nguyên: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 149 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.18885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Phường Long Phước: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 119 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.80768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Phường Long Trường: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 386 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.68035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Phường Lái Thiêu: 0 ca (giảm 100.0% so với 20 ca tuần trước). Tích lũy: 601 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 17.4096736459909]. Trạng thái: Bình thường (Mức 0).
-  + Phường Minh Phụng: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 2.5, Cusum: 0, Farrington: NA, Mean+2SD: 8.04707681233427]. Trạng thái: Bình thường (Mức 0).
-  + Phường Nhiêu Lộc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 218 ca. Ngưỡng [Mùa: 3, Cusum: 5.38316151536374, Farrington: NA, Mean+2SD: 14.2498447189992]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú An: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 145 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.80768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Lâm: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 314 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.54728827066554]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Lợi: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 350 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.63315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Mỹ: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 260 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 6.086335345031]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Nhuận: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 148 ca. Ngưỡng [Mùa: 1, Cusum: 0.393324831652146, Farrington: NA, Mean+2SD: 4.08328157299975]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Thuận: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 411 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 9.00370243444252]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Thạnh: 0 ca (giảm 100.0% so với 11 ca tuần trước). Tích lũy: 348 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 12.9630681604756]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Thọ: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 136 ca. Ngưỡng [Mùa: 1, Cusum: 1.65618190418801, Farrington: NA, Mean+2SD: 7.47213595499958]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Thọ Hòa: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 455 ca. Ngưỡng [Mùa: 5, Cusum: 0.36648671956492, Farrington: NA, Mean+2SD: 14.2230428862432]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phú Định: 0 ca (giảm 100.0% so với 14 ca tuần trước). Tích lũy: 582 ca. Ngưỡng [Mùa: 6.5, Cusum: 0, Farrington: NA, Mean+2SD: 17.155699854483]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phước Long: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.20434577328853]. Trạng thái: Bình thường (Mức 0).
-  + Phường Phước Thắng: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 241 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.53295878967653]. Trạng thái: Bình thường (Mức 0).
-  + Phường Rạch Dừa: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 191 ca. Ngưỡng [Mùa: 2, Cusum: 3.94409708427297, Farrington: NA, Mean+2SD: 9.09915248150105]. Trạng thái: Bình thường (Mức 0).
-  + Phường Sài Gòn: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 81 ca. Ngưỡng [Mùa: 0, Cusum: 0.480548632206862, Farrington: NA, Mean+2SD: 4.7466401061363]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tam Bình: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 469 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 10.0037024344425]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tam Long: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 213 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.40768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tam Thắng: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 193 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.74728827066554]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thuận An: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 271 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.43315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thuận Giao: 0 ca (giảm 100.0% so với 17 ca tuần trước). Tích lũy: 665 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 20.9404512298541]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thông Tây Hội: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 383 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.76070170039655]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thới An: 0 ca (giảm 100.0% so với 13 ca tuần trước). Tích lũy: 575 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 18.9983605455815]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thạnh Mỹ Tây: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 593 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.47213595499958]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thới Hòa: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 7.69918027279076]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thủ Dầu Một: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 313 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.74977477020464]. Trạng thái: Bình thường (Mức 0).
-  + Phường Thủ Đức: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 264 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.63315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Trung Mỹ Tây: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 578 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.74977477020464]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Bình: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 338 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.8309518948453]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Hiệp: 0 ca (giảm 100.0% so với 20 ca tuần trước). Tích lũy: 510 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 10.428964600959]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Hòa: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 208 ca. Ngưỡng [Mùa: 2, Cusum: 0.0158841090189084, Farrington: NA, Mean+2SD: 7.54728827066554]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Hưng: 0 ca (giảm 100.0% so với 23 ca tuần trước). Tích lũy: 754 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 11.5665631459995]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Hải: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 4.486335345031]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Khánh: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 355 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 11.4807406984079]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Mỹ: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 396 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 11.7246451024636]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Phú: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 363 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.16194411635517]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Phước: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 53 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Sơn: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 290 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 9]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Sơn Hòa: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 227 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.43315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Sơn Nhì: 0 ca (giảm 100.0% so với 11 ca tuần trước). Tích lũy: 511 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.69918027279076]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Sơn Nhất: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 231 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.43315017762062]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Thuận: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 494 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 16.0445751624941]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Thành: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 90 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Thới Hiệp: 0 ca (giảm 100.0% so với 17 ca tuần trước). Tích lũy: 721 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 14.2994505328619]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Tạo: 0 ca (giảm 100.0% so với 18 ca tuần trước). Tích lũy: 615 ca. Ngưỡng [Mùa: 5.5, Cusum: 0, Farrington: NA, Mean+2SD: 23.4066651858433]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Uyên: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 238 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.40768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Đông Hiệp: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 456 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 11.7823299831253]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tân Định: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 87 ca. Ngưỡng [Mùa: 1, Cusum: 7.17422807314126, Farrington: NA, Mean+2SD: 6.13589667773576]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tây Nam: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 182 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tây Thạnh: 0 ca (giảm 100.0% so với 10 ca tuần trước). Tích lũy: 296 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.46410161513775]. Trạng thái: Bình thường (Mức 0).
-  + Phường Tăng Nhơn Phú: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 329 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 13.6746516952745]. Trạng thái: Bình thường (Mức 0).
-  + Phường Vĩnh Hội: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 233 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.03318042491699]. Trạng thái: Bình thường (Mức 0).
-  + Phường Vĩnh Tân: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 120 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
-  + Phường Vũng Tàu: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 237 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 10.4932802122726]. Trạng thái: Bình thường (Mức 0).
-  + Phường Vườn Lài: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 167 ca. Ngưỡng [Mùa: 3, Cusum: 12.3263924532357, Farrington: NA, Mean+2SD: 15.5365291557105]. Trạng thái: Bình thường (Mức 0).
-  + Phường Xuân Hòa: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 97 ca. Ngưỡng [Mùa: 1, Cusum: 2.49755323986517, Farrington: NA, Mean+2SD: 6.61996015920445]. Trạng thái: Bình thường (Mức 0).
-  + Phường Xóm Chiếu: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 166 ca. Ngưỡng [Mùa: 1, Cusum: 7.53788960420967, Farrington: NA, Mean+2SD: 7.41663783151692]. Trạng thái: Bình thường (Mức 0).
-  + Phường Đông Hòa: 0 ca (giảm 100.0% so với 11 ca tuần trước). Tích lũy: 578 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.74977477020464]. Trạng thái: Bình thường (Mức 0).
-  + Phường Đông Hưng Thuận: 0 ca (giảm 100.0% so với 11 ca tuần trước). Tích lũy: 745 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 11.7823299831253]. Trạng thái: Bình thường (Mức 0).
-  + Phường Đức Nhuận: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 166 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.7466401061363]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Hội Tây: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 385 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 3.99089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Hội Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 378 ca. Ngưỡng [Mùa: 2.5, Cusum: 0, Farrington: NA, Mean+2SD: 7.41996015920445]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Khánh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.40768096208106]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Lạc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 863 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 20.6963409191515]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Nhơn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 271 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.486335345031]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Phú: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 928 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.36194411635517]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Phú Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 472 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.92712842531054]. Trạng thái: Bình thường (Mức 0).
+  + Phường An Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.74165738677394]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bà Rịa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 174 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 6.54728827066554]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bàn Cờ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 130 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.00370243444252]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Cơ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 168 ca. Ngưỡng [Mùa: 0.5, Cusum: 0, Farrington: NA, Mean+2SD: 4.63315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Dương: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.77770876399966]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 549 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 13.8380092438916]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Hưng Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 962 ca. Ngưỡng [Mùa: 8, Cusum: 0, Farrington: NA, Mean+2SD: 17.2736184954957]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Lợi Trung: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 273 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.40768096208106]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Phú: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 314 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 7.37770876399966]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Quới: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 91 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Thạnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 339 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.09901951359278]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Thới: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 162 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 8.41996015920445]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Tiên: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 189 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 3.87332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Trưng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 532 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 7.53589667773576]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Trị Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 841 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 17.5365291557105]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Tân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 695 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 7.43315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Tây: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.486335345031]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bình Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 619 ca. Ngưỡng [Mùa: 5.5, Cusum: 0, Farrington: NA, Mean+2SD: 5.99089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bảy Hiền: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 403 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 4.80768096208106]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bến Cát: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 317 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.37770876399966]. Trạng thái: Bình thường (Mức 0).
+  + Phường Bến Thành: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 89 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.63315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Phường Chánh Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 148 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Chánh Hưng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 770 ca. Ngưỡng [Mùa: 9, Cusum: 0, Farrington: NA, Mean+2SD: 13.7497747702046]. Trạng thái: Bình thường (Mức 0).
+  + Phường Chánh Phú Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 223 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Phường Chợ Lớn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 160 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.18885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Chợ Quán: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Cát Lái: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 304 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Cầu Kiệu: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 137 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.68035085019828]. Trạng thái: Bình thường (Mức 0).
+  + Phường Cầu Ông Lãnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 160 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.39089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Diên Hồng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 185 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.03318042491699]. Trạng thái: Bình thường (Mức 0).
+  + Phường Dĩ An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 1052 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 22.2461890511773]. Trạng thái: Bình thường (Mức 0).
+  + Phường Gia Định: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 349 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.41996015920445]. Trạng thái: Bình thường (Mức 0).
+  + Phường Gò Vấp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 342 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.39089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hiệp Bình: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 712 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 21.0088206689632]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hòa Bình: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 122 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hòa Hưng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 238 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.76647939483827]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hòa Lợi: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 224 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 7.1665631459995]. Trạng thái: Bình thường (Mức 0).
+  + Phường Hạnh Thông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.39089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Khánh Hội: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 266 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.89878030638384]. Trạng thái: Bình thường (Mức 0).
+  + Phường Linh Xuân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 403 ca. Ngưỡng [Mùa: 3.5, Cusum: 0, Farrington: NA, Mean+2SD: 7.54728827066554]. Trạng thái: Bình thường (Mức 0).
+  + Phường Long Bình: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 459 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.7466401061363]. Trạng thái: Bình thường (Mức 0).
+  + Phường Long Hương: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 153 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 4.37770876399966]. Trạng thái: Bình thường (Mức 0).
+  + Phường Long Nguyên: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 149 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Phường Long Phước: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 119 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.7466401061363]. Trạng thái: Bình thường (Mức 0).
+  + Phường Long Trường: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 386 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.68035085019828]. Trạng thái: Bình thường (Mức 0).
+  + Phường Lái Thiêu: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 601 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 13.4833147735479]. Trạng thái: Bình thường (Mức 0).
+  + Phường Minh Phụng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 2.5, Cusum: 0, Farrington: NA, Mean+2SD: 5.74165738677394]. Trạng thái: Bình thường (Mức 0).
+  + Phường Nhiêu Lộc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 218 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 4.39089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 145 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.41421356237309]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Lâm: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 314 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.69041575982343]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Lợi: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 350 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.53589667773576]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Mỹ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 260 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 9.17267069006199]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Nhuận: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 148 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.99089023002066]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Thuận: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 411 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.04707681233427]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Thạnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 348 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 6.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Thọ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 136 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.41421356237309]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Thọ Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 455 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 9.49918027279076]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phú Định: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 582 ca. Ngưỡng [Mùa: 6.5, Cusum: 0, Farrington: NA, Mean+2SD: 13.1874877690685]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phước Long: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 8.37687164221791]. Trạng thái: Bình thường (Mức 0).
+  + Phường Phước Thắng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 241 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.57493455452533]. Trạng thái: Bình thường (Mức 0).
+  + Phường Rạch Dừa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 191 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 9.36194411635517]. Trạng thái: Bình thường (Mức 0).
+  + Phường Sài Gòn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 81 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tam Bình: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 469 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 6.74165738677394]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tam Long: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 213 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.54728827066554]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tam Thắng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 193 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.87332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thuận An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 271 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.40768096208106]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thuận Giao: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 665 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 17.8782977438973]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thông Tây Hội: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 383 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.47332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thới An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 575 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.486335345031]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thạnh Mỹ Tây: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 593 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 3]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thới Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 356 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.47213595499958]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thủ Dầu Một: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 313 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 9.58748776906852]. Trạng thái: Bình thường (Mức 0).
+  + Phường Thủ Đức: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 264 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.63315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Phường Trung Mỹ Tây: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 578 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 7.41996015920445]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Bình: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 338 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 510 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.41421356237309]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 208 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Hưng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 754 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 11.6142711667001]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Hải: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 133 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Khánh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 355 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 7.36070170039655]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Mỹ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 396 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Phú: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 363 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 3.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Phước: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 53 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Sơn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 290 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.69041575982343]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Sơn Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 227 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.16227766016838]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Sơn Nhì: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 511 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 11.2941536246685]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Sơn Nhất: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 231 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 2.69544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Thuận: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 494 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 13.8740078740118]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Thành: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 90 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Thới Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 721 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 9.20434577328853]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Tạo: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 615 ca. Ngưỡng [Mùa: 5.5, Cusum: 0, Farrington: NA, Mean+2SD: 22.5231850475024]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Uyên: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 238 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Đông Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 456 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 12.3365774725667]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tân Định: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 87 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 6.04707681233427]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tây Nam: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 182 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tây Thạnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 296 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.68035085019828]. Trạng thái: Bình thường (Mức 0).
+  + Phường Tăng Nhơn Phú: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 329 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 8.76070170039655]. Trạng thái: Bình thường (Mức 0).
+  + Phường Vĩnh Hội: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 233 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 4.68035085019828]. Trạng thái: Bình thường (Mức 0).
+  + Phường Vĩnh Tân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 120 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Vũng Tàu: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 237 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 12.4945765413311]. Trạng thái: Bình thường (Mức 0).
+  + Phường Vườn Lài: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 167 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.23318042491699]. Trạng thái: Bình thường (Mức 0).
+  + Phường Xuân Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 97 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Phường Xóm Chiếu: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 166 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.44948974278318]. Trạng thái: Bình thường (Mức 0).
+  + Phường Đông Hòa: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 578 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.23318042491699]. Trạng thái: Bình thường (Mức 0).
+  + Phường Đông Hưng Thuận: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 745 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 9.47722557505166]. Trạng thái: Bình thường (Mức 0).
+  + Phường Đức Nhuận: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 166 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3]. Trạng thái: Bình thường (Mức 0).
   + Xã An Long: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 41 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Xã An Nhơn Tây: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 199 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 8.1665631459995]. Trạng thái: Bình thường (Mức 0).
-  + Xã An Thới Đông: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 82 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.47332005306815]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bà Điểm: 0 ca (giảm 100.0% so với 14 ca tuần trước). Tích lũy: 673 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 17.9390334845093]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bàu Bàng: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.47332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Xã An Nhơn Tây: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 199 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.43315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Xã An Thới Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 82 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.44948974278318]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bà Điểm: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 673 ca. Ngưỡng [Mùa: 6, Cusum: 0, Farrington: NA, Mean+2SD: 10.3421708935184]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bàu Bàng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
   + Xã Bàu Lâm: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 70 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Chánh: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 381 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 22.0073154415949]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Châu: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 65 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Giã: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.40768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Hưng: 0 ca (giảm 100.0% so với 24 ca tuần trước). Tích lũy: 890 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 24.6973986483517]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Khánh: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 250 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.28328157299975]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Lợi: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 252 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 12.1246451024636]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bình Mỹ: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 280 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.88035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Xã Bắc Tân Uyên: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 98 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.69544511501033]. Trạng thái: Bình thường (Mức 0).
-  + Xã Châu Pha: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 144 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.18885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Châu Đức: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 63 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.82842712474619]. Trạng thái: Bình thường (Mức 0).
-  + Xã Cần Giờ: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 212 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 19.3189531303052]. Trạng thái: Bình thường (Mức 0).
-  + Xã Củ Chi: 0 ca (giảm 100.0% so với 15 ca tuần trước). Tích lũy: 567 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 12.2702256149271]. Trạng thái: Bình thường (Mức 0).
-  + Xã Dầu Tiếng: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 41 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hiệp Phước: 0 ca (giảm 100.0% so với 17 ca tuần trước). Tích lũy: 475 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.80768096208106]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hòa Hiệp: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 46 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 5.54728827066554]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hòa Hội: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 6.13589667773576]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hóc Môn: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 257 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 7.00434577328853]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hưng Long: 0 ca (giảm 100.0% so với 18 ca tuần trước). Tích lũy: 306 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 10.1856996786292]. Trạng thái: Bình thường (Mức 0).
-  + Xã Hồ Tràm: 0 ca (giảm 100.0% so với 4 ca tuần trước). Tích lũy: 229 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 8.8309518948453]. Trạng thái: Bình thường (Mức 0).
-  + Xã Kim Long: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Long Hoà: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 50 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Xã Long Hải: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 265 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.88035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Xã Long Sơn: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 42 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Long Điền: 0 ca (giảm 100.0% so với 8 ca tuần trước). Tích lũy: 249 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.88035085019828]. Trạng thái: Bình thường (Mức 0).
-  + Xã Minh Thạnh: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 32 ca. Ngưỡng [Mùa: 0, Cusum: 2.65294503473928, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Xã Nghĩa Thành: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Ngãi Giao: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 177 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.77770876399966]. Trạng thái: Bình thường (Mức 0).
-  + Xã Nhuận Đức: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 155 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 6.77995983919549]. Trạng thái: Bình thường (Mức 0).
-  + Xã Nhà Bè: 0 ca (giảm 100.0% so với 13 ca tuần trước). Tích lũy: 1000 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 14.7497747702046]. Trạng thái: Bình thường (Mức 0).
-  + Xã Phú Giáo: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 75 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Phú Hòa Đông: 0 ca (giảm 100.0% so với 6 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 9.74977477020464]. Trạng thái: Bình thường (Mức 0).
-  + Xã Phước Hoà: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 42 ca. Ngưỡng [Mùa: 0, Cusum: 1.37108514925409, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
-  + Xã Phước Hải: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 4.486335345031]. Trạng thái: Bình thường (Mức 0).
-  + Xã Phước Thành: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 24 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Thanh An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 46 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
-  + Xã Thái Mỹ: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.7466401061363]. Trạng thái: Bình thường (Mức 0).
-  + Xã Thường Tân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 68 ca. Ngưỡng [Mùa: 1, Cusum: 5.34311710218897, Farrington: NA, Mean+2SD: 2.38885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Thạnh An: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 4 ca. Ngưỡng [Mùa: 0, Cusum: 1.75640009909507, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Xã Trừ Văn Thố: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 56 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.18885438199983]. Trạng thái: Bình thường (Mức 0).
-  + Xã Tân An Hội: 0 ca (giảm 100.0% so với 7 ca tuần trước). Tích lũy: 209 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.28328157299975]. Trạng thái: Bình thường (Mức 0).
-  + Xã Tân Nhựt: 0 ca (giảm 100.0% so với 11 ca tuần trước). Tích lũy: 697 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 22.8598804776134]. Trạng thái: Bình thường (Mức 0).
-  + Xã Tân Vĩnh Lộc: 0 ca (giảm 100.0% so với 5 ca tuần trước). Tích lũy: 588 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 23.0593404968054]. Trạng thái: Bình thường (Mức 0).
-  + Xã Vĩnh Lộc: 0 ca (giảm 100.0% so với 9 ca tuần trước). Tích lũy: 636 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 21.3219806739988]. Trạng thái: Bình thường (Mức 0).
-  + Xã Xuyên Mộc: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 93 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.82842712474619]. Trạng thái: Bình thường (Mức 0).
-  + Xã Xuân Sơn: 0 ca (giảm 100.0% so với 1 ca tuần trước). Tích lũy: 73 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 5.47213595499958]. Trạng thái: Bình thường (Mức 0).
-  + Xã Xuân Thới Sơn: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 300 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 10.9282032302755]. Trạng thái: Bình thường (Mức 0).
-  + Xã Đông Thạnh: 0 ca (giảm 100.0% so với 14 ca tuần trước). Tích lũy: 610 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 11.6568542494924]. Trạng thái: Bình thường (Mức 0).
-  + Xã Đất Đỏ: 0 ca (giảm 100.0% so với 3 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
-  + Đặc khu Côn Đảo: 0 ca (giảm 100.0% so với 2 ca tuần trước). Tích lũy: 109 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.28328157299975]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Chánh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 381 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 13.3365774725667]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Châu: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 65 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Giã: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Hưng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 890 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 9.43315017762062]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Khánh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 250 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 1.69544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Lợi: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 252 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 6.97493455452533]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bình Mỹ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 280 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 3.18885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Xã Bắc Tân Uyên: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 98 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.38885438199983]. Trạng thái: Bình thường (Mức 0).
+  + Xã Châu Pha: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 144 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Châu Đức: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 63 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Cần Giờ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 212 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 8.78569967862919]. Trạng thái: Bình thường (Mức 0).
+  + Xã Củ Chi: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 567 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 11.6746516952745]. Trạng thái: Bình thường (Mức 0).
+  + Xã Dầu Tiếng: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 41 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hiệp Phước: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 475 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 6.44948974278318]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hòa Hiệp: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 46 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 2.47332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hòa Hội: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 4.486335345031]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hóc Môn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 257 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.486335345031]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hưng Long: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 306 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 10.973126696681]. Trạng thái: Bình thường (Mức 0).
+  + Xã Hồ Tràm: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 229 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.08328157299975]. Trạng thái: Bình thường (Mức 0).
+  + Xã Kim Long: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 102 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3]. Trạng thái: Bình thường (Mức 0).
+  + Xã Long Hoà: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 50 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Long Hải: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 265 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 6.23318042491699]. Trạng thái: Bình thường (Mức 0).
+  + Xã Long Sơn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 42 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Xã Long Điền: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 249 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 4.46410161513775]. Trạng thái: Bình thường (Mức 0).
+  + Xã Minh Thạnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 32 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Nghĩa Thành: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 113 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Ngãi Giao: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 177 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.87332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Xã Nhuận Đức: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 155 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 3.80768096208106]. Trạng thái: Bình thường (Mức 0).
+  + Xã Nhà Bè: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 1000 ca. Ngưỡng [Mùa: 7, Cusum: 0, Farrington: NA, Mean+2SD: 14.4702256149271]. Trạng thái: Bình thường (Mức 0).
+  + Xã Phú Giáo: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 75 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Phú Hòa Đông: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 367 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 5.16647939483827]. Trạng thái: Bình thường (Mức 0).
+  + Xã Phước Hoà: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 42 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.09442719099992]. Trạng thái: Bình thường (Mức 0).
+  + Xã Phước Hải: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 159 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 5.53589667773576]. Trạng thái: Bình thường (Mức 0).
+  + Xã Phước Thành: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 24 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Thanh An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 46 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Thái Mỹ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 5.29871773792359]. Trạng thái: Bình thường (Mức 0).
+  + Xã Thường Tân: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 68 ca. Ngưỡng [Mùa: 1, Cusum: 0, Farrington: NA, Mean+2SD: 2.47332005306815]. Trạng thái: Bình thường (Mức 0).
+  + Xã Thạnh An: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 4 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Trừ Văn Thố: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 56 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 0]. Trạng thái: Bình thường (Mức 0).
+  + Xã Tân An Hội: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 209 ca. Ngưỡng [Mùa: 2, Cusum: 0, Farrington: NA, Mean+2SD: 9.17267069006199]. Trạng thái: Bình thường (Mức 0).
+  + Xã Tân Nhựt: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 697 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 12.6769364084689]. Trạng thái: Bình thường (Mức 0).
+  + Xã Tân Vĩnh Lộc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 588 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 12.9974354758472]. Trạng thái: Bình thường (Mức 0).
+  + Xã Vĩnh Lộc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 636 ca. Ngưỡng [Mùa: 5, Cusum: 0, Farrington: NA, Mean+2SD: 8.09901951359278]. Trạng thái: Bình thường (Mức 0).
+  + Xã Xuyên Mộc: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 93 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.69544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Xã Xuân Sơn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 73 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.49544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Xã Xuân Thới Sơn: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 300 ca. Ngưỡng [Mùa: 3, Cusum: 0, Farrington: NA, Mean+2SD: 3.88035085019828]. Trạng thái: Bình thường (Mức 0).
+  + Xã Đông Thạnh: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 610 ca. Ngưỡng [Mùa: 4, Cusum: 0, Farrington: NA, Mean+2SD: 5.76647939483827]. Trạng thái: Bình thường (Mức 0).
+  + Xã Đất Đỏ: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 205 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 1.69544511501033]. Trạng thái: Bình thường (Mức 0).
+  + Đặc khu Côn Đảo: 0 ca (không đổi so với 0 ca tuần trước). Tích lũy: 109 ca. Ngưỡng [Mùa: 0, Cusum: 0, Farrington: NA, Mean+2SD: 3.28328157299975]. Trạng thái: Bình thường (Mức 0).
 
